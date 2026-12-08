@@ -1,57 +1,93 @@
-import axios from "../api/axios";
+import axios from '../api/axios';
 import {
-    FETCH_CATEGORY_BEGIN,
-    FETCH_CATEGORY_ERROR,
-    FETCH_CATEGORY_MEALS_BEGIN,
-    FETCH_CATEGORY_MEALS_ERROR,
-    FETCH_CATEGORY_MEALS_SUCCESS,
-    FETCH_CATEGORY_SUCCESS,
-    FETCH_MEALS_BEGIN,
-    FETCH_MEALS_ERROR,
-    FETCH_MEALS_SUCCESS,
-    FETCH_SINGLE_MEAL_BEGIN,
-    FETCH_SINGLE_MEAL_ERROR,
-    FETCH_SINGLE_MEAL_SUCCESS
-} from "./actions";
+  FETCH_CATEGORY_BEGIN,
+  FETCH_CATEGORY_ERROR,
+  FETCH_CATEGORY_MEALS_BEGIN,
+  FETCH_CATEGORY_MEALS_ERROR,
+  FETCH_CATEGORY_MEALS_SUCCESS,
+  FETCH_CATEGORY_SUCCESS,
+  FETCH_MEALS_BEGIN,
+  FETCH_MEALS_ERROR,
+  FETCH_MEALS_SUCCESS,
+  FETCH_SINGLE_MEAL_BEGIN,
+  FETCH_SINGLE_MEAL_ERROR,
+  FETCH_SINGLE_MEAL_SUCCESS
+} from './actions';
+import { CATEGORIES_URL, MEAL_CATEGORIES_URL, MEAL_SINGLE_URL, SEARCH_URL } from '../utils/constants';
+import { findBengaliRecipes, loadBengaliCatalog } from '../locales/catalog';
+import { bengaliCategories } from '../locales/messages';
+import { availableRecipe, isBeefCategory, isExcludedMealId } from '../utils/recipeVisibility';
 
-import { CATEGORIES_URL, MEAL_CATEGORIES_URL, MEAL_SINGLE_URL, SEARCH_URL } from "../utils/constants";
+async function fetchAvailableMeal(id, signal) {
+  if (isExcludedMealId(id)) return null;
 
-export const startFetchCategories = async(dispatch) => {
-    try{
-        dispatch({ type: FETCH_CATEGORY_BEGIN});
-        const response = await axios.get(`${CATEGORIES_URL}`);
-        dispatch({type: FETCH_CATEGORY_SUCCESS, payload: response.data.categories});
-    } catch(error){
-        dispatch({ type: FETCH_CATEGORY_ERROR, payload: error.message});
-    }
+  const { data } = await axios.get(`${MEAL_SINGLE_URL}${encodeURIComponent(id)}`, { signal });
+  return availableRecipe(data.meals?.[0]);
 }
 
-export const startFetchSingleMeal = async(dispatch, id) => {
-    try{
-        dispatch({ type: FETCH_SINGLE_MEAL_BEGIN});
-        const response = await axios.get(`${MEAL_SINGLE_URL}${id}`);
-        dispatch({type: FETCH_SINGLE_MEAL_SUCCESS, payload: response.data.meals});
-    } catch(error){
-        dispatch({ type: FETCH_SINGLE_MEAL_ERROR, payload: error.message});
-    }
+export async function startFetchCategories(dispatch) {
+  dispatch({ type: FETCH_CATEGORY_BEGIN });
+
+  try {
+    const { data } = await axios.get(CATEGORIES_URL);
+    const categories = (data.categories || []).filter(({ strCategory }) => !isBeefCategory(strCategory));
+    dispatch({ type: FETCH_CATEGORY_SUCCESS, payload: categories });
+  } catch {
+    dispatch({ type: FETCH_CATEGORY_ERROR });
+  }
 }
 
-export const startFetchMealByCategory = async(dispatch, category) => {
-    try{
-        dispatch({type: FETCH_CATEGORY_MEALS_BEGIN});
-        const response = await axios.get(`${MEAL_CATEGORIES_URL}${category}`);
-        dispatch({type: FETCH_CATEGORY_MEALS_SUCCESS, payload: response.data.meals})
-    } catch(error){
-        dispatch({ type: FETCH_CATEGORY_MEALS_ERROR, payload: error.message});
-    }
+export async function startFetchSingleMeal(dispatch, id, signal) {
+  dispatch({ type: FETCH_SINGLE_MEAL_BEGIN, payload: id });
+
+  try {
+    const meal = await fetchAvailableMeal(id, signal);
+    if (!signal?.aborted) dispatch({ type: FETCH_SINGLE_MEAL_SUCCESS, payload: meal ? [meal] : [] });
+  } catch {
+    if (!signal?.aborted) dispatch({ type: FETCH_SINGLE_MEAL_ERROR });
+  }
 }
 
-export const startFetchMealsBySearch = async(dispatch, searchTerm) => {
-    try{
-        dispatch({ type: FETCH_MEALS_BEGIN});
-        const response = await axios.get(`${SEARCH_URL}${searchTerm}`);
-        dispatch({ type: FETCH_MEALS_SUCCESS, payload: response.data.meals});
-    } catch(error){
-        dispatch({type: FETCH_MEALS_ERROR, payload: error.message});
-    }
+export async function startFetchMealByCategory(dispatch, category, signal) {
+  dispatch({ type: FETCH_CATEGORY_MEALS_BEGIN, payload: category });
+
+  if (isBeefCategory(category)) {
+    dispatch({ type: FETCH_CATEGORY_MEALS_SUCCESS, payload: [] });
+    return;
+  }
+
+  try {
+    const [{ data }, catalog] = await Promise.all([
+      axios.get(`${MEAL_CATEGORIES_URL}${encodeURIComponent(category)}`, { signal }),
+      loadBengaliCatalog()
+    ]);
+    const candidates = (data.meals || []).map(availableRecipe).filter(Boolean);
+
+    // Category results omit ingredients. Verify full recipes added since the catalog was translated.
+    const meals = await Promise.all(candidates.map(async (meal) => {
+      if (catalog.titles.has(meal.idMeal)) return meal;
+      try {
+        return (await fetchAvailableMeal(meal.idMeal, signal)) ? meal : null;
+      } catch {
+        return null;
+      }
+    }));
+    if (!signal?.aborted) dispatch({ type: FETCH_CATEGORY_MEALS_SUCCESS, payload: meals.filter(Boolean) });
+  } catch {
+    if (!signal?.aborted) dispatch({ type: FETCH_CATEGORY_MEALS_ERROR });
+  }
+}
+
+export async function startFetchMealsBySearch(dispatch, searchTerm, signal) {
+  dispatch({ type: FETCH_MEALS_BEGIN, payload: searchTerm });
+
+  try {
+    const meals = /[\u0980-\u09FF]/.test(searchTerm)
+      ? await findBengaliRecipes(searchTerm, bengaliCategories)
+      : (await axios.get(`${SEARCH_URL}${encodeURIComponent(searchTerm)}`, { signal })).data.meals;
+    const visibleMeals = (meals || []).map(availableRecipe).filter(Boolean);
+    if (!signal?.aborted) dispatch({ type: FETCH_MEALS_SUCCESS, payload: visibleMeals });
+  } catch {
+    if (!signal?.aborted) dispatch({ type: FETCH_MEALS_ERROR });
+  }
 }

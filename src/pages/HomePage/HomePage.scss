@@ -1,1 +1,223 @@
-@import "../../App.scss";
+.hero {
+  display: grid;
+  grid-template-columns: 47.5% 52.5%;
+  min-height: 474px;
+  margin-top: clamp(20px, 2.65vw, 38px);
+  overflow: hidden;
+  border: 1px solid #f0dfcf;
+  border-radius: 26px;
+  background: var(--peach);
+}
+
+.hero-content {
+  align-self: center;
+  min-width: 0;
+  padding: clamp(34px, 3.3vw, 48px) clamp(32px, 4.05vw, 60px);
+}
+
+.hero-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.hero h1 {
+  margin: 14px 0 16px;
+  font: 400 clamp(4rem, 6.7vw, 6.45rem)/0.88 var(--display);
+  letter-spacing: -0.035em;
+
+  em {
+    color: var(--accent);
+  }
+}
+
+html[lang='bn'] .hero h1 {
+  font-size: clamp(1.75rem, 4.2vw, 3.8rem);
+  font-weight: 700;
+  line-height: 1.24;
+  letter-spacing: 0;
+
+  em {
+    font-style: normal;
+  }
+}
+
+.hero-description {
+  max-width: 32ch;
+  margin-bottom: 24px;
+  color: var(--muted);
+  font-size: clamp(0.95rem, 1.32vw, 1.1rem);
+}
+
+.quick-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  margin-top: 15px;
+  color: var(--muted);
+  font-size: 0.81rem;
+  font-weight: 600;
+
+  a {
+    padding: 4px 11px;
+    border: 1px solid #e4cfbe;
+    border-radius: 50px;
+    background: #fff8f0;
+    transition: color var(--ease), border-color var(--ease);
+  }
+
+  a:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+}
+
+.hero-photo {
+  position: relative;
+  min-height: 100%;
+  overflow: hidden;
+  background: #9a391e;
+
+  &:focus-visible {
+    outline: 0;
+
+    .featured-recipe {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+  }
+
+  > img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 54% center;
+    transition: transform var(--photo-motion);
+  }
+}
+
+.featured-recipe {
+  position: absolute;
+  right: auto;
+  bottom: clamp(16px, 2vw, 28px);
+  left: clamp(16px, 2vw, 28px);
+  display: flex;
+  align-items: center;
+  gap: 21px;
+  max-width: calc(100% - 32px);
+  padding: 12px 12px 12px 17px;
+  border: 1px solid #fff4e8;
+  border-radius: 14px;
+  background: var(--white);
+  box-shadow: 0 8px 28px #361a1733;
+
+  .eyebrow {
+    display: block;
+    margin-bottom: 3px;
+    font-size: 0.64rem;
+  }
+
+  strong {
+    display: block;
+    font: 400 1.55rem/1 var(--display);
+  }
+}
+
+html[lang='bn'] .featured-recipe strong {
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.featured-arrow {
+  display: grid;
+  flex: none;
+  width: 41px;
+  height: 41px;
+  place-items: center;
+  border-radius: 50%;
+  color: white;
+  background: var(--accent);
+  transition: background var(--ease), transform var(--card-motion);
+}
+
+.hero-photo:is(:focus-visible, :active) .featured-arrow {
+  background: var(--accent-hover);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .hero-photo:hover .featured-arrow {
+    background: var(--accent-hover);
+  }
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .hero-photo:hover > img {
+    transform: scale(1.045);
+  }
+
+  .hero-photo:hover .featured-arrow {
+    transform: translate(2px, -2px);
+  }
+}
+
+#search-results .section-heading {
+  overflow-wrap: anywhere;
+}
+
+.recipe-ideas {
+  border-top: 1px solid var(--line);
+  background: #fbf3e9;
+}
+
+@media (max-width: 950px) {
+  .hero-content {
+    padding-inline: clamp(22px, 3vw, 38px);
+  }
+}
+
+@media (max-width: 760px) {
+  .hero {
+    grid-template-columns: 1fr;
+    min-height: 0;
+    border-radius: 20px;
+  }
+
+  .hero-content {
+    padding: clamp(23px, 5.5vw, 42px);
+  }
+
+  .hero h1 {
+    font-size: clamp(3.55rem, 10vw, 5.5rem);
+  }
+
+  html[lang='bn'] .hero h1 {
+    font-size: clamp(1.75rem, 7vw, 3.4rem);
+  }
+
+  .hero-description {
+    margin-bottom: 18px;
+  }
+
+  .hero-photo {
+    min-height: 0;
+    aspect-ratio: 1.5;
+  }
+}
+
+@media (max-width: 400px) {
+  .hero .search-form {
+    gap: 7px;
+    padding-left: 9px;
+
+    input {
+      font-size: 0.875rem;
+    }
+
+    .search-icon {
+      width: 16px;
+    }
+  }
+}

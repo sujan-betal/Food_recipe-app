@@ -18,7 +18,8 @@ export const mealReducer = (state, action) => {
         case FETCH_CATEGORY_BEGIN:
             return {
                 ...state,
-                categoryLoading: true
+                categoryLoading: true,
+                categoryError: false
             }
         case FETCH_CATEGORY_SUCCESS:
             return {
@@ -35,7 +36,10 @@ export const mealReducer = (state, action) => {
         case FETCH_MEALS_BEGIN:
             return {
                 ...state,
-                mealsLoading: true
+                meals: [],
+                mealsQuery: action.payload,
+                mealsLoading: true,
+                mealsError: false
             }
         case FETCH_MEALS_SUCCESS:
             return {
@@ -52,7 +56,10 @@ export const mealReducer = (state, action) => {
         case FETCH_SINGLE_MEAL_BEGIN:
             return {
                 ...state,
-                mealLoading: true
+                meal: [],
+                mealRequestId: action.payload,
+                mealLoading: true,
+                mealError: false
             }
         case FETCH_SINGLE_MEAL_SUCCESS:
             return {
@@ -69,7 +76,10 @@ export const mealReducer = (state, action) => {
         case FETCH_CATEGORY_MEALS_BEGIN:
             return {
                 ...state,
-                categoryMealsLoading: true
+                categoryMeals: [],
+                categoryMealsName: action.payload,
+                categoryMealsLoading: true,
+                categoryMealsError: false
             }
         case FETCH_CATEGORY_MEALS_SUCCESS:
             return {
@@ -81,7 +91,7 @@ export const mealReducer = (state, action) => {
             return {
                 ...state,
                 categoryMealsLoading: false,
-                categoryMealsError: false
+                categoryMealsError: true
             }
         default: 
             return state;

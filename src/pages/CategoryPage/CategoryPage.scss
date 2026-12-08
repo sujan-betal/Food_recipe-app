@@ -1,9 +1,60 @@
-@import "../../App.scss";
-.cat-description{
-    background-color: rgba(0, 0, 0, 0.02);
-    border: 1px solid $clr-orange;
-    p{
-        margin-top: 12px;
+.category-banner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 20px;
+  padding: clamp(22px, 5vw, 58px);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: var(--peach);
+
+  h1 {
+    margin-top: 4px;
+    font: 400 clamp(3.35rem, 7vw, 6rem)/1 var(--display);
+    letter-spacing: -0.025em;
+    overflow-wrap: anywhere;
+  }
+
+  img {
+    width: clamp(100px, 24vw, 290px);
+    height: auto;
+    filter: drop-shadow(0 10px 12px #432a1e25);
+  }
+
+  details {
+    max-width: 62ch;
+    margin-top: 12px;
+    color: var(--muted);
+
+    summary {
+      width: fit-content;
+      cursor: pointer;
+      font-weight: 600;
     }
-    
+
+    p {
+      margin-top: 8px;
+    }
+  }
+}
+
+.category-results {
+  padding-top: clamp(30px, 5vw, 62px);
+}
+
+html[lang='bn'] .category-banner h1 {
+  font-size: clamp(2.3rem, 5vw, 4rem);
+  line-height: 1.25;
+  letter-spacing: 0;
+}
+
+@media (max-width: 460px) {
+  .category-banner {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .category-banner img {
+    display: none;
+  }
 }

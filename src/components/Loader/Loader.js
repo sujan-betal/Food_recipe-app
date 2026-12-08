@@ -1,15 +1,13 @@
-import React from 'react';
-import "./Loader.scss";
-import { loader } from "../../utils/images";
+import { useLanguage } from '../../context/languageContext';
+import './Loader.scss';
 
-const Loader = () => {
+export default function Loader({ message = 'loadingRecipes' }) {
+  const { t } = useLanguage();
+
   return (
-    <div className='loader my-5'>
-      <div className='container flex align-center justify-center'>
-        <img src = {loader} alt = "" />
-      </div>
+    <div className="loader" role="status">
+      <span className="loader-spinner" aria-hidden="true" />
+      {t(message)}
     </div>
-  )
+  );
 }
-
-export default Loader

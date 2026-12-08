@@ -1,0 +1,5467 @@
+{
+  "meals": [
+    {
+      "idMeal": "52764",
+      "strMeal": "Garides Saganaki",
+      "strCategory": "Seafood",
+      "strArea": "Greek",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wuvryu1468232995.jpg",
+      "title": "গারাইডস সাগানাকি"
+    },
+    {
+      "idMeal": "52765",
+      "strMeal": "Chicken Enchilada Casserole",
+      "strCategory": "Chicken",
+      "strArea": "Mexican",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/qtuwxu1468233098.jpg",
+      "title": "চিকেন এনচিলাদা ক্যাসেরোল"
+    },
+    {
+      "idMeal": "52767",
+      "strMeal": "Bakewell tart",
+      "strCategory": "Dessert",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wyrqqq1468233628.jpg",
+      "title": "বেকওয়েল টার্ট"
+    },
+    {
+      "idMeal": "52768",
+      "strMeal": "Apple Frangipan Tart",
+      "strCategory": "Dessert",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wxywrq1468235067.jpg",
+      "title": "আপেল ও কাঠবাদামের টার্ট"
+    },
+    {
+      "idMeal": "52769",
+      "strMeal": "Kapsalon",
+      "strCategory": "Lamb",
+      "strArea": "Netherlands",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/sxysrt1468240488.jpg",
+      "title": "কাপসালন"
+    },
+    {
+      "idMeal": "52771",
+      "strMeal": "Spicy Arrabiata Penne",
+      "strCategory": "Vegetarian",
+      "strArea": "Italian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ustsqw1468250014.jpg",
+      "title": "ঝাল আরাবিয়াতা পেনে"
+    },
+    {
+      "idMeal": "52772",
+      "strMeal": "Teriyaki Chicken Casserole",
+      "strCategory": "Chicken",
+      "strArea": "Japanese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wvpsxx1468256321.jpg",
+      "title": "তেরিয়াকি চিকেন ক্যাসারোল"
+    },
+    {
+      "idMeal": "52773",
+      "strMeal": "Honey Teriyaki Salmon",
+      "strCategory": "Seafood",
+      "strArea": "Japanese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xxyupu1468262513.jpg",
+      "title": "মধু তেরিয়াকি সালমন"
+    },
+    {
+      "idMeal": "52774",
+      "strMeal": "Pad See Ew",
+      "strCategory": "Chicken",
+      "strArea": "Thai",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/uuuspp1468263334.jpg",
+      "title": "প্যাড সি ইউ"
+    },
+    {
+      "idMeal": "52775",
+      "strMeal": "Vegan Lasagna",
+      "strCategory": "Vegan",
+      "strArea": "Italian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/rvxxuy1468312893.jpg",
+      "title": "ভেগান লাসাগনা"
+    },
+    {
+      "idMeal": "52776",
+      "strMeal": "Chocolate Gateau",
+      "strCategory": "Dessert",
+      "strArea": "France",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/tqtywx1468317395.jpg",
+      "title": "চকোলেট গেটাউ"
+    },
+    {
+      "idMeal": "52777",
+      "strMeal": "Mediterranean Pasta Salad",
+      "strCategory": "Seafood",
+      "strArea": "Italian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wvqpwt1468339226.jpg",
+      "title": "ভূমধ্যসাগরীয় পাস্তা সালাদ"
+    },
+    {
+      "idMeal": "52779",
+      "strMeal": "Cream Cheese Tart",
+      "strCategory": "Starter",
+      "strArea": "United States",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wurrux1468416624.jpg",
+      "title": "ক্রিম পনির টার্ট"
+    },
+    {
+      "idMeal": "52780",
+      "strMeal": "Potato Gratin with Chicken",
+      "strCategory": "Chicken",
+      "strArea": "Italian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/qwrtut1468418027.jpg",
+      "title": "চিকেন সঙ্গে আলু গ্রাটিন"
+    },
+    {
+      "idMeal": "52782",
+      "strMeal": "Lamb tomato and sweet spices",
+      "strCategory": "Lamb",
+      "strArea": "Moroccan",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/qtwtss1468572261.jpg",
+      "title": "টমেটো ও সুগন্ধি মসলায় ভেড়ার মাংস"
+    },
+    {
+      "idMeal": "52783",
+      "strMeal": "Rigatoni with fennel sausage sauce",
+      "strCategory": "Lamb",
+      "strArea": "Italian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/qtqvys1468573168.jpg",
+      "title": "মৌরির সসেজের সসে রিগাতোনি"
+    },
+    {
+      "idMeal": "52784",
+      "strMeal": "Smoky Lentil Chili with Squash",
+      "strCategory": "Vegetarian",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/uwxqwy1483389553.jpg",
+      "title": "স্কোয়াশ দিয়ে ধোঁয়াটে মসুর ডালের চিলি"
+    },
+    {
+      "idMeal": "52785",
+      "strMeal": "Dal fry",
+      "strCategory": "Vegetarian",
+      "strArea": "India",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wuxrtu1483564410.jpg",
+      "title": "ডাল ফ্রাই"
+    },
+    {
+      "idMeal": "52786",
+      "strMeal": "Rocky Road Fudge",
+      "strCategory": "Dessert",
+      "strArea": "United States",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/vtxyxv1483567157.jpg",
+      "title": "রকি রোড ফাজ"
+    },
+    {
+      "idMeal": "52787",
+      "strMeal": "Hot Chocolate Fudge",
+      "strCategory": "Dessert",
+      "strArea": "United States",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xrysxr1483568462.jpg",
+      "title": "গরম চকোলেট ফাজ"
+    },
+    {
+      "idMeal": "52788",
+      "strMeal": "Christmas Pudding Flapjack",
+      "strCategory": "Dessert",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/vvusxs1483907034.jpg",
+      "title": "ক্রিসমাস পুডিং ফ্ল্যাপজ্যাক"
+    },
+    {
+      "idMeal": "52791",
+      "strMeal": "Eton Mess",
+      "strCategory": "Dessert",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/uuxwvq1483907861.jpg",
+      "title": "ইটন মেস"
+    },
+    {
+      "idMeal": "52792",
+      "strMeal": "Bread and Butter Pudding",
+      "strCategory": "Dessert",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xqwwpy1483908697.jpg",
+      "title": "রুটি এবং মাখন পুডিং"
+    },
+    {
+      "idMeal": "52793",
+      "strMeal": "Sticky Toffee Pudding Ultimate",
+      "strCategory": "Dessert",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xrptpq1483909204.jpg",
+      "title": "স্টিকি টফি পুডিং"
+    },
+    {
+      "idMeal": "52794",
+      "strMeal": "Vegan Chocolate Cake",
+      "strCategory": "Vegan",
+      "strArea": "United States",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/qxutws1486978099.jpg",
+      "title": "ভেগান চকোলেট কেক"
+    },
+    {
+      "idMeal": "52795",
+      "strMeal": "Chicken Handi",
+      "strCategory": "Chicken",
+      "strArea": "India",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wyxwsp1486979827.jpg",
+      "title": "চিকেন হাঁড়ি"
+    },
+    {
+      "idMeal": "52796",
+      "strMeal": "Chicken Alfredo Primavera",
+      "strCategory": "Chicken",
+      "strArea": "Italian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/syqypv1486981727.jpg",
+      "title": "চিকেন আলফ্রেডো প্রাইমাভেরা"
+    },
+    {
+      "idMeal": "52797",
+      "strMeal": "Spicy North African Potato Salad",
+      "strCategory": "Vegetarian",
+      "strArea": "Moroccan",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/urtwux1486983078.jpg",
+      "title": "মসলাযুক্ত উত্তর আফ্রিকান আলু সালাদ"
+    },
+    {
+      "idMeal": "52802",
+      "strMeal": "Fish pie",
+      "strCategory": "Seafood",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ysxwuq1487323065.jpg",
+      "title": "মাছের পাই"
+    },
+    {
+      "idMeal": "52805",
+      "strMeal": "Lamb Biryani",
+      "strCategory": "Lamb",
+      "strArea": "India",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xrttsx1487339558.jpg",
+      "title": "ল্যাম্ব বিরিয়ানি"
+    },
+    {
+      "idMeal": "52806",
+      "strMeal": "Tandoori chicken",
+      "strCategory": "Chicken",
+      "strArea": "India",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/qptpvt1487339892.jpg",
+      "title": "তান্দুরি মুরগি"
+    },
+    {
+      "idMeal": "52807",
+      "strMeal": "Baingan Bharta",
+      "strCategory": "Vegetarian",
+      "strArea": "India",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/urtpqw1487341253.jpg",
+      "title": "বেগুন ভর্তা"
+    },
+    {
+      "idMeal": "52808",
+      "strMeal": "Lamb Rogan josh",
+      "strCategory": "Lamb",
+      "strArea": "India",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/vvstvq1487342592.jpg",
+      "title": "ল্যাম্ব রোগান জোশ"
+    },
+    {
+      "idMeal": "52809",
+      "strMeal": "Recheado Masala Fish",
+      "strCategory": "Seafood",
+      "strArea": "India",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/uwxusv1487344500.jpg",
+      "title": "রেকহেডো মাসালা মাছ"
+    },
+    {
+      "idMeal": "52811",
+      "strMeal": "Ribollita",
+      "strCategory": "Vegetarian",
+      "strArea": "Italian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xrrwpx1487347049.jpg",
+      "title": "রিবোল্লিতা স্যুপ"
+    },
+    {
+      "idMeal": "52813",
+      "strMeal": "Kentucky Fried Chicken",
+      "strCategory": "Chicken",
+      "strArea": "United States",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/40r49m1763197022.jpg",
+      "title": "কেনটাকি ভাজা চিকেন"
+    },
+    {
+      "idMeal": "52814",
+      "strMeal": "Thai Green Curry",
+      "strCategory": "Chicken",
+      "strArea": "Thai",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/sstssx1487349585.jpg",
+      "title": "থাই সবুজ তরকারি"
+    },
+    {
+      "idMeal": "52815",
+      "strMeal": "French Lentils With Garlic and Thyme",
+      "strCategory": "Miscellaneous",
+      "strArea": "France",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/vwwspt1487394060.jpg",
+      "title": "রসুন এবং থাইম সঙ্গে ফরাসি মসুর ডাল"
+    },
+    {
+      "idMeal": "52816",
+      "strMeal": "Roasted Eggplant With Tahini, Pine Nuts, and Lentils",
+      "strCategory": "Vegetarian",
+      "strArea": "United States",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ysqrus1487425681.jpg",
+      "title": "তাহিনি, পাইন বাদাম ও মসুর ডাল দিয়ে রোস্ট করা বেগুন"
+    },
+    {
+      "idMeal": "52817",
+      "strMeal": "Stovetop Eggplant With Harissa, Chickpeas, and Cumin Yogurt",
+      "strCategory": "Vegetarian",
+      "strArea": "United States",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/yqwtvu1487426027.jpg",
+      "title": "হারিসা, ছোলা ও জিরা-দই দিয়ে বেগুন"
+    },
+    {
+      "idMeal": "52818",
+      "strMeal": "Chicken Fajita Mac and Cheese",
+      "strCategory": "Chicken",
+      "strArea": "United States",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/qrqywr1503066605.jpg",
+      "title": "চিকেন ফাহিতা ম্যাক অ্যান্ড চিজ"
+    },
+    {
+      "idMeal": "52819",
+      "strMeal": "Cajun spiced fish tacos",
+      "strCategory": "Seafood",
+      "strArea": "Mexican",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/uvuyxu1503067369.jpg",
+      "title": "কাজুন মসলায় মাছের টাকো"
+    },
+    {
+      "idMeal": "52820",
+      "strMeal": "Katsu Chicken curry",
+      "strCategory": "Chicken",
+      "strArea": "Japanese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/vwrpps1503068729.jpg",
+      "title": "চিকেন কাতসু কারি"
+    },
+    {
+      "idMeal": "52821",
+      "strMeal": "Laksa King Prawn Noodles",
+      "strCategory": "Seafood",
+      "strArea": "Malaysian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/rvypwy1503069308.jpg",
+      "title": "লাকসা কিং প্রন নুডলস"
+    },
+    {
+      "idMeal": "52822",
+      "strMeal": "Toad In The Hole",
+      "strCategory": "Pork",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ytuvwr1503070420.jpg",
+      "title": "টোড ইন দ্য হোল (ব্যাটারে বেক করা সসেজ)"
+    },
+    {
+      "idMeal": "52823",
+      "strMeal": "Salmon Prawn Risotto",
+      "strCategory": "Seafood",
+      "strArea": "Italian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xxrxux1503070723.jpg",
+      "title": "স্যামন প্রন রিসোট্টো"
+    },
+    {
+      "idMeal": "52828",
+      "strMeal": "Vietnamese Grilled Pork (bun-thit-nuong)",
+      "strCategory": "Pork",
+      "strArea": "Vietnamese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/qqwypw1504642429.jpg",
+      "title": "ভিয়েতনামি গ্রিলড শুয়োরের মাংস (বান-থিট-নুং)"
+    },
+    {
+      "idMeal": "52829",
+      "strMeal": "Grilled Mac and Cheese Sandwich",
+      "strCategory": "Pasta",
+      "strArea": "United States",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xutquv1505330523.jpg",
+      "title": "গ্রিল করা ম্যাক অ্যান্ড চিজ স্যান্ডউইচ"
+    },
+    {
+      "idMeal": "52830",
+      "strMeal": "Crock Pot Chicken Baked Tacos",
+      "strCategory": "Chicken",
+      "strArea": "Mexican",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ypxvwv1505333929.jpg",
+      "title": "ক্রক পট চিকেন বেকড টাকোস"
+    },
+    {
+      "idMeal": "52831",
+      "strMeal": "Chicken Karaage",
+      "strCategory": "Chicken",
+      "strArea": "Japanese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/tyywsw1505930373.jpg",
+      "title": "চিকেন কারাজ"
+    },
+    {
+      "idMeal": "52832",
+      "strMeal": "Coq au vin",
+      "strCategory": "Chicken",
+      "strArea": "France",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/qstyvs1505931190.jpg",
+      "title": "কক ও ভ্যাঁ"
+    },
+    {
+      "idMeal": "52833",
+      "strMeal": "Salted Caramel Cheescake",
+      "strCategory": "Dessert",
+      "strArea": "United States",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xqrwyr1511133646.jpg",
+      "title": "সল্টেড ক্যারামেল চিজকেক"
+    },
+    {
+      "idMeal": "52835",
+      "strMeal": "Fettucine alfredo",
+      "strCategory": "Pasta",
+      "strArea": "Italian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/uquqtu1511178042.jpg",
+      "title": "ফেটিসিন আলফ্রেডো"
+    },
+    {
+      "idMeal": "52836",
+      "strMeal": "Seafood fideuà",
+      "strCategory": "Seafood",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wqqvyq1511179730.jpg",
+      "title": "সামুদ্রিক খাবারের ফিদেউয়া"
+    },
+    {
+      "idMeal": "52837",
+      "strMeal": "Pilchard puttanesca",
+      "strCategory": "Pasta",
+      "strArea": "Italian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/vvtvtr1511180578.jpg",
+      "title": "পিলচার্ড পুটেনেস্কা"
+    },
+    {
+      "idMeal": "52838",
+      "strMeal": "Venetian Duck Ragu",
+      "strCategory": "Pasta",
+      "strArea": "Italian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/qvrwpt1511181864.jpg",
+      "title": "ভেনিসিয়ান ডাক রাগু"
+    },
+    {
+      "idMeal": "52839",
+      "strMeal": "Chilli prawn linguine",
+      "strCategory": "Pasta",
+      "strArea": "Italian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/usywpp1511189717.jpg",
+      "title": "মরিচ ও চিংড়ি দিয়ে লিংগুয়িনি"
+    },
+    {
+      "idMeal": "52840",
+      "strMeal": "Clam chowder",
+      "strCategory": "Starter",
+      "strArea": "United States",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/rvtvuw1511190488.jpg",
+      "title": "ক্ল্যাম চাউডার"
+    },
+    {
+      "idMeal": "52841",
+      "strMeal": "Creamy Tomato Soup",
+      "strCategory": "Starter",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/stpuws1511191310.jpg",
+      "title": "ক্রিমি টমেটো স্যুপ"
+    },
+    {
+      "idMeal": "52842",
+      "strMeal": "Broccoli & Stilton soup",
+      "strCategory": "Starter",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/tvvxpv1511191952.jpg",
+      "title": "ব্রোকলি এবং স্টিলটন স্যুপ"
+    },
+    {
+      "idMeal": "52843",
+      "strMeal": "Lamb Tagine",
+      "strCategory": "Lamb",
+      "strArea": "Moroccan",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/yuwtuu1511295751.jpg",
+      "title": "ল্যাম্ব ট্যাগাইন"
+    },
+    {
+      "idMeal": "52845",
+      "strMeal": "Turkey Meatloaf",
+      "strCategory": "Miscellaneous",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ypuxtw1511297463.jpg",
+      "title": "টার্কির মাংসের মিটলোফ"
+    },
+    {
+      "idMeal": "52846",
+      "strMeal": "Chicken & mushroom Hotpot",
+      "strCategory": "Chicken",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/uuuspp1511297945.jpg",
+      "title": "চিকেন ও মাশরুম হটপট"
+    },
+    {
+      "idMeal": "52847",
+      "strMeal": "Pork Cassoulet",
+      "strCategory": "Pork",
+      "strArea": "France",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wxuvuv1511299147.jpg",
+      "title": "শুয়োরের মাংস ক্যাসোলেট"
+    },
+    {
+      "idMeal": "52848",
+      "strMeal": "Bean & Sausage Hotpot",
+      "strCategory": "Miscellaneous",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/vxuyrx1511302687.jpg",
+      "title": "বিন এবং সসেজ হটপট"
+    },
+    {
+      "idMeal": "52849",
+      "strMeal": "Spinach & Ricotta Cannelloni",
+      "strCategory": "Vegetarian",
+      "strArea": "Italian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wspuvp1511303478.jpg",
+      "title": "পালং শাক & রিকোটা ক্যানেলোনি"
+    },
+    {
+      "idMeal": "52850",
+      "strMeal": "Chicken Couscous",
+      "strCategory": "Chicken",
+      "strArea": "Moroccan",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/qxytrx1511304021.jpg",
+      "title": "চিকেন কসকাস"
+    },
+    {
+      "idMeal": "52851",
+      "strMeal": "Nutty Chicken Curry",
+      "strCategory": "Chicken",
+      "strArea": "India",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/yxsurp1511304301.jpg",
+      "title": "বাদামি চিকেন কারি"
+    },
+    {
+      "idMeal": "52852",
+      "strMeal": "Tuna Nicoise",
+      "strCategory": "Seafood",
+      "strArea": "France",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/yypwwq1511304979.jpg",
+      "title": "টুনা নিকোয়েস"
+    },
+    {
+      "idMeal": "52853",
+      "strMeal": "Chocolate Avocado Mousse",
+      "strCategory": "Dessert",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/uttuxy1511382180.jpg",
+      "title": "চকোলেট অ্যাভোকাডো মাউস"
+    },
+    {
+      "idMeal": "52854",
+      "strMeal": "Pancakes",
+      "strCategory": "Dessert",
+      "strArea": "United States",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/rwuyqx1511383174.jpg",
+      "title": "প্যানকেকস"
+    },
+    {
+      "idMeal": "52855",
+      "strMeal": "Banana Pancakes",
+      "strCategory": "Dessert",
+      "strArea": "United States",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/sywswr1511383814.jpg",
+      "title": "কলার প্যানকেক"
+    },
+    {
+      "idMeal": "52856",
+      "strMeal": "Choc Chip Pecan Pie",
+      "strCategory": "Dessert",
+      "strArea": "United States",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/rqvwxt1511384809.jpg",
+      "title": "চক চিপ পেকান পাই"
+    },
+    {
+      "idMeal": "52857",
+      "strMeal": "Pumpkin Pie",
+      "strCategory": "Dessert",
+      "strArea": "United States",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/usuqtp1511385394.jpg",
+      "title": "কুমড়ো পাই"
+    },
+    {
+      "idMeal": "52858",
+      "strMeal": "New York cheesecake",
+      "strCategory": "Dessert",
+      "strArea": "United States",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/swttys1511385853.jpg",
+      "title": "নিউ ইয়র্ক চিজকেক"
+    },
+    {
+      "idMeal": "52859",
+      "strMeal": "Key Lime Pie",
+      "strCategory": "Dessert",
+      "strArea": "United States",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/qpqtuu1511386216.jpg",
+      "title": "কী চুন পাই"
+    },
+    {
+      "idMeal": "52860",
+      "strMeal": "Chocolate Raspberry Brownies",
+      "strCategory": "Dessert",
+      "strArea": "United States",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/yypvst1511386427.jpg",
+      "title": "চকোলেট রাস্পবেরি ব্রাউনিজ"
+    },
+    {
+      "idMeal": "52861",
+      "strMeal": "Peanut Butter Cheesecake",
+      "strCategory": "Dessert",
+      "strArea": "United States",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/qtuuys1511387068.jpg",
+      "title": "চিনাবাদাম মাখন পনিরকেক"
+    },
+    {
+      "idMeal": "52862",
+      "strMeal": "Peach & Blueberry Grunt",
+      "strCategory": "Dessert",
+      "strArea": "United States",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ssxvup1511387476.jpg",
+      "title": "পিচ এবং ব্লুবেরি গ্রন্ট"
+    },
+    {
+      "idMeal": "52863",
+      "strMeal": "Vegetarian Casserole",
+      "strCategory": "Vegetarian",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/vptwyt1511450962.jpg",
+      "title": "নিরামিষ ক্যাসেরোল"
+    },
+    {
+      "idMeal": "52864",
+      "strMeal": "Mushroom & Chestnut Rotolo",
+      "strCategory": "Vegetarian",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ssyqwr1511451678.jpg",
+      "title": "মাশরুম & চেস্টনাট রোটোলো"
+    },
+    {
+      "idMeal": "52865",
+      "strMeal": "Matar Paneer",
+      "strCategory": "Vegetarian",
+      "strArea": "India",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xxpqsy1511452222.jpg",
+      "title": "মাতার প্যানিয়ার"
+    },
+    {
+      "idMeal": "52866",
+      "strMeal": "Squash linguine",
+      "strCategory": "Vegetarian",
+      "strArea": "Italian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wxswxy1511452625.jpg",
+      "title": "স্কোয়াশ ভাষা"
+    },
+    {
+      "idMeal": "52867",
+      "strMeal": "Vegetarian Chilli",
+      "strCategory": "Vegetarian",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wqurxy1511453156.jpg",
+      "title": "নিরামিষ মরিচ"
+    },
+    {
+      "idMeal": "52868",
+      "strMeal": "Kidney Bean Curry",
+      "strCategory": "Vegetarian",
+      "strArea": "India",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/sywrsu1511463066.jpg",
+      "title": "কিডনি বিন কারি"
+    },
+    {
+      "idMeal": "52869",
+      "strMeal": "Tahini Lentils",
+      "strCategory": "Vegetarian",
+      "strArea": "Moroccan",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/vpxyqt1511464175.jpg",
+      "title": "তাহিনি মসুর ডাল"
+    },
+    {
+      "idMeal": "52870",
+      "strMeal": "Chickpea Fajitas",
+      "strCategory": "Vegetarian",
+      "strArea": "Mexican",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/tvtxpq1511464705.jpg",
+      "title": "চিকপিয়া ফাজিতাস"
+    },
+    {
+      "idMeal": "52871",
+      "strMeal": "Yaki Udon",
+      "strCategory": "Vegetarian",
+      "strArea": "Japanese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wrustq1511475474.jpg",
+      "title": "ইয়াকি উডন"
+    },
+    {
+      "idMeal": "52872",
+      "strMeal": "Spanish Tortilla",
+      "strCategory": "Vegetarian",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/quuxsx1511476154.jpg",
+      "title": "স্প্যানিশ টরটিলা"
+    },
+    {
+      "idMeal": "52875",
+      "strMeal": "Chicken Ham and Leek Pie",
+      "strCategory": "Chicken",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xrrtss1511555269.jpg",
+      "title": "চিকেন হ্যাম এবং লিক পাই"
+    },
+    {
+      "idMeal": "52877",
+      "strMeal": "Lamb and Potato pie",
+      "strCategory": "Lamb",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/sxrpws1511555907.jpg",
+      "title": "মেষশাবক এবং আলু পাই"
+    },
+    {
+      "idMeal": "52879",
+      "strMeal": "Chicken Parmentier",
+      "strCategory": "Chicken",
+      "strArea": "France",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/uwvxpv1511557015.jpg",
+      "title": "চিকেন প্যারমেন্টিয়ার"
+    },
+    {
+      "idMeal": "52880",
+      "strMeal": "McSinghs Scotch pie",
+      "strCategory": "Lamb",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/vssrtx1511557680.jpg",
+      "title": "ম্যাকসিংসের স্কচ পাই"
+    },
+    {
+      "idMeal": "52882",
+      "strMeal": "Three Fish Pie",
+      "strCategory": "Seafood",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/spswqs1511558697.jpg",
+      "title": "তিন মাছ পাই"
+    },
+    {
+      "idMeal": "52883",
+      "strMeal": "Sticky Toffee Pudding",
+      "strCategory": "Dessert",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xqqqtu1511637379.jpg",
+      "title": "স্টিকি টফি পুডিং"
+    },
+    {
+      "idMeal": "52884",
+      "strMeal": "Lancashire hotpot",
+      "strCategory": "Lamb",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/uttrxw1511637813.jpg",
+      "title": "ল্যাঙ্কাশায়ার হটপট"
+    },
+    {
+      "idMeal": "52885",
+      "strMeal": " Bubble & Squeak",
+      "strCategory": "Pork",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xusqvw1511638311.jpg",
+      "title": "বাবল এবং স্কুইক"
+    },
+    {
+      "idMeal": "52886",
+      "strMeal": "Spotted Dick",
+      "strCategory": "Dessert",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xqvyqr1511638875.jpg",
+      "title": "স্পটড ডিক"
+    },
+    {
+      "idMeal": "52887",
+      "strMeal": "Kedgeree",
+      "strCategory": "Seafood",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/utxqpt1511639216.jpg",
+      "title": "কেজেরি"
+    },
+    {
+      "idMeal": "52888",
+      "strMeal": "Eccles Cakes",
+      "strCategory": "Dessert",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wtqrqw1511639627.jpg",
+      "title": "এক্‌লস কেক"
+    },
+    {
+      "idMeal": "52889",
+      "strMeal": "Summer Pudding",
+      "strCategory": "Dessert",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/rsqwus1511640214.jpg",
+      "title": "গ্রীষ্মকালীন পুডিং"
+    },
+    {
+      "idMeal": "52890",
+      "strMeal": "Jam Roly-Poly",
+      "strCategory": "Dessert",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ysqupp1511640538.jpg",
+      "title": "জ্যাম রলি-পলি"
+    },
+    {
+      "idMeal": "52891",
+      "strMeal": "Blackberry Fool",
+      "strCategory": "Dessert",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/rpvptu1511641092.jpg",
+      "title": "ব্ল্যাকবেরি বোকা"
+    },
+    {
+      "idMeal": "52892",
+      "strMeal": "Treacle Tart",
+      "strCategory": "Dessert",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wprvrw1511641295.jpg",
+      "title": "ট্রেকল টার্ট"
+    },
+    {
+      "idMeal": "52893",
+      "strMeal": "Apple & Blackberry Crumble",
+      "strCategory": "Dessert",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xvsurr1511719182.jpg",
+      "title": "অ্যাপল এবং ব্ল্যাকবেরি ক্রাম্বল"
+    },
+    {
+      "idMeal": "52894",
+      "strMeal": "Battenberg Cake",
+      "strCategory": "Dessert",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ywwrsp1511720277.jpg",
+      "title": "ব্যাটেনবার্গ কেক"
+    },
+    {
+      "idMeal": "52895",
+      "strMeal": "English Breakfast",
+      "strCategory": "Breakfast",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/utxryw1511721587.jpg",
+      "title": "ইংরেজি ব্রেকফাস্ট"
+    },
+    {
+      "idMeal": "52896",
+      "strMeal": "Full English Breakfast",
+      "strCategory": "Breakfast",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/sqrtwu1511721265.jpg",
+      "title": "সম্পূর্ণ ইংরেজি ব্রেকফাস্ট"
+    },
+    {
+      "idMeal": "52897",
+      "strMeal": "Carrot Cake",
+      "strCategory": "Dessert",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/vrspxv1511722107.jpg",
+      "title": "গাজর কেক"
+    },
+    {
+      "idMeal": "52898",
+      "strMeal": "Chelsea Buns",
+      "strCategory": "Dessert",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/vqpwrv1511723001.jpg",
+      "title": "চেলসি বানস"
+    },
+    {
+      "idMeal": "52899",
+      "strMeal": "Dundee cake",
+      "strCategory": "Dessert",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wxyvqq1511723401.jpg",
+      "title": "ডানডি কেক"
+    },
+    {
+      "idMeal": "52900",
+      "strMeal": "Madeira Cake",
+      "strCategory": "Dessert",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/urtqut1511723591.jpg",
+      "title": "মাদেইরা কেক"
+    },
+    {
+      "idMeal": "52901",
+      "strMeal": "Rock Cakes",
+      "strCategory": "Dessert",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/tqrrsq1511723764.jpg",
+      "title": "রক কেক"
+    },
+    {
+      "idMeal": "52902",
+      "strMeal": "Parkin Cake",
+      "strCategory": "Dessert",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/qxuqtt1511724269.jpg",
+      "title": "পারকিন কেক"
+    },
+    {
+      "idMeal": "52905",
+      "strMeal": "Chocolate Souffle",
+      "strCategory": "Dessert",
+      "strArea": "France",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/twspvx1511784937.jpg",
+      "title": "চকোলেট সুফলে"
+    },
+    {
+      "idMeal": "52906",
+      "strMeal": "Flamiche",
+      "strCategory": "Vegetarian",
+      "strArea": "France",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wssvvs1511785879.jpg",
+      "title": "ফ্ল্যামাইচ"
+    },
+    {
+      "idMeal": "52907",
+      "strMeal": "Duck Confit",
+      "strCategory": "Miscellaneous",
+      "strArea": "France",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wvpvsu1511786158.jpg",
+      "title": "হাঁসের কনফিট"
+    },
+    {
+      "idMeal": "52908",
+      "strMeal": "Ratatouille",
+      "strCategory": "Vegetarian",
+      "strArea": "France",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wrpwuu1511786491.jpg",
+      "title": "রাতাতুই"
+    },
+    {
+      "idMeal": "52909",
+      "strMeal": "Tarte Tatin",
+      "strCategory": "Dessert",
+      "strArea": "France",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ryspuw1511786688.jpg",
+      "title": "টার্তে তাতিন"
+    },
+    {
+      "idMeal": "52910",
+      "strMeal": "Chinon Apple Tarts",
+      "strCategory": "Dessert",
+      "strArea": "France",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/qtqwwu1511792650.jpg",
+      "title": "চিনন অ্যাপল টার্টস"
+    },
+    {
+      "idMeal": "52911",
+      "strMeal": "Summer Pistou",
+      "strCategory": "Vegetarian",
+      "strArea": "France",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/rqtxvr1511792990.jpg",
+      "title": "গ্রীষ্মকালীন পিস্তু"
+    },
+    {
+      "idMeal": "52912",
+      "strMeal": "Three-cheese souffles",
+      "strCategory": "Miscellaneous",
+      "strArea": "France",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/sxwquu1511793428.jpg",
+      "title": "তিন রকম চিজের সুফলে"
+    },
+    {
+      "idMeal": "52913",
+      "strMeal": "Brie wrapped in prosciutto & brioche",
+      "strCategory": "Side",
+      "strArea": "France",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/qqpwsy1511796276.jpg",
+      "title": "প্রসিকুটো এবং ব্রিওশে আবৃত ব্রি"
+    },
+    {
+      "idMeal": "52914",
+      "strMeal": "Boulangère Potatoes",
+      "strCategory": "Side",
+      "strArea": "France",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/qywups1511796761.jpg",
+      "title": "বুলঁজের আলু"
+    },
+    {
+      "idMeal": "52915",
+      "strMeal": "French Omelette",
+      "strCategory": "Miscellaneous",
+      "strArea": "France",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/yvpuuy1511797244.jpg",
+      "title": "ফরাসি ওমলেট"
+    },
+    {
+      "idMeal": "52916",
+      "strMeal": "Pear Tarte Tatin",
+      "strCategory": "Dessert",
+      "strArea": "France",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/rxvxrr1511797671.jpg",
+      "title": "পিয়ার টার্টে তাতিন"
+    },
+    {
+      "idMeal": "52917",
+      "strMeal": "White chocolate creme brulee",
+      "strCategory": "Dessert",
+      "strArea": "France",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/uryqru1511798039.jpg",
+      "title": "হোয়াইট চকোলেট ক্রিম ব্রুলি"
+    },
+    {
+      "idMeal": "52918",
+      "strMeal": "Fish Stew with Rouille",
+      "strCategory": "Seafood",
+      "strArea": "France",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/vptqpw1511798500.jpg",
+      "title": "রৌইলের সাথে মাছের স্টু"
+    },
+    {
+      "idMeal": "52919",
+      "strMeal": "Fennel Dauphinoise",
+      "strCategory": "Side",
+      "strArea": "France",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ytttsv1511798734.jpg",
+      "title": "ফেনেল দোফিনোয়াজ"
+    },
+    {
+      "idMeal": "52920",
+      "strMeal": "Chicken Marengo",
+      "strCategory": "Chicken",
+      "strArea": "France",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/qpxvuq1511798906.jpg",
+      "title": "চিকেন মারেঙ্গো"
+    },
+    {
+      "idMeal": "52921",
+      "strMeal": "Provençal Omelette Cake",
+      "strCategory": "Vegetarian",
+      "strArea": "France",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/qwtrtp1511799242.jpg",
+      "title": "প্রোভেনাল ওমলেট কেক"
+    },
+    {
+      "idMeal": "52922",
+      "strMeal": "Prawn & Fennel Bisque",
+      "strCategory": "Side",
+      "strArea": "France",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/rtwwvv1511799504.jpg",
+      "title": "প্রন এবং ফেনেল বিস্ক"
+    },
+    {
+      "idMeal": "52923",
+      "strMeal": "Canadian Butter Tarts",
+      "strCategory": "Dessert",
+      "strArea": "Canadian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wpputp1511812960.jpg",
+      "title": "কানাডিয়ান মাখন টার্টস"
+    },
+    {
+      "idMeal": "52924",
+      "strMeal": "Nanaimo Bars",
+      "strCategory": "Dessert",
+      "strArea": "Canadian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/vwuprt1511813703.jpg",
+      "title": "নানাইমো বার"
+    },
+    {
+      "idMeal": "52925",
+      "strMeal": "Split Pea Soup",
+      "strCategory": "Side",
+      "strArea": "Canadian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xxtsvx1511814083.jpg",
+      "title": "বিভক্ত মটর স্যুপ"
+    },
+    {
+      "idMeal": "52926",
+      "strMeal": "Tourtiere",
+      "strCategory": "Pork",
+      "strArea": "Canadian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ytpstt1511814614.jpg",
+      "title": "ট্যুরিয়ার"
+    },
+    {
+      "idMeal": "52928",
+      "strMeal": "BeaverTails",
+      "strCategory": "Dessert",
+      "strArea": "Canadian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ryppsv1511815505.jpg",
+      "title": "বিভারটেইলস পেস্ট্রি"
+    },
+    {
+      "idMeal": "52929",
+      "strMeal": "Timbits",
+      "strCategory": "Dessert",
+      "strArea": "Canadian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/txsupu1511815755.jpg",
+      "title": "টিম্বিটস"
+    },
+    {
+      "idMeal": "52931",
+      "strMeal": "Sugar Pie",
+      "strCategory": "Dessert",
+      "strArea": "Canadian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/yrstur1511816601.jpg",
+      "title": "চিনি পাই"
+    },
+    {
+      "idMeal": "52932",
+      "strMeal": "Pouding chomeur",
+      "strCategory": "Dessert",
+      "strArea": "Canadian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/yqqqwu1511816912.jpg",
+      "title": "পুদ্যাঁ শোম্যর"
+    },
+    {
+      "idMeal": "52933",
+      "strMeal": "Rappie Pie",
+      "strCategory": "Chicken",
+      "strArea": "Canadian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ruwpww1511817242.jpg",
+      "title": "র্যাপি পাই"
+    },
+    {
+      "idMeal": "52934",
+      "strMeal": "Chicken Basquaise",
+      "strCategory": "Chicken",
+      "strArea": "France",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wruvqv1511880994.jpg",
+      "title": "চিকেন বাস্কোয়াজ"
+    },
+    {
+      "idMeal": "52936",
+      "strMeal": "Saltfish and Ackee",
+      "strCategory": "Seafood",
+      "strArea": "Jamaican",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/vytypy1511883765.jpg",
+      "title": "লবণাক্ত মাছ এবং আকি"
+    },
+    {
+      "idMeal": "52937",
+      "strMeal": "Jerk chicken with rice & peas",
+      "strCategory": "Chicken",
+      "strArea": "Jamaican",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/tytyxu1515363282.jpg",
+      "title": "ধান ও মটরশুটি সঙ্গে জর্ক চিকেন"
+    },
+    {
+      "idMeal": "52939",
+      "strMeal": "Callaloo Jamaican Style",
+      "strCategory": "Miscellaneous",
+      "strArea": "Jamaican",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ussyxw1515364536.jpg",
+      "title": "ক্যালালু জ্যামাইকান স্টাইল"
+    },
+    {
+      "idMeal": "52940",
+      "strMeal": "Brown Stew Chicken",
+      "strCategory": "Chicken",
+      "strArea": "Jamaican",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/sypxpx1515365095.jpg",
+      "title": "ব্রাউন স্ট্যু চিকেন"
+    },
+    {
+      "idMeal": "52942",
+      "strMeal": "Roast fennel and aubergine paella",
+      "strCategory": "Vegan",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/1520081754.jpg",
+      "title": "রোস্ট ফেনেল এবং আউবার্গাইন পেলা"
+    },
+    {
+      "idMeal": "52944",
+      "strMeal": "Escovitch Fish",
+      "strCategory": "Seafood",
+      "strArea": "Jamaican",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/1520084413.jpg",
+      "title": "এসকোভিচ মাছ"
+    },
+    {
+      "idMeal": "52945",
+      "strMeal": "Kung Pao Chicken",
+      "strCategory": "Chicken",
+      "strArea": "Chinese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/1525872624.jpg",
+      "title": "কুং পাও চিকেন"
+    },
+    {
+      "idMeal": "52946",
+      "strMeal": "Kung Po Prawns",
+      "strCategory": "Seafood",
+      "strArea": "Chinese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/1525873040.jpg",
+      "title": "কুং পো প্রনস"
+    },
+    {
+      "idMeal": "52948",
+      "strMeal": "Wontons",
+      "strCategory": "Pork",
+      "strArea": "Chinese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/1525876468.jpg",
+      "title": "ওন্টন"
+    },
+    {
+      "idMeal": "52949",
+      "strMeal": "Sweet and Sour Pork",
+      "strCategory": "Pork",
+      "strArea": "Chinese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/1529442316.jpg",
+      "title": "মিষ্টি-টক শূকরের মাংস"
+    },
+    {
+      "idMeal": "52951",
+      "strMeal": "General Tsos Chicken",
+      "strCategory": "Chicken",
+      "strArea": "Chinese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/1529444113.jpg",
+      "title": "জেনারেল টস চিকেন"
+    },
+    {
+      "idMeal": "52953",
+      "strMeal": "Shrimp Chow Fun",
+      "strCategory": "Seafood",
+      "strArea": "Chinese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/1529445434.jpg",
+      "title": "চিংড়ি চৌ মজা"
+    },
+    {
+      "idMeal": "52954",
+      "strMeal": "Hot and Sour Soup",
+      "strCategory": "Pork",
+      "strArea": "Chinese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/1529445893.jpg",
+      "title": "গরম এবং টক স্যুপ"
+    },
+    {
+      "idMeal": "52955",
+      "strMeal": "Egg Drop Soup",
+      "strCategory": "Vegetarian",
+      "strArea": "Chinese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/1529446137.jpg",
+      "title": "ডিম ড্রপ স্যুপ"
+    },
+    {
+      "idMeal": "52956",
+      "strMeal": "Chicken Congee",
+      "strCategory": "Chicken",
+      "strArea": "Chinese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/1529446352.jpg",
+      "title": "চিকেন কঞ্জি"
+    },
+    {
+      "idMeal": "52957",
+      "strMeal": "Fruit and Cream Cheese Breakfast Pastries",
+      "strCategory": "Breakfast",
+      "strArea": "United States",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/1543774956.jpg",
+      "title": "ফল এবং ক্রিম পনির ব্রেকফাস্ট প্যাস্ট্রি"
+    },
+    {
+      "idMeal": "52958",
+      "strMeal": "Peanut Butter Cookies",
+      "strCategory": "Dessert",
+      "strArea": "United States",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/1544384070.jpg",
+      "title": "চিনাবাদাম মাখন কুকিজ"
+    },
+    {
+      "idMeal": "52959",
+      "strMeal": "Baked salmon with fennel & tomatoes",
+      "strCategory": "Seafood",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/1548772327.jpg",
+      "title": "ফেনেল এবং টমেটো সঙ্গে বেকড স্যামন"
+    },
+    {
+      "idMeal": "52960",
+      "strMeal": "Salmon Avocado Salad",
+      "strCategory": "Seafood",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/1549542994.jpg",
+      "title": "সালমন অ্যাভোকাডো সালাদ"
+    },
+    {
+      "idMeal": "52961",
+      "strMeal": "Budino Di Ricotta",
+      "strCategory": "Dessert",
+      "strArea": "Italian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/1549542877.jpg",
+      "title": "বুদিনো ডি রিকোট্টা"
+    },
+    {
+      "idMeal": "52962",
+      "strMeal": "Salmon Eggs Eggs Benedict",
+      "strCategory": "Breakfast",
+      "strArea": "United States",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/1550440197.jpg",
+      "title": "স্যামন দিয়ে এগস বেনেডিক্ট"
+    },
+    {
+      "idMeal": "52963",
+      "strMeal": "Shakshuka",
+      "strCategory": "Vegetarian",
+      "strArea": "Egyptian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/g373701551450225.jpg",
+      "title": "শাক্ষুকা"
+    },
+    {
+      "idMeal": "52964",
+      "strMeal": "Smoked Haddock Kedgeree",
+      "strCategory": "Breakfast",
+      "strArea": "India",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/1550441275.jpg",
+      "title": "স্মোকড হ্যাডক কেজ্রি"
+    },
+    {
+      "idMeal": "52965",
+      "strMeal": "Breakfast Potatoes",
+      "strCategory": "Breakfast",
+      "strArea": "Canadian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/1550441882.jpg",
+      "title": "প্রাতঃরাশের আলু"
+    },
+    {
+      "idMeal": "52966",
+      "strMeal": "Chocolate Caramel Crispy",
+      "strCategory": "Dessert",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/1550442508.jpg",
+      "title": "চকোলেট ক্যারামেল মুচমুচে"
+    },
+    {
+      "idMeal": "52967",
+      "strMeal": "Home-made Mandazi",
+      "strCategory": "Breakfast",
+      "strArea": "Kenyan",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/thazgm1555350962.jpg",
+      "title": "গৃহ্য মান্দাজি"
+    },
+    {
+      "idMeal": "52968",
+      "strMeal": "Mbuzi Choma (Roasted Goat)",
+      "strCategory": "Goat",
+      "strArea": "Kenyan",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/cuio7s1555492979.jpg",
+      "title": "এমবুজি চোমা (রোস্ট করা ছাগল)"
+    },
+    {
+      "idMeal": "52969",
+      "strMeal": "Chakchouka ",
+      "strCategory": "Miscellaneous",
+      "strArea": "Tunisian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/gpz67p1560458984.jpg",
+      "title": "চাক্কৌকা"
+    },
+    {
+      "idMeal": "52970",
+      "strMeal": "Tunisian Orange Cake",
+      "strCategory": "Dessert",
+      "strArea": "Tunisian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/y4jpgq1560459207.jpg",
+      "title": "তিউনিসিয়ান কমলার কেক"
+    },
+    {
+      "idMeal": "52971",
+      "strMeal": "Kafteji",
+      "strCategory": "Vegetarian",
+      "strArea": "Tunisian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/1bsv1q1560459826.jpg",
+      "title": "কাফতেজি"
+    },
+    {
+      "idMeal": "52972",
+      "strMeal": "Tunisian Lamb Soup",
+      "strCategory": "Lamb",
+      "strArea": "Tunisian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/t8mn9g1560460231.jpg",
+      "title": "তিউনিসিয়ান ল্যাম্ব স্যুপ"
+    },
+    {
+      "idMeal": "52973",
+      "strMeal": "Leblebi Soup",
+      "strCategory": "Vegetarian",
+      "strArea": "Tunisian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/x2fw9e1560460636.jpg",
+      "title": "লেবলবি স্যুপ"
+    },
+    {
+      "idMeal": "52974",
+      "strMeal": "Keleya Zaara",
+      "strCategory": "Lamb",
+      "strArea": "Tunisian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/8x09hy1560460923.jpg",
+      "title": "কেলিয়া জারা"
+    },
+    {
+      "idMeal": "52975",
+      "strMeal": "Tuna and Egg Briks",
+      "strCategory": "Seafood",
+      "strArea": "Tunisian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/2dsltq1560461468.jpg",
+      "title": "টুনা এবং ডিম ব্রিকস"
+    },
+    {
+      "idMeal": "52976",
+      "strMeal": "Cashew Ghoriba Biscuits",
+      "strCategory": "Dessert",
+      "strArea": "Tunisian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/t3r3ka1560461972.jpg",
+      "title": "কাজু ঘোরিবা বিস্কুট"
+    },
+    {
+      "idMeal": "52977",
+      "strMeal": "Corba",
+      "strCategory": "Side",
+      "strArea": "Turkish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/58oia61564916529.jpg",
+      "title": "কর্বা"
+    },
+    {
+      "idMeal": "52978",
+      "strMeal": "Kumpir",
+      "strCategory": "Side",
+      "strArea": "Turkish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/mlchx21564916997.jpg",
+      "title": "কুম্পির"
+    },
+    {
+      "idMeal": "52980",
+      "strMeal": "Stamppot",
+      "strCategory": "Pork",
+      "strArea": "Netherlands",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/hyarod1565090529.jpg",
+      "title": "স্ট্যাম্পপট"
+    },
+    {
+      "idMeal": "52981",
+      "strMeal": "Snert (Dutch Split Pea Soup)",
+      "strCategory": "Side",
+      "strArea": "Netherlands",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/9ptx0a1565090843.jpg",
+      "title": "স্নার্ট (ডাচ স্প্লিট মটর স্যুপ)"
+    },
+    {
+      "idMeal": "52982",
+      "strMeal": "Spaghetti alla Carbonara",
+      "strCategory": "Pasta",
+      "strArea": "Italian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/llcbn01574260722.jpg",
+      "title": "স্প্যাগেটি অ্যালা কার্বোনারা"
+    },
+    {
+      "idMeal": "52987",
+      "strMeal": "Lasagna Sandwiches",
+      "strCategory": "Pasta",
+      "strArea": "United States",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xr0n4r1576788363.jpg",
+      "title": "লাসাগনা স্যান্ডউইচ"
+    },
+    {
+      "idMeal": "52988",
+      "strMeal": "Classic Christmas pudding",
+      "strCategory": "Dessert",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/1d85821576790598.jpg",
+      "title": "ক্লাসিক ক্রিসমাস পুডিং"
+    },
+    {
+      "idMeal": "52989",
+      "strMeal": "Christmas Pudding Trifle",
+      "strCategory": "Dessert",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/r33cud1576791081.jpg",
+      "title": "ক্রিসমাস পুডিং ট্রিফেল"
+    },
+    {
+      "idMeal": "52990",
+      "strMeal": "Christmas cake",
+      "strCategory": "Dessert",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ldnrm91576791881.jpg",
+      "title": "ক্রিসমাস কেক"
+    },
+    {
+      "idMeal": "52991",
+      "strMeal": "Mince Pies",
+      "strCategory": "Dessert",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/qe8pf51576795532.jpg",
+      "title": "মিন্স পাইস"
+    },
+    {
+      "idMeal": "52993",
+      "strMeal": "Honey Balsamic Chicken with Crispy Broccoli & Potatoes",
+      "strCategory": "Chicken",
+      "strArea": "United States",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/kvbotn1581012881.jpg",
+      "title": "মুচমুচে ব্রোকলি এবং আলু সহ মধু বালসামিক চিকেন"
+    },
+    {
+      "idMeal": "52994",
+      "strMeal": "Skillet Apple Pork Chops with Roasted Sweet Potatoes & Zucchini",
+      "strCategory": "Pork",
+      "strArea": "United States",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/h3ijwo1581013377.jpg",
+      "title": "রোস্টেড মিষ্টি আলু এবং জুচিনি সহ স্কিলেট অ্যাপল শুয়োরের মাংসের চপ"
+    },
+    {
+      "idMeal": "52995",
+      "strMeal": "BBQ Pork Sloppy Joes",
+      "strCategory": "Pork",
+      "strArea": "United States",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/atd5sh1583188467.jpg",
+      "title": "বারবিকিউ পর্ক স্লপি জো স্যান্ডউইচ"
+    },
+    {
+      "idMeal": "52999",
+      "strMeal": "Crispy Sausages and Greens",
+      "strCategory": "Pork",
+      "strArea": "Irish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/st1ifa1583267248.jpg",
+      "title": "মুচমুচে সসেজ এবং সবুজ"
+    },
+    {
+      "idMeal": "53005",
+      "strMeal": "Strawberry Rhubarb Pie",
+      "strCategory": "Dessert",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/178z5o1585514569.jpg",
+      "title": "স্ট্রবেরি ও রুবার্বের পাই"
+    },
+    {
+      "idMeal": "53007",
+      "strMeal": "Honey Yogurt Cheesecake",
+      "strCategory": "Dessert",
+      "strArea": "Greek",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/y2irzl1585563479.jpg",
+      "title": "মধু দই পনির"
+    },
+    {
+      "idMeal": "53008",
+      "strMeal": "Stuffed Lamb Tomatoes",
+      "strCategory": "Lamb",
+      "strArea": "Greek",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/u55lbp1585564013.jpg",
+      "title": "স্টাফড ল্যাম্ব টমেটো"
+    },
+    {
+      "idMeal": "53009",
+      "strMeal": "Lamb and Lemon Souvlaki",
+      "strCategory": "Lamb",
+      "strArea": "Greek",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/rjhf741585564676.jpg",
+      "title": "ভেড়ার মাংস ও লেবুর সুভলাকি"
+    },
+    {
+      "idMeal": "53010",
+      "strMeal": "Lamb Tzatziki Burgers",
+      "strCategory": "Lamb",
+      "strArea": "Greek",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/k420tj1585565244.jpg",
+      "title": "জাজিকি সস দিয়ে ল্যাম্ব বার্গার"
+    },
+    {
+      "idMeal": "53011",
+      "strMeal": "Chicken Quinoa Greek Salad",
+      "strCategory": "Chicken",
+      "strArea": "Greek",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/k29viq1585565980.jpg",
+      "title": "চিকেন কুইনোয়া গ্রীক সালাদ"
+    },
+    {
+      "idMeal": "53012",
+      "strMeal": "Gigantes Plaki",
+      "strCategory": "Vegetarian",
+      "strArea": "Greek",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/b79r6f1585566277.jpg",
+      "title": "গিগ্যান্টস প্লাকি"
+    },
+    {
+      "idMeal": "53014",
+      "strMeal": "Pizza Express Margherita",
+      "strCategory": "Miscellaneous",
+      "strArea": "Italian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/x0lk931587671540.jpg",
+      "title": "পিজা এক্সপ্রেস মার্ঘেরিতা"
+    },
+    {
+      "idMeal": "53015",
+      "strMeal": "Krispy Kreme Donut",
+      "strCategory": "Dessert",
+      "strArea": "United States",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/4i5cnx1587672171.jpg",
+      "title": "মুচমুচে ক্রেম ডোনাট"
+    },
+    {
+      "idMeal": "53016",
+      "strMeal": "Chick-Fil-A Sandwich",
+      "strCategory": "Chicken",
+      "strArea": "United States",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/sbx7n71587673021.jpg",
+      "title": "চিক-ফিল-এ স্যান্ডউইচ"
+    },
+    {
+      "idMeal": "53019",
+      "strMeal": "Pierogi (Polish Dumplings)",
+      "strCategory": "Side",
+      "strArea": "Polish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/45xxr21593348847.jpg",
+      "title": "পিয়েরোগি (পোলিশ ডাম্পলিংস)"
+    },
+    {
+      "idMeal": "53020",
+      "strMeal": "Rosol (Polish Chicken Soup)",
+      "strCategory": "Chicken",
+      "strArea": "Polish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/lx1kkj1593349302.jpg",
+      "title": "রোসোল (পোলিশ চিকেন স্যুপ)"
+    },
+    {
+      "idMeal": "53022",
+      "strMeal": "Polskie Nalesniki (Polish Pancakes)",
+      "strCategory": "Dessert",
+      "strArea": "Polish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/58bkyo1593350017.jpg",
+      "title": "পোলস্কি নালেসনিকি (পোলিশ প্যানকেকস)"
+    },
+    {
+      "idMeal": "53023",
+      "strMeal": "Sledz w Oleju (Polish Herrings)",
+      "strCategory": "Seafood",
+      "strArea": "Polish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/7ttta31593350374.jpg",
+      "title": "শ্লেজ ভ ওলেয়ু (তেলে রাখা পোলিশ হেরিং)"
+    },
+    {
+      "idMeal": "53024",
+      "strMeal": "Rogaliki (Polish Croissant Cookies)",
+      "strCategory": "Dessert",
+      "strArea": "Polish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/7mxnzz1593350801.jpg",
+      "title": "রোগালিকি (পোলিশ ক্রস্যান্ট কুকিজ)"
+    },
+    {
+      "idMeal": "53025",
+      "strMeal": "Ful Medames",
+      "strCategory": "Vegetarian",
+      "strArea": "Egyptian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/lvn2d51598732465.jpg",
+      "title": "ফুল মেডামস"
+    },
+    {
+      "idMeal": "53026",
+      "strMeal": "Tamiya",
+      "strCategory": "Vegetarian",
+      "strArea": "Egyptian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/n3xxd91598732796.jpg",
+      "title": "তামিয়া"
+    },
+    {
+      "idMeal": "53027",
+      "strMeal": "Koshari",
+      "strCategory": "Vegetarian",
+      "strArea": "Egyptian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/4er7mj1598733193.jpg",
+      "title": "কোশারীর"
+    },
+    {
+      "idMeal": "53028",
+      "strMeal": "Shawarma",
+      "strCategory": "Chicken",
+      "strArea": "Egyptian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/kcv6hj1598733479.jpg",
+      "title": "শওয়ার্মা"
+    },
+    {
+      "idMeal": "53030",
+      "strMeal": "Feteer Meshaltet",
+      "strCategory": "Side",
+      "strArea": "Egyptian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/9f4z6v1598734293.jpg",
+      "title": "ফেটার মেশালেট"
+    },
+    {
+      "idMeal": "53032",
+      "strMeal": "Tonkatsu pork",
+      "strCategory": "Pork",
+      "strArea": "Japanese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/lwsnkl1604181187.jpg",
+      "title": "টনকাতসু শুয়োরের মাংস"
+    },
+    {
+      "idMeal": "53033",
+      "strMeal": "Japanese gohan rice",
+      "strCategory": "Side",
+      "strArea": "Japanese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/kw92t41604181871.jpg",
+      "title": "জাপানি গোহান চাল"
+    },
+    {
+      "idMeal": "53034",
+      "strMeal": "Japanese Katsudon",
+      "strCategory": "Pork",
+      "strArea": "Japanese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/d8f6qx1604182128.jpg",
+      "title": "জাপানি কাটসুডন"
+    },
+    {
+      "idMeal": "53035",
+      "strMeal": "Ham hock colcannon",
+      "strCategory": "Pork",
+      "strArea": "Irish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/n41ny81608588066.jpg",
+      "title": "হ্যাম হক কোলকানন"
+    },
+    {
+      "idMeal": "53036",
+      "strMeal": "Boxty Breakfast",
+      "strCategory": "Pork",
+      "strArea": "Irish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/naqyel1608588563.jpg",
+      "title": "বক্স্টি ব্রেকফাস্ট"
+    },
+    {
+      "idMeal": "53037",
+      "strMeal": "Coddled pork with cider",
+      "strCategory": "Pork",
+      "strArea": "Irish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/7vpsfp1608588991.jpg",
+      "title": "সিডার সঙ্গে কডলড শুয়োরের মাংস"
+    },
+    {
+      "idMeal": "53038",
+      "strMeal": "Mustard champ",
+      "strCategory": "Side",
+      "strArea": "Irish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/o7p9581608589317.jpg",
+      "title": "সরিষা চ্যাম্প"
+    },
+    {
+      "idMeal": "53039",
+      "strMeal": "Piri-piri chicken and slaw",
+      "strCategory": "Chicken",
+      "strArea": "Portuguese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/hglsbl1614346998.jpg",
+      "title": "পিরি-পিরি চিকেন অ্যান্ড স্ল"
+    },
+    {
+      "idMeal": "53040",
+      "strMeal": "Spring onion and prawn empanadas",
+      "strCategory": "Seafood",
+      "strArea": "Portuguese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/1c5oso1614347493.jpg",
+      "title": "বসন্ত পেঁয়াজ এবং প্রন এম্পানাডাস"
+    },
+    {
+      "idMeal": "53041",
+      "strMeal": "Grilled Portuguese sardines",
+      "strCategory": "Seafood",
+      "strArea": "Portuguese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/lpd4wy1614347943.jpg",
+      "title": "গ্রিলড পর্তুগিজ সার্ডিন"
+    },
+    {
+      "idMeal": "53043",
+      "strMeal": "Fish fofos",
+      "strCategory": "Seafood",
+      "strArea": "Portuguese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/a15wsa1614349126.jpg",
+      "title": "মাছের ফোফুশ"
+    },
+    {
+      "idMeal": "53044",
+      "strMeal": "Portuguese barbecued pork (Febras assadas)",
+      "strCategory": "Pork",
+      "strArea": "Portuguese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/cybyue1614349443.jpg",
+      "title": "পর্তুগিজ বারবিকিউড শুয়োরের মাংস (ফেব্রাস আসাদাস)"
+    },
+    {
+      "idMeal": "53045",
+      "strMeal": "Portuguese fish stew (Caldeirada de peixe)",
+      "strCategory": "Seafood",
+      "strArea": "Portuguese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/do7zps1614349775.jpg",
+      "title": "পর্তুগিজ মাছের স্ট্যু (কালদেইরাদা দে পেইক্স)"
+    },
+    {
+      "idMeal": "53046",
+      "strMeal": "Portuguese custard tarts",
+      "strCategory": "Dessert",
+      "strArea": "Portuguese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/vmz7gl1614350221.jpg",
+      "title": "পর্তুগিজ কাস্টার্ড টার্টস"
+    },
+    {
+      "idMeal": "53047",
+      "strMeal": "Moroccan Carrot Soup",
+      "strCategory": "Vegetarian",
+      "strArea": "Moroccan",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/jcr46d1614763831.jpg",
+      "title": "মরক্কোর গাজর স্যুপ"
+    },
+    {
+      "idMeal": "53048",
+      "strMeal": "Mee goreng mamak",
+      "strCategory": "Seafood",
+      "strArea": "Malaysian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xquakq1619787532.jpg",
+      "title": "মি গোরেং মামাক"
+    },
+    {
+      "idMeal": "53049",
+      "strMeal": "Apam balik",
+      "strCategory": "Dessert",
+      "strArea": "Malaysian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/adxcbq1619787919.jpg",
+      "title": "আপম বালিক"
+    },
+    {
+      "idMeal": "53050",
+      "strMeal": "Ayam Percik",
+      "strCategory": "Chicken",
+      "strArea": "Malaysian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/020z181619788503.jpg",
+      "title": "আয়াম পারচিক (নারকেল-মসলায় গ্রিল করা মুরগি)"
+    },
+    {
+      "idMeal": "53051",
+      "strMeal": "Nasi lemak",
+      "strCategory": "Seafood",
+      "strArea": "Malaysian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wai9bw1619788844.jpg",
+      "title": "নাসি লেমাক"
+    },
+    {
+      "idMeal": "53054",
+      "strMeal": "Seri muka kuih",
+      "strCategory": "Dessert",
+      "strArea": "Malaysian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/6ut2og1619790195.jpg",
+      "title": "সেরি মুকা কুইহ"
+    },
+    {
+      "idMeal": "53059",
+      "strMeal": "Mushroom soup with buckwheat",
+      "strCategory": "Side",
+      "strArea": "Croatian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/1ngcbf1628770793.jpg",
+      "title": "বাকহুইট দিয়ে মাশরুম স্যুপ"
+    },
+    {
+      "idMeal": "53061",
+      "strMeal": "Fresh sardines",
+      "strCategory": "Side",
+      "strArea": "Croatian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/nv5lf31628771380.jpg",
+      "title": "তাজা সার্ডিন"
+    },
+    {
+      "idMeal": "53062",
+      "strMeal": "Walnut Roll Gužvara",
+      "strCategory": "Dessert",
+      "strArea": "Croatian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/u9l7k81628771647.jpg",
+      "title": "আখরোট রোল গুভারা"
+    },
+    {
+      "idMeal": "53064",
+      "strMeal": "Fettuccine Alfredo",
+      "strCategory": "Pasta",
+      "strArea": "Italian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/0jv5gx1661040802.jpg",
+      "title": "ফেটুসিন আলফ্রেডো"
+    },
+    {
+      "idMeal": "53065",
+      "strMeal": "Sushi",
+      "strCategory": "Seafood",
+      "strArea": "Japanese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/g046bb1663960946.jpg",
+      "title": "সুশি"
+    },
+    {
+      "idMeal": "53067",
+      "strMeal": "Stuffed Bell Peppers with Quinoa and Black Beans",
+      "strCategory": "Vegetarian",
+      "strArea": "Mexican",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/b66myb1683207208.jpg",
+      "title": "কুইনোয়া এবং কালো মটরশুটি সঙ্গে স্টাফ বেল মরিচ"
+    },
+    {
+      "idMeal": "53072",
+      "strMeal": "Crispy Eggplant",
+      "strCategory": "Vegetarian",
+      "strArea": "Filipino",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/c7lzrl1683208757.jpg",
+      "title": "মুচমুচে বেগুন"
+    },
+    {
+      "idMeal": "53073",
+      "strMeal": "Eggplant Adobo",
+      "strCategory": "Vegetarian",
+      "strArea": "Filipino",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/y7h0lq1683208991.jpg",
+      "title": "বেগুন্ট অ্যাডোবো"
+    },
+    {
+      "idMeal": "53074",
+      "strMeal": "Grilled eggplant with coconut milk",
+      "strCategory": "Vegetarian",
+      "strArea": "Filipino",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/bopa2i1683209167.jpg",
+      "title": "নারকেলের দুধে গ্রিল করা বেগুন"
+    },
+    {
+      "idMeal": "53075",
+      "strMeal": "Tortang Talong",
+      "strCategory": "Vegetarian",
+      "strArea": "Filipino",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/va668f1683209318.jpg",
+      "title": "টর্টাং তালং"
+    },
+    {
+      "idMeal": "53076",
+      "strMeal": "Bread omelette",
+      "strCategory": "Breakfast",
+      "strArea": "India",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/hqaejl1695738653.jpg",
+      "title": "রুটি ওমলেট"
+    },
+    {
+      "idMeal": "53077",
+      "strMeal": "Cabbage Soup (Shchi)",
+      "strCategory": "Vegetarian",
+      "strArea": "Russian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/60oc3k1699009846.jpg",
+      "title": "বাঁধাকপি স্যুপ (শচি)"
+    },
+    {
+      "idMeal": "53078",
+      "strMeal": "Beetroot Soup (Borscht)",
+      "strCategory": "Vegetarian",
+      "strArea": "Ukrainian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/zadvgb1699012544.jpg",
+      "title": "বিটরুট স্যুপ (বোর্শ্ট)"
+    },
+    {
+      "idMeal": "53079",
+      "strMeal": "Fish Soup (Ukha)",
+      "strCategory": "Seafood",
+      "strArea": "Russian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/7n8su21699013057.jpg",
+      "title": "মাছের স্যুপ (উখ)"
+    },
+    {
+      "idMeal": "53080",
+      "strMeal": "Blini Pancakes",
+      "strCategory": "Side",
+      "strArea": "Russian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/0206h11699013358.jpg",
+      "title": "ব্লিনি প্যানকেকস"
+    },
+    {
+      "idMeal": "53081",
+      "strMeal": "Potato Salad (Olivier Salad)",
+      "strCategory": "Vegetarian",
+      "strArea": "Russian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ebvuir1699013665.jpg",
+      "title": "আলু সালাদ (অলিভিয়ার সালাদ)"
+    },
+    {
+      "idMeal": "53082",
+      "strMeal": "Strawberries Romanoff",
+      "strCategory": "Dessert",
+      "strArea": "Russian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/oe8rg51699014028.jpg",
+      "title": "স্ট্রবেরি রোমানফ"
+    },
+    {
+      "idMeal": "53083",
+      "strMeal": "Lamb Pilaf (Plov)",
+      "strCategory": "Lamb",
+      "strArea": "Russian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/kos9av1699014767.jpg",
+      "title": "ল্যাম্ব পিলাফ (প্লোভ)"
+    },
+    {
+      "idMeal": "53085",
+      "strMeal": "15-minute chicken & halloumi burgers",
+      "strCategory": "Chicken",
+      "strArea": "United States",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/vdwloy1713225718.jpg",
+      "title": "১৫ মিনিটের মুরগি এবং হ্যালোমি বার্গার"
+    },
+    {
+      "idMeal": "53086",
+      "strMeal": "Migas",
+      "strCategory": "Miscellaneous",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xd9aj21740432378.jpg",
+      "title": "মিগাস"
+    },
+    {
+      "idMeal": "53089",
+      "strMeal": "Syrian Bread",
+      "strCategory": "Miscellaneous",
+      "strArea": "Syrian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/54xzk31760524666.jpg",
+      "title": "সিরিয়ান রুটি"
+    },
+    {
+      "idMeal": "53091",
+      "strMeal": "Falafel Pita Sandwich with Tahini Sauce",
+      "strCategory": "Vegetarian",
+      "strArea": "Syrian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ae6clc1760524712.jpg",
+      "title": "তাহিনি সসের সাথে ফালাফেল পিটা স্যান্ডউইচ"
+    },
+    {
+      "idMeal": "53092",
+      "strMeal": "Fasoliyyeh Bi Z-Zayt (Syrian Green Beans with Olive Oil)",
+      "strCategory": "Vegan",
+      "strArea": "Syrian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/21yc5s1760524759.jpg",
+      "title": "ফ্যাসোলিয়েহ বি জেড-জায়েত (অলিভ অয়েলের সাথে সিরিয়ান গ্রিন মটরশুটি)"
+    },
+    {
+      "idMeal": "53093",
+      "strMeal": "Syrian Spaghetti",
+      "strCategory": "Pasta",
+      "strArea": "Syrian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/5fu4ew1760524857.jpg",
+      "title": "সিরিয়ান স্প্যাগেটি"
+    },
+    {
+      "idMeal": "53094",
+      "strMeal": "Baba Ghanoush",
+      "strCategory": "Side",
+      "strArea": "Syrian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/dlmh401760524897.jpg",
+      "title": "বাবা গনৌশ"
+    },
+    {
+      "idMeal": "53097",
+      "strMeal": "Yorkshire Puddings",
+      "strCategory": "Miscellaneous",
+      "strArea": "British",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/x5qz5k1761595900.jpg",
+      "title": "ইয়র্কশায়ার পুডিং"
+    },
+    {
+      "idMeal": "53100",
+      "strMeal": "Blueberry & lemon friands",
+      "strCategory": "Dessert",
+      "strArea": "Australian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/e756bf1761848342.jpg",
+      "title": "ব্লুবেরি ও লেবুর ফ্রিয়াঁ কেক"
+    },
+    {
+      "idMeal": "53101",
+      "strMeal": "Chocolate Coconut Squares",
+      "strCategory": "Dessert",
+      "strArea": "Australian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/8oupz51761848432.jpg",
+      "title": "চকোলেট নারকেল স্কোয়ার"
+    },
+    {
+      "idMeal": "53102",
+      "strMeal": "Squid, chickpea & chorizo salad",
+      "strCategory": "Seafood",
+      "strArea": "Australian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wsu0rc1761848482.jpg",
+      "title": "স্কুইড, ছোলা এবং কোরিজো সালাদ"
+    },
+    {
+      "idMeal": "53103",
+      "strMeal": "Barramundi with Moroccan spices",
+      "strCategory": "Seafood",
+      "strArea": "Australian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/4o4wh11761848573.jpg",
+      "title": "মরক্কোর মসলায় বারামুন্ডি মাছ"
+    },
+    {
+      "idMeal": "53104",
+      "strMeal": "Lamingtons",
+      "strCategory": "Dessert",
+      "strArea": "Australian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/j2n7vg1761848636.jpg",
+      "title": "ল্যামিংটনস"
+    },
+    {
+      "idMeal": "53105",
+      "strMeal": "Spiced smoky barbecued chicken",
+      "strCategory": "Chicken",
+      "strArea": "Australian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/a08uqk1761848682.jpg",
+      "title": "মসলাযুক্ত স্মোকি বারবিকিউ চিকেন"
+    },
+    {
+      "idMeal": "53106",
+      "strMeal": "Warm roast asparagus salad",
+      "strCategory": "Pork",
+      "strArea": "Australian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ktsws11761998344.jpg",
+      "title": "উষ্ণ রোস্ট অ্যাসপারাগাস সালাদ"
+    },
+    {
+      "idMeal": "53107",
+      "strMeal": "Avocado dip with new potatoes",
+      "strCategory": "Vegetarian",
+      "strArea": "Australian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/flrajf1762341295.jpg",
+      "title": "নতুন আলু সঙ্গে অ্যাভোকাডো ডুব"
+    },
+    {
+      "idMeal": "53108",
+      "strMeal": "Quick salt & pepper squid",
+      "strCategory": "Seafood",
+      "strArea": "Australian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/cp74zo1762341241.jpg",
+      "title": "দ্রুত লবণ এবং মরিচ স্কুইড"
+    },
+    {
+      "idMeal": "53110",
+      "strMeal": "Sticky Chicken",
+      "strCategory": "Chicken",
+      "strArea": "Australian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/cj56fs1762340001.jpg",
+      "title": "স্টিকি চিকেন"
+    },
+    {
+      "idMeal": "53111",
+      "strMeal": "Anzac biscuits",
+      "strCategory": "Dessert",
+      "strArea": "Australian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/q47rkb1762324620.jpg",
+      "title": "আনজাক বিস্কুট"
+    },
+    {
+      "idMeal": "53113",
+      "strMeal": "Sukuma Wiki",
+      "strCategory": "Vegetarian",
+      "strArea": "Kenyan",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/60o82j1762341177.jpg",
+      "title": "সুকুম উইকি"
+    },
+    {
+      "idMeal": "53114",
+      "strMeal": "Ugali – Kenyan cornmeal",
+      "strCategory": "Breakfast",
+      "strArea": "Kenyan",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/smoa3h1762341142.jpg",
+      "title": "উগালি – কেনিয়ান কর্নমিল"
+    },
+    {
+      "idMeal": "53115",
+      "strMeal": "Red onion pickle",
+      "strCategory": "Vegan",
+      "strArea": "Norway",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ppodrp1762325183.jpg",
+      "title": "লাল পেঁয়াজ আচার"
+    },
+    {
+      "idMeal": "53116",
+      "strMeal": "Cinnamon buns",
+      "strCategory": "Dessert",
+      "strArea": "Norway",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/as88dq1762772486.jpg",
+      "title": "দারুচিনি বান"
+    },
+    {
+      "idMeal": "53117",
+      "strMeal": "Nordic smørrebrød with asparagus and horseradish cream",
+      "strCategory": "Vegetarian",
+      "strArea": "Norway",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/8a8fu01762772651.jpg",
+      "title": "অ্যাসপারাগাস এবং অশ্বারোহণ ক্রিম সহ নর্ডিক স্মেরব্রøড"
+    },
+    {
+      "idMeal": "53118",
+      "strMeal": "Rømmegrøt – Norwegian Sour Cream Porridge",
+      "strCategory": "Breakfast",
+      "strArea": "Norway",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/hyk47c1762772689.jpg",
+      "title": "রোমেগ্রট (টক ক্রিমের নরওয়েজীয় পোরিজ)"
+    },
+    {
+      "idMeal": "53119",
+      "strMeal": "Tall Skoleboller",
+      "strCategory": "Dessert",
+      "strArea": "Norway",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xihiu41762773169.jpg",
+      "title": "লম্বা স্কোবেলার"
+    },
+    {
+      "idMeal": "53120",
+      "strMeal": "Æbleskiver",
+      "strCategory": "Dessert",
+      "strArea": "Norway",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wkhg581762773124.jpg",
+      "title": "এব্লেস্কিভার"
+    },
+    {
+      "idMeal": "53121",
+      "strMeal": "Norwegian Potato Lefse",
+      "strCategory": "Side",
+      "strArea": "Norway",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/hxcuj01762772827.jpg",
+      "title": "নরওয়েজীয় আলু লেফস"
+    },
+    {
+      "idMeal": "53122",
+      "strMeal": "Fiskesuppe (Creamy Norwegian Fish Soup)",
+      "strCategory": "Seafood",
+      "strArea": "Norway",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/raqjbj1762773035.jpg",
+      "title": "ফিস্কআপপে (ক্রিমি নরওয়েজীয় মাছ স্যুপ)"
+    },
+    {
+      "idMeal": "53123",
+      "strMeal": "Fårikål (Norwegian National Dish)",
+      "strCategory": "Lamb",
+      "strArea": "Norway",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ttfxxn1762773067.jpg",
+      "title": "ফরিকল (নরওয়েজীয় জাতীয় খাবার)"
+    },
+    {
+      "idMeal": "53124",
+      "strMeal": "Raspeballer (Norwegian Potato Dumplings)",
+      "strCategory": "Pork",
+      "strArea": "Norway",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/hhm7xy1763075871.jpg",
+      "title": "রাস্পেবলার (নরওয়েজীয় আলুর ডাম্পলিং)"
+    },
+    {
+      "idMeal": "53127",
+      "strMeal": "Authentic Norwegian Kransekake",
+      "strCategory": "Dessert",
+      "strArea": "Norway",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/yk78uc1763075719.jpg",
+      "title": "খাঁটি নরওয়েজীয় ক্রানসেকেক"
+    },
+    {
+      "idMeal": "53128",
+      "strMeal": "Kvæfjord Cake “Verdens Beste” (World’s Best Cake)",
+      "strCategory": "Dessert",
+      "strArea": "Norway",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/gdn1ot1763075684.jpg",
+      "title": "ক্ভেফিয়োর কেক (ভার্দেন্স বেস্তে)"
+    },
+    {
+      "idMeal": "53129",
+      "strMeal": "Norwegian Krumkake",
+      "strCategory": "Dessert",
+      "strArea": "Norway",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/z9g8011763075640.jpg",
+      "title": "নরওয়েজীয় ক্রুমকাকে"
+    },
+    {
+      "idMeal": "53130",
+      "strMeal": "Suksessterte (Norwegian almond “success cake”)",
+      "strCategory": "Dessert",
+      "strArea": "Norway",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/de83k51763075604.jpg",
+      "title": "সুকসেসতের্তে (নরওয়েজীয় কাঠবাদামের কেক)"
+    },
+    {
+      "idMeal": "53131",
+      "strMeal": "Fyrstekake – Norwegian Prince Cake",
+      "strCategory": "Dessert",
+      "strArea": "Norway",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/9zqrod1763075574.jpg",
+      "title": "ফুর্স্তেকাকে (নরওয়েজীয় প্রিন্স কেক)"
+    },
+    {
+      "idMeal": "53132",
+      "strMeal": "Mazariner – Scandinavian Almond Tartlets",
+      "strCategory": "Dessert",
+      "strArea": "Norway",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/uh1n5u1763075545.jpg",
+      "title": "মাজারিনার – স্ক্যান্ডিনেভিয়ান বাদাম টারলেটস"
+    },
+    {
+      "idMeal": "53136",
+      "strMeal": "Choripán",
+      "strCategory": "Pork",
+      "strArea": "Argentina",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/5i25sg1763075353.jpg",
+      "title": "কোরিপান"
+    },
+    {
+      "idMeal": "53137",
+      "strMeal": "Dulce de Leche",
+      "strCategory": "Dessert",
+      "strArea": "Argentina",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/jyjlhj1763075323.jpg",
+      "title": "ডালস ডি লেচে"
+    },
+    {
+      "idMeal": "53138",
+      "strMeal": "Alfajores",
+      "strCategory": "Dessert",
+      "strArea": "Argentina",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/a4kgf21763075288.jpg",
+      "title": "আলফাজোরেস"
+    },
+    {
+      "idMeal": "53139",
+      "strMeal": "Fainá",
+      "strCategory": "Side",
+      "strArea": "Argentina",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/849jd81763075251.jpg",
+      "title": "ফাইনা"
+    },
+    {
+      "idMeal": "53142",
+      "strMeal": "Spiced tortilla",
+      "strCategory": "Vegetarian",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/7b862e1763194846.jpg",
+      "title": "মসলাযুক্ত টরটিলা"
+    },
+    {
+      "idMeal": "53143",
+      "strMeal": "Easy Spanish chicken",
+      "strCategory": "Chicken",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/kzxflc1763194887.jpg",
+      "title": "সহজ স্প্যানিশ মুরগি"
+    },
+    {
+      "idMeal": "53144",
+      "strMeal": "Gambas al ajillo",
+      "strCategory": "Seafood",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ze8uwg1763196123.jpg",
+      "title": "গাম্বাস আল আজিলো"
+    },
+    {
+      "idMeal": "53145",
+      "strMeal": "Jamon & wild garlic croquetas",
+      "strCategory": "Pork",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/zc9cwz1763196177.jpg",
+      "title": "হামোন ও বুনো রসুনের ক্রোকেতা"
+    },
+    {
+      "idMeal": "53147",
+      "strMeal": "Arroz con gambas y calamar",
+      "strCategory": "Seafood",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/jc6oub1763196663.jpg",
+      "title": "চিংড়ি ও স্কুইড দিয়ে স্প্যানিশ ভাত"
+    },
+    {
+      "idMeal": "53148",
+      "strMeal": "Crema Catalana",
+      "strCategory": "Dessert",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/x73ll91763247842.jpg",
+      "title": "ক্রিম কাতালানা"
+    },
+    {
+      "idMeal": "53149",
+      "strMeal": "Ensaimada",
+      "strCategory": "Dessert",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/1ugsho1763248007.jpg",
+      "title": "এনসাইমাদা"
+    },
+    {
+      "idMeal": "53150",
+      "strMeal": "Padron peppers",
+      "strCategory": "Vegan",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/0ljvc51763248075.jpg",
+      "title": "প্যাড্রন মরিচ"
+    },
+    {
+      "idMeal": "53151",
+      "strMeal": "Paella",
+      "strCategory": "Seafood",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/9bl20p1763248192.jpg",
+      "title": "পায়েলা"
+    },
+    {
+      "idMeal": "53152",
+      "strMeal": "Pan-fried hake, white bean & chorizo broth",
+      "strCategory": "Seafood",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/4yjart1763248459.jpg",
+      "title": "প্যান-ভাজা হ্যাক, সাদা মটরশুটি এবং কোরিজো ঝোল"
+    },
+    {
+      "idMeal": "53153",
+      "strMeal": "Churros",
+      "strCategory": "Dessert",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/nxnny61763250596.jpg",
+      "title": "চুরোস"
+    },
+    {
+      "idMeal": "53154",
+      "strMeal": "Clam, chorizo & white bean stew",
+      "strCategory": "Seafood",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/92wbmf1763252334.jpg",
+      "title": "ক্ল্যাম, কোরিজো এবং সাদা শিম স্ট্যু"
+    },
+    {
+      "idMeal": "53155",
+      "strMeal": "Spanish chicken pie",
+      "strCategory": "Chicken",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/8ovxf41763253962.jpg",
+      "title": "স্প্যানিশ চিকেন পাই"
+    },
+    {
+      "idMeal": "53156",
+      "strMeal": "Arroz al horno (baked rice)",
+      "strCategory": "Pork",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/qt4i0n1763256454.jpg",
+      "title": "অ্যারোজ আল হর্নো (বেকড রাইস)"
+    },
+    {
+      "idMeal": "53157",
+      "strMeal": "Chorizo & soft-boiled egg salad",
+      "strCategory": "Pork",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/v8eaed1763257313.jpg",
+      "title": "চোরিসো ও আধসেদ্ধ ডিমের সালাদ"
+    },
+    {
+      "idMeal": "53158",
+      "strMeal": "Air fryer patatas bravas",
+      "strCategory": "Vegetarian",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/3m8yae1763257951.jpg",
+      "title": "এয়ার ফ্রায়ার পাটাস ব্রাভাস"
+    },
+    {
+      "idMeal": "53159",
+      "strMeal": "Chorizo, potato & cheese omelette",
+      "strCategory": "Pork",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/0y6uvc1763258983.jpg",
+      "title": "চোরিসো, আলু ও চিজের অমলেট"
+    },
+    {
+      "idMeal": "53160",
+      "strMeal": "Pisto con huevos",
+      "strCategory": "Vegetarian",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/0nswfe1763279040.jpg",
+      "title": "পিস্টো কন হুয়েভোস"
+    },
+    {
+      "idMeal": "53161",
+      "strMeal": "Chicken & chorizo rice pot",
+      "strCategory": "Chicken",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/fk80jp1763280767.jpg",
+      "title": "চিকেন ও কোরিজো চালের পাত্র"
+    },
+    {
+      "idMeal": "53162",
+      "strMeal": "Pollo en pepitoria",
+      "strCategory": "Chicken",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/li30ck1763281992.jpg",
+      "title": "পোলো এন পেপিটোরিয়া"
+    },
+    {
+      "idMeal": "53163",
+      "strMeal": "Spanish fig & almond balls",
+      "strCategory": "Dessert",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/si2rty1763282314.jpg",
+      "title": "স্প্যানিশ ডুমুর & বাদাম বল"
+    },
+    {
+      "idMeal": "53164",
+      "strMeal": "Spanish Chicken",
+      "strCategory": "Chicken",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/pqulvm1763282839.jpg",
+      "title": "স্প্যানিশ চিকেন"
+    },
+    {
+      "idMeal": "53165",
+      "strMeal": "Torrijas with sherry",
+      "strCategory": "Breakfast",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/f3ee3y1763309332.jpg",
+      "title": "শেরির সাথে টরিজাস"
+    },
+    {
+      "idMeal": "53166",
+      "strMeal": "Chickpea, chorizo & spinach stew",
+      "strCategory": "Pork",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xvnx8j1763287209.jpg",
+      "title": "ছোলা, চোরিসো ও পালং শাকের স্ট্যু"
+    },
+    {
+      "idMeal": "53167",
+      "strMeal": "Seafood rice",
+      "strCategory": "Seafood",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/5r5rvx1763287943.jpg",
+      "title": "সামুদ্রিক খাবার চাল"
+    },
+    {
+      "idMeal": "53168",
+      "strMeal": "Chorizo & chickpea soup",
+      "strCategory": "Pork",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/kggfo91763288633.jpg",
+      "title": "চোরিসো ও ছোলার স্যুপ"
+    },
+    {
+      "idMeal": "53169",
+      "strMeal": "Ajo blanco",
+      "strCategory": "Starter",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/5jdtie1763289302.jpg",
+      "title": "আজো ব্লাঙ্কো"
+    },
+    {
+      "idMeal": "53170",
+      "strMeal": "Chocolate churros with chocolate & salted caramel sauce",
+      "strCategory": "Dessert",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/erzs951763296201.jpg",
+      "title": "চকোলেট এবং লবণাক্ত ক্যারামেল সস সহ চকোলেট চুরো"
+    },
+    {
+      "idMeal": "53171",
+      "strMeal": "Salt cod tortilla",
+      "strCategory": "Seafood",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/njj1681763297231.jpg",
+      "title": "লবণ কড টরটিলা"
+    },
+    {
+      "idMeal": "53172",
+      "strMeal": "Patatas bravas",
+      "strCategory": "Vegetarian",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/bvg8sn1763298713.jpg",
+      "title": "পাতাতাস ব্রাভাস"
+    },
+    {
+      "idMeal": "53173",
+      "strMeal": "Quick gazpacho",
+      "strCategory": "Starter",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/h5qmn31763304965.jpg",
+      "title": "দ্রুত গাজপাচো"
+    },
+    {
+      "idMeal": "53174",
+      "strMeal": "Prawns with Romesco sauce",
+      "strCategory": "Seafood",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/u03xhi1763308917.jpg",
+      "title": "রোমেস্কো সসে চিংড়ি"
+    },
+    {
+      "idMeal": "53175",
+      "strMeal": "Spanish-style slow-cooked lamb shoulder & beans",
+      "strCategory": "Lamb",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/9kwatm1763327074.jpg",
+      "title": "স্প্যানিশ-শৈলী ধীর রান্না করা মেষশাবক কাঁধ এবং মটরশুটি"
+    },
+    {
+      "idMeal": "53176",
+      "strMeal": "Spanish tomato bread with jamón Serrano",
+      "strCategory": "Pork",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/hsp1fo1763327867.jpg",
+      "title": "হামোন সেরানো দিয়ে স্প্যানিশ টমেটো টোস্ট"
+    },
+    {
+      "idMeal": "53177",
+      "strMeal": "Spaghetti with Spanish flavours",
+      "strCategory": "Pork",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/vpcqn01763335688.jpg",
+      "title": "স্প্যানিশ স্বাদ সঙ্গে স্প্যাগেটি"
+    },
+    {
+      "idMeal": "53178",
+      "strMeal": "Fried calamari",
+      "strCategory": "Seafood",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/yhi46r1763330279.jpg",
+      "title": "ভাজা ক্যালামারি"
+    },
+    {
+      "idMeal": "53179",
+      "strMeal": "Ham croquetas",
+      "strCategory": "Pork",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/6dpa7m1763331105.jpg",
+      "title": "হ্যাম ক্রোকেটাস"
+    },
+    {
+      "idMeal": "53180",
+      "strMeal": "Garlicky prawns with sherry",
+      "strCategory": "Seafood",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/u2lhqb1763331899.jpg",
+      "title": "রসুন ও শেরি দিয়ে চিংড়ি"
+    },
+    {
+      "idMeal": "53181",
+      "strMeal": "Spanish beans with chicken & chorizo",
+      "strCategory": "Chicken",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/bpkxtw1763332446.jpg",
+      "title": "চিকেন এবং কোরিজো সঙ্গে স্প্যানিশ মটরশুটি"
+    },
+    {
+      "idMeal": "53182",
+      "strMeal": "Spanish seafood rice",
+      "strCategory": "Seafood",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/c6ghxm1763335584.jpg",
+      "title": "স্প্যানিশ সামুদ্রিক খাবার চাল"
+    },
+    {
+      "idMeal": "53183",
+      "strMeal": "Spanish meatballs with clams, chorizo & squid",
+      "strCategory": "Miscellaneous",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/2wt8721763334199.jpg",
+      "title": "ঝিনুক, চোরিসো ও স্কুইড দিয়ে স্প্যানিশ মিটবল"
+    },
+    {
+      "idMeal": "53184",
+      "strMeal": "Spanish rice & prawn one-pot",
+      "strCategory": "Seafood",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/sl6vqv1763335988.jpg",
+      "title": "স্প্যানিশ চাল এবং প্রন এক পাত্র"
+    },
+    {
+      "idMeal": "53185",
+      "strMeal": "Chorizo & tomato salad",
+      "strCategory": "Pork",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/6cskio1763338156.jpg",
+      "title": "চোরিসো ও টমেটোর সালাদ"
+    },
+    {
+      "idMeal": "53186",
+      "strMeal": "Chicken with saffron, raisins & pine nuts",
+      "strCategory": "Chicken",
+      "strArea": "Spanish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/4mhr3u1763481087.jpg",
+      "title": "জাফরান, কিশম এবং পাইন বাদাম সঙ্গে চিকেন"
+    },
+    {
+      "idMeal": "53187",
+      "strMeal": "Šúĺlance s Makom",
+      "strCategory": "Dessert",
+      "strArea": "Slovakia",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/d6o4nu1763362422.jpg",
+      "title": "শুল্‌লান্‌ৎসে স মাকোম (পপি বীজ দিয়ে স্লোভাক ডাম্পলিং)"
+    },
+    {
+      "idMeal": "53188",
+      "strMeal": "Fašírky",
+      "strCategory": "Pork",
+      "strArea": "Slovakia",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/gtpvwp1763363947.jpg",
+      "title": "ফাসাকি"
+    },
+    {
+      "idMeal": "53189",
+      "strMeal": "Zemiakové Placky",
+      "strCategory": "Side",
+      "strArea": "Slovakia",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/0umm891763364625.jpg",
+      "title": "জেমিয়াকোভ প্লাকি"
+    },
+    {
+      "idMeal": "53190",
+      "strMeal": "Bryndzové Halušky",
+      "strCategory": "Pork",
+      "strArea": "Slovakia",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/g33c901763365484.jpg",
+      "title": "ব্রাইন্ডজোভ হালুকি"
+    },
+    {
+      "idMeal": "53191",
+      "strMeal": "Pad Thai",
+      "strCategory": "Seafood",
+      "strArea": "Thai",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/rg9ze01763479093.jpg",
+      "title": "প্যাড থাই"
+    },
+    {
+      "idMeal": "53192",
+      "strMeal": "Panang chicken curry (kaeng panang gai)",
+      "strCategory": "Chicken",
+      "strArea": "Thai",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/0dhtwr1763371444.jpg",
+      "title": "পানং চিকেন কারি (কায়েং পানাং গাই)"
+    },
+    {
+      "idMeal": "53194",
+      "strMeal": "Tom yum soup with prawns",
+      "strCategory": "Seafood",
+      "strArea": "Thai",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/l50vz41763422681.jpg",
+      "title": "প্রন সহ টম ইউম স্যুপ"
+    },
+    {
+      "idMeal": "53195",
+      "strMeal": "Thai curry noodle soup",
+      "strCategory": "Seafood",
+      "strArea": "Thai",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/118oj61763423896.jpg",
+      "title": "থাই তরকারি নুডল স্যুপ"
+    },
+    {
+      "idMeal": "53196",
+      "strMeal": "Tom yum (hot & sour) soup with prawns",
+      "strCategory": "Seafood",
+      "strArea": "Thai",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/9c5nlx1763424766.jpg",
+      "title": "টম ইউম (গরম এবং টক) প্রন সহ স্যুপ"
+    },
+    {
+      "idMeal": "53197",
+      "strMeal": "Thai pork & peanut curry",
+      "strCategory": "Pork",
+      "strArea": "Thai",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/snmtd61763426568.jpg",
+      "title": "থাই শুয়োরের মাংস & চিনাবাদাম তরকারি"
+    },
+    {
+      "idMeal": "53198",
+      "strMeal": "Thai fried rice with prawns & peas",
+      "strCategory": "Seafood",
+      "strArea": "Thai",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/hblwvg1763478203.jpg",
+      "title": "প্রন এবং মটরশুটি সঙ্গে থাই ভাজা চাল"
+    },
+    {
+      "idMeal": "53200",
+      "strMeal": "Prawn stir-fry",
+      "strCategory": "Seafood",
+      "strArea": "Thai",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/96lt871763480970.jpg",
+      "title": "প্রন আলোড়ন-ভাজা"
+    },
+    {
+      "idMeal": "53201",
+      "strMeal": "Stir-fried chicken with chillies & basil",
+      "strCategory": "Chicken",
+      "strArea": "Thai",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/el64dy1763483009.jpg",
+      "title": "মরিচ এবং বেসিল সঙ্গে আলোড়ন-ভাজা মুরগি"
+    },
+    {
+      "idMeal": "53202",
+      "strMeal": "Thai-style steamed fish",
+      "strCategory": "Seafood",
+      "strArea": "Thai",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/yx8j1i1763484612.jpg",
+      "title": "থাই স্টাইলের স্টিমড মাছ"
+    },
+    {
+      "idMeal": "53204",
+      "strMeal": "Red curry chicken kebabs",
+      "strCategory": "Chicken",
+      "strArea": "Thai",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/prjve31763486864.jpg",
+      "title": "লাল তরকারি চিকেন কাবাব"
+    },
+    {
+      "idMeal": "53205",
+      "strMeal": "Thai prawn curry",
+      "strCategory": "Seafood",
+      "strArea": "Thai",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/qqlwv91763501559.jpg",
+      "title": "থাই প্রন তরকারি"
+    },
+    {
+      "idMeal": "53206",
+      "strMeal": "Thai chicken cakes with sweet chilli sauce",
+      "strCategory": "Chicken",
+      "strArea": "Thai",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/6s3i3p1763488540.jpg",
+      "title": "মিষ্টি মরিচ সস সঙ্গে থাই চিকেন কেক"
+    },
+    {
+      "idMeal": "53207",
+      "strMeal": "Tom kha gai",
+      "strCategory": "Chicken",
+      "strArea": "Thai",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ol2xxt1763582263.jpg",
+      "title": "টম খা গাই"
+    },
+    {
+      "idMeal": "53208",
+      "strMeal": "Thai coconut & veg broth",
+      "strCategory": "Vegetarian",
+      "strArea": "Thai",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/4k8nzy1763583384.jpg",
+      "title": "থাই নারকেল ও ভেগ ঝোল"
+    },
+    {
+      "idMeal": "53209",
+      "strMeal": "Spicy Thai prawn noodles",
+      "strCategory": "Seafood",
+      "strArea": "Thai",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/568t931763584227.jpg",
+      "title": "মসলাযুক্ত থাই প্রন নুডলস"
+    },
+    {
+      "idMeal": "53210",
+      "strMeal": "Thai pumpkin soup",
+      "strCategory": "Vegetarian",
+      "strArea": "Thai",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/1brbso1763585098.jpg",
+      "title": "থাই কুমড়ো স্যুপ"
+    },
+    {
+      "idMeal": "53212",
+      "strMeal": "Thai drumsticks",
+      "strCategory": "Chicken",
+      "strArea": "Thai",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ittake1763586925.jpg",
+      "title": "থাই ড্রামস্টিকস"
+    },
+    {
+      "idMeal": "53213",
+      "strMeal": "Thai-style fish broth with greens",
+      "strCategory": "Seafood",
+      "strArea": "Thai",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/a2ec961763587756.jpg",
+      "title": "সবুজ সঙ্গে থাই স্টাইলের মাছের ঝোল"
+    },
+    {
+      "idMeal": "53214",
+      "strMeal": "Thai green chicken soup",
+      "strCategory": "Chicken",
+      "strArea": "Thai",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/7kb44y1763589084.jpg",
+      "title": "থাই সবুজ চিকেন স্যুপ"
+    },
+    {
+      "idMeal": "53215",
+      "strMeal": "Shakshouka",
+      "strCategory": "Miscellaneous",
+      "strArea": "Saudi Arabian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/crd1jz1763592990.jpg",
+      "title": "শাকসৌকা"
+    },
+    {
+      "idMeal": "53216",
+      "strMeal": "Knafeh",
+      "strCategory": "Dessert",
+      "strArea": "Saudi Arabian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/76nffj1763593933.jpg",
+      "title": "নাফেহ"
+    },
+    {
+      "idMeal": "53218",
+      "strMeal": "Chicken Shawarma with homemade garlic herb yoghurt sauce",
+      "strCategory": "Chicken",
+      "strArea": "Saudi Arabian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/hcg6l91763596970.jpg",
+      "title": "রসুন ও ভেষজ মেশানো দইয়ের সস দিয়ে চিকেন শাওয়ারমা"
+    },
+    {
+      "idMeal": "53219",
+      "strMeal": "Shakshuka Feta Cheese",
+      "strCategory": "Miscellaneous",
+      "strArea": "Saudi Arabian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wpkfin1763597958.jpg",
+      "title": "শাকশুকা ফেটা পনির"
+    },
+    {
+      "idMeal": "53220",
+      "strMeal": "kabse",
+      "strCategory": "Chicken",
+      "strArea": "Saudi Arabian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/utqnjv1763598650.jpg",
+      "title": "কাবস"
+    },
+    {
+      "idMeal": "53221",
+      "strMeal": "Mamoul (Eid biscuits)",
+      "strCategory": "Dessert",
+      "strArea": "Saudi Arabian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/35kejr1763599712.jpg",
+      "title": "মামুল (ঈদ বিস্কুট)"
+    },
+    {
+      "idMeal": "53222",
+      "strMeal": "Vegetarian Shakshuka",
+      "strCategory": "Vegetarian",
+      "strArea": "Saudi Arabian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/eo0yfb1763600916.jpg",
+      "title": "নিরামিষ শাকশুকা"
+    },
+    {
+      "idMeal": "53223",
+      "strMeal": "Mutabbaq",
+      "strCategory": "Miscellaneous",
+      "strArea": "Saudi Arabian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/i5o2b61763739053.jpg",
+      "title": "মুতাবাক"
+    },
+    {
+      "idMeal": "53224",
+      "strMeal": "Pistachio Kunafa Chocolate Cake and Cupcakes",
+      "strCategory": "Dessert",
+      "strArea": "Saudi Arabian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/yh3sg71763741307.jpg",
+      "title": "পেস্তাকু কুনাফা চকোলেট কেক এবং কাপকেক"
+    },
+    {
+      "idMeal": "53225",
+      "strMeal": "Yemeni Lahsa (Elite Shakshuka)",
+      "strCategory": "Breakfast",
+      "strArea": "Saudi Arabian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/30s7vf1763741844.jpg",
+      "title": "ইয়েমেনি লাহসা (এলিট শাকশুকা)"
+    },
+    {
+      "idMeal": "53226",
+      "strMeal": "Shawarma bread",
+      "strCategory": "Side",
+      "strArea": "Saudi Arabian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/i8l2fu1763742525.jpg",
+      "title": "শওয়ারমা রুটি"
+    },
+    {
+      "idMeal": "53227",
+      "strMeal": "Rice paper dumplings",
+      "strCategory": "Pork",
+      "strArea": "Vietnamese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/sfahy01763752319.jpg",
+      "title": "রাইস পেপারের ডাম্পলিং"
+    },
+    {
+      "idMeal": "53228",
+      "strMeal": "Vietnamese caramel trout",
+      "strCategory": "Seafood",
+      "strArea": "Vietnamese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/p02vq41763754350.jpg",
+      "title": "ভিয়েতনামি ক্যারামেল ট্রাউট"
+    },
+    {
+      "idMeal": "53230",
+      "strMeal": "Purple sprouting broccoli tempura with nuoc cham",
+      "strCategory": "Miscellaneous",
+      "strArea": "Vietnamese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xnv4wf1763756529.jpg",
+      "title": "নুওক চাম সস দিয়ে বেগুনি ব্রকলির টেম্পুরা"
+    },
+    {
+      "idMeal": "53231",
+      "strMeal": "Vietnamese lamb shanks with sweet potatoes",
+      "strCategory": "Lamb",
+      "strArea": "Vietnamese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/7xte3u1763757761.jpg",
+      "title": "মিষ্টি আলু দিয়ে ভিয়েতনামি ভেড়ার পায়ের মাংস"
+    },
+    {
+      "idMeal": "53232",
+      "strMeal": "Vietnamese chicken salad",
+      "strCategory": "Chicken",
+      "strArea": "Vietnamese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/pk8wtn1763758591.jpg",
+      "title": "ভিয়েতনামি চিকেন সালাদ"
+    },
+    {
+      "idMeal": "53233",
+      "strMeal": "Salt & pepper squid",
+      "strCategory": "Seafood",
+      "strArea": "Vietnamese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/yxiilf1763759428.jpg",
+      "title": "লবণ এবং মরিচ স্কুইড"
+    },
+    {
+      "idMeal": "53234",
+      "strMeal": "Salmon noodle soup",
+      "strCategory": "Seafood",
+      "strArea": "Vietnamese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ikizdm1763760862.jpg",
+      "title": "স্যামন নুডল স্যুপ"
+    },
+    {
+      "idMeal": "53235",
+      "strMeal": "Vietnamese-style caramel pork",
+      "strCategory": "Pork",
+      "strArea": "Vietnamese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/4mzt101763761546.jpg",
+      "title": "ভিয়েতনামি-শৈলী ক্যারামেল শুয়োরের মাংস"
+    },
+    {
+      "idMeal": "53236",
+      "strMeal": "Vietnamese-style veggie hotpot",
+      "strCategory": "Vegetarian",
+      "strArea": "Vietnamese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/4uje7l1763762276.jpg",
+      "title": "ভিয়েতনামি সবজির হটপট"
+    },
+    {
+      "idMeal": "53237",
+      "strMeal": "Vietnamese pork salad",
+      "strCategory": "Pork",
+      "strArea": "Vietnamese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/g7jomp1763763994.jpg",
+      "title": "ভিয়েতনামি শুয়োরের মাংস সালাদ"
+    },
+    {
+      "idMeal": "53239",
+      "strMeal": "Bang bang prawn salad",
+      "strCategory": "Seafood",
+      "strArea": "Vietnamese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/4xcfai1763765676.jpg",
+      "title": "ব্যাং ব্যাং চিংড়ির সালাদ"
+    },
+    {
+      "idMeal": "53240",
+      "strMeal": "Tofu, greens & cashew stir-fry",
+      "strCategory": "Vegetarian",
+      "strArea": "Vietnamese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/minfsc1763766806.jpg",
+      "title": "টোফু, সবুজ এবং কাজু আলোড়ন-ভাজা"
+    },
+    {
+      "idMeal": "53241",
+      "strMeal": "Vietnamese veg parcels",
+      "strCategory": "Vegetarian",
+      "strArea": "Vietnamese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/f698g91763768731.jpg",
+      "title": "ভিয়েতনামি সবজির মোড়ক"
+    },
+    {
+      "idMeal": "53242",
+      "strMeal": "Barbecue pork buns",
+      "strCategory": "Pork",
+      "strArea": "Vietnamese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/tzsy461763769901.jpg",
+      "title": "বারবিকিউ শুয়োরের মাংসের বান"
+    },
+    {
+      "idMeal": "53243",
+      "strMeal": "Vietnamese prawn spiralized rolls",
+      "strCategory": "Seafood",
+      "strArea": "Vietnamese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/9r2xrg1763771238.jpg",
+      "title": "ভিয়েতনামি প্রন সর্পিল রোলস"
+    },
+    {
+      "idMeal": "53244",
+      "strMeal": "Prawn & noodle salad with crispy shallots",
+      "strCategory": "Seafood",
+      "strArea": "Vietnamese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/0iryz91763778419.jpg",
+      "title": "মুচমুচে শ্যালট দিয়ে চিংড়ি ও নুডলসের সালাদ"
+    },
+    {
+      "idMeal": "53245",
+      "strMeal": "Noodle bowl salad",
+      "strCategory": "Seafood",
+      "strArea": "Vietnamese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/zry07j1763779321.jpg",
+      "title": "নুডল বাটি সালাদ"
+    },
+    {
+      "idMeal": "53246",
+      "strMeal": "Tangy carrot, cabbage & onion salad",
+      "strCategory": "Vegetarian",
+      "strArea": "Vietnamese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/dbazbg1763779999.jpg",
+      "title": "ট্যাঙ্গি গাজর, বাঁধাকপি এবং পেঁয়াজ সালাদ"
+    },
+    {
+      "idMeal": "53247",
+      "strMeal": "Sea bass with sizzled ginger, chilli & spring onions",
+      "strCategory": "Seafood",
+      "strArea": "Vietnamese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/tqd7s21763780609.jpg",
+      "title": "সিজলড আদা, মরিচ এবং বসন্ত পেঁয়াজ সঙ্গে সমুদ্র খাদ"
+    },
+    {
+      "idMeal": "53248",
+      "strMeal": "Salmon noodle wraps",
+      "strCategory": "Seafood",
+      "strArea": "Vietnamese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/prrirc1763781360.jpg",
+      "title": "স্যামন নুডল মোড়ানো"
+    },
+    {
+      "idMeal": "53249",
+      "strMeal": "Turkey Bánh mì",
+      "strCategory": "Miscellaneous",
+      "strArea": "Vietnamese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/1wj8w31763781990.jpg",
+      "title": "তুরস্ক বান মে"
+    },
+    {
+      "idMeal": "53250",
+      "strMeal": "Vegan banh mi",
+      "strCategory": "Vegan",
+      "strArea": "Vietnamese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/sonirb1763782831.jpg",
+      "title": "ভেগান বন মাই"
+    },
+    {
+      "idMeal": "53252",
+      "strMeal": "Turkish rice (vermicelli rice)",
+      "strCategory": "Miscellaneous",
+      "strArea": "Turkish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xw1ruy1763786501.jpg",
+      "title": "তুর্কি চাল (ভারমিসেলি চাল)"
+    },
+    {
+      "idMeal": "53253",
+      "strMeal": "Imam bayildi with BBQ lamb & tzatziki",
+      "strCategory": "Lamb",
+      "strArea": "Turkish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ampz9v1763787134.jpg",
+      "title": "বারবিকিউ ল্যাম্ব ও জাজিকি দিয়ে ইমাম বায়িলদি বেগুন"
+    },
+    {
+      "idMeal": "53254",
+      "strMeal": "Ezme",
+      "strCategory": "Vegetarian",
+      "strArea": "Turkish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/pb6mj11763788331.jpg",
+      "title": "এজমে"
+    },
+    {
+      "idMeal": "53255",
+      "strMeal": "Grilled aubergines with spicy chickpeas & walnut sauce",
+      "strCategory": "Vegetarian",
+      "strArea": "Turkish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ctw3ba1763788978.jpg",
+      "title": "মসলাদার ছোলা ও আখরোটের সস দিয়ে গ্রিল করা বেগুন"
+    },
+    {
+      "idMeal": "53256",
+      "strMeal": "Cacik",
+      "strCategory": "Side",
+      "strArea": "Turkish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/16zbeu1763789342.jpg",
+      "title": "ক্যাসিক"
+    },
+    {
+      "idMeal": "53257",
+      "strMeal": "kofta burgers",
+      "strCategory": "Lamb",
+      "strArea": "Turkish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/lgmnff1763789847.jpg",
+      "title": "কোফটা বার্গার"
+    },
+    {
+      "idMeal": "53258",
+      "strMeal": "Hot cumin lamb wrap with crunchy slaw & spicy mayo",
+      "strCategory": "Lamb",
+      "strArea": "Turkish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/jyylmo1763790808.jpg",
+      "title": "মুচমুচে সালাদ ও ঝাল মেয়ো দিয়ে জিরা-ল্যাম্ব র‍্যাপ"
+    },
+    {
+      "idMeal": "53259",
+      "strMeal": "Smoked aubergine purée",
+      "strCategory": "Side",
+      "strArea": "Turkish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/8c8m4q1763791156.jpg",
+      "title": "ধোঁয়া দেওয়া বেগুনের পিউরি"
+    },
+    {
+      "idMeal": "53260",
+      "strMeal": "Slow-roast lamb with cinnamon, fennel & citrus",
+      "strCategory": "Lamb",
+      "strArea": "Turkish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/gr4lo51763791826.jpg",
+      "title": "দারুচিনি, ফেনেল এবং সাইট্রাস সঙ্গে ধীর-রোস্ট মেষশাবক"
+    },
+    {
+      "idMeal": "53261",
+      "strMeal": "Chicken wings with cumin, lemon & garlic",
+      "strCategory": "Chicken",
+      "strArea": "Turkish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/4hzyvq1763792564.jpg",
+      "title": "জিরা, লেবু এবং রসুন সঙ্গে চিকেন উইংস"
+    },
+    {
+      "idMeal": "53262",
+      "strMeal": "Adana kebab",
+      "strCategory": "Lamb",
+      "strArea": "Turkish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/04axct1763793018.jpg",
+      "title": "আদানা কাবাব"
+    },
+    {
+      "idMeal": "53263",
+      "strMeal": "Turkish lamb pilau",
+      "strCategory": "Lamb",
+      "strArea": "Turkish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/cr2kyr1763793839.jpg",
+      "title": "তুর্কি মেষশাবক পিলাউ"
+    },
+    {
+      "idMeal": "53264",
+      "strMeal": "Smoky chicken skewers",
+      "strCategory": "Chicken",
+      "strArea": "Turkish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/3um6il1763794322.jpg",
+      "title": "স্মোকি চিকেন স্কুয়ার"
+    },
+    {
+      "idMeal": "53265",
+      "strMeal": "Chilli ginger lamb chops",
+      "strCategory": "Lamb",
+      "strArea": "Turkish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/8xuvhj1763794991.jpg",
+      "title": "চিলি আদা মেষশাবক চপ"
+    },
+    {
+      "idMeal": "53266",
+      "strMeal": "Falafel",
+      "strCategory": "Vegetarian",
+      "strArea": "Turkish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/u5e9qq1763795441.jpg",
+      "title": "ফালাফেল"
+    },
+    {
+      "idMeal": "53267",
+      "strMeal": "Aubergine couscous salad",
+      "strCategory": "Vegetarian",
+      "strArea": "Turkish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/02s6gc1763799560.jpg",
+      "title": "বেগুন ও কুসকুসের সালাদ"
+    },
+    {
+      "idMeal": "53268",
+      "strMeal": "Roasted chicken with creamy walnut sauce",
+      "strCategory": "Chicken",
+      "strArea": "Turkish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ro8mzj1763800655.jpg",
+      "title": "ক্রিমি আখরোট সস সঙ্গে রোস্ট চিকেন"
+    },
+    {
+      "idMeal": "53269",
+      "strMeal": "Hummus",
+      "strCategory": "Side",
+      "strArea": "Turkish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/gpon5u1763801180.jpg",
+      "title": "হুমুস"
+    },
+    {
+      "idMeal": "53270",
+      "strMeal": "Turkish-style lamb",
+      "strCategory": "Lamb",
+      "strArea": "Turkish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/0p7l6b1763813981.jpg",
+      "title": "তুর্কি-শৈলী মেষশাবক"
+    },
+    {
+      "idMeal": "53271",
+      "strMeal": "Walnut, date & honey cake",
+      "strCategory": "Dessert",
+      "strArea": "Turkish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/towo9c1763814590.jpg",
+      "title": "আখরোট, তারিখ এবং মধু কেক"
+    },
+    {
+      "idMeal": "53272",
+      "strMeal": "Griddled flatbreads",
+      "strCategory": "Side",
+      "strArea": "Turkish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/8825lo1763815264.jpg",
+      "title": "তাওয়ায় সেঁকা ফ্ল্যাটব্রেড"
+    },
+    {
+      "idMeal": "53273",
+      "strMeal": "Roast aubergine with goat's cheese & toasted flatbread",
+      "strCategory": "Vegetarian",
+      "strArea": "Turkish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/iydbwy1763816111.jpg",
+      "title": "ছাগলের পনির এবং টোস্টেড ফ্ল্যাটব্রেড সহ রোস্ট আউবার্গাইন"
+    },
+    {
+      "idMeal": "53274",
+      "strMeal": "Griddled aubergines with sesame dressing",
+      "strCategory": "Vegetarian",
+      "strArea": "Turkish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/yoj48r1763817100.jpg",
+      "title": "তিলের ড্রেসিং দিয়ে তাওয়ায় সেঁকা বেগুন"
+    },
+    {
+      "idMeal": "53275",
+      "strMeal": "Sweet potato salad",
+      "strCategory": "Vegetarian",
+      "strArea": "Turkish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/z458v91763817681.jpg",
+      "title": "মিষ্টি আলু সালাদ"
+    },
+    {
+      "idMeal": "53276",
+      "strMeal": "Apricot & Turkish delight mess",
+      "strCategory": "Dessert",
+      "strArea": "Turkish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/p277uc1764109195.jpg",
+      "title": "এপ্রিকট ও লোকুমের মিষ্টান্ন"
+    },
+    {
+      "idMeal": "53277",
+      "strMeal": "Lamb & apricot meatballs",
+      "strCategory": "Lamb",
+      "strArea": "Turkish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/72fgzj1764109947.jpg",
+      "title": "মেষশাবক এবং এপ্রিকট মাংসবল"
+    },
+    {
+      "idMeal": "53278",
+      "strMeal": "Aubergine & hummus grills",
+      "strCategory": "Vegetarian",
+      "strArea": "Turkish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/zub3s91764110535.jpg",
+      "title": "গ্রিল করা বেগুন ও হামুস"
+    },
+    {
+      "idMeal": "53279",
+      "strMeal": "Baklava with spiced nuts, ricotta & chocolate",
+      "strCategory": "Dessert",
+      "strArea": "Turkish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ytme8t1764111401.jpg",
+      "title": "মসলাদার বাদাম, রিকোটা ও চকোলেটের বাকলাভা"
+    },
+    {
+      "idMeal": "53280",
+      "strMeal": "Poulet Roti a l'Algerienne (Algerian Roast Chicken)",
+      "strCategory": "Chicken",
+      "strArea": "Algerian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/nlxald1764112200.jpg",
+      "title": "পুলেট রোটি এ ল'আলগেরিয়েন (আলজেরিয়ান রোস্ট চিকেন)"
+    },
+    {
+      "idMeal": "53282",
+      "strMeal": "Algerian Carrots",
+      "strCategory": "Side",
+      "strArea": "Algerian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/o2cd4r1764113576.jpg",
+      "title": "আলজেরিয়ান গাজর"
+    },
+    {
+      "idMeal": "53283",
+      "strMeal": "Chtitha Batata (Algerian Potato Stew)",
+      "strCategory": "Vegetarian",
+      "strArea": "Algerian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/q8pu1k1764114334.jpg",
+      "title": "ছিথা বাটা (আলজেরিয়ান আলুর স্টু)"
+    },
+    {
+      "idMeal": "53284",
+      "strMeal": "Algerian Bouzgene Berber Bread with Roasted Pepper Sauce",
+      "strCategory": "Side",
+      "strArea": "Algerian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/se5vhk1764114880.jpg",
+      "title": "রোস্টেড মরিচ সস সহ আলজেরিয়ান বুজেন বারবার রুটি"
+    },
+    {
+      "idMeal": "53285",
+      "strMeal": "Dziriat (Algerian Almond Tarts)",
+      "strCategory": "Dessert",
+      "strArea": "Algerian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ne5wzp1764115568.jpg",
+      "title": "ডিজিয়ারাত (আলজেরিয়ান বাদাম টার্টস)"
+    },
+    {
+      "idMeal": "53286",
+      "strMeal": "Khobz el Dar (Algerian Semolina Bread)",
+      "strCategory": "Side",
+      "strArea": "Algerian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/5u37fy1764116774.jpg",
+      "title": "খোবজ এল দার (আলজেরিয়ান সেমোলিনা রুটি)"
+    },
+    {
+      "idMeal": "53287",
+      "strMeal": "Tajine de Poulet aux Carottes et Patates Douces (Chicken and Sweet Potato Tagine)",
+      "strCategory": "Chicken",
+      "strArea": "Algerian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/d8bfyg1764117503.jpg",
+      "title": "তাজিন ডি পোলেট অক্স ক্যারোটস এবং প্যাটস ডুস (চিকেন এবং মিষ্টি আলু ট্যাগাইন)"
+    },
+    {
+      "idMeal": "53288",
+      "strMeal": "Algerian Flafla (Bell Pepper Salad)",
+      "strCategory": "Vegetarian",
+      "strArea": "Algerian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/tbj1bs1764118062.jpg",
+      "title": "আলজেরিয়ান ফ্লাফ্লা (বেল মরিচ সালাদ)"
+    },
+    {
+      "idMeal": "53289",
+      "strMeal": "Chorba Hamra bel Frik (Algerian Lamb, Tomato, and Freekeh Soup)",
+      "strCategory": "Lamb",
+      "strArea": "Algerian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/p9tebp1764118792.jpg",
+      "title": "চোরা হামরা বেল ফ্রিক (আলজেরিয়ান ল্যাম্ব, টমেটো এবং ফ্রিকেহ স্যুপ)"
+    },
+    {
+      "idMeal": "53290",
+      "strMeal": "Cheese Borek",
+      "strCategory": "Side",
+      "strArea": "Algerian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/oal8x31764119345.jpg",
+      "title": "পনির বোরেক"
+    },
+    {
+      "idMeal": "53291",
+      "strMeal": "Cornes de Gazelle (Gazelle Horns)",
+      "strCategory": "Dessert",
+      "strArea": "Algerian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/0h1b7m1764120235.jpg",
+      "title": "কর্নস ডি গ্যাজেল (গাজেল হর্নস)"
+    },
+    {
+      "idMeal": "53292",
+      "strMeal": "Piernik (Polish gingerbread)",
+      "strCategory": "Dessert",
+      "strArea": "Polish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/kwmdk41764120884.jpg",
+      "title": "পিয়েরনিক (পোলিশ জিঞ্জারব্রেড)"
+    },
+    {
+      "idMeal": "53293",
+      "strMeal": "Pistachio cake",
+      "strCategory": "Dessert",
+      "strArea": "Polish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xvgpng1764121726.jpg",
+      "title": "পেস্তা কেক"
+    },
+    {
+      "idMeal": "53294",
+      "strMeal": "Zapiekanki",
+      "strCategory": "Pork",
+      "strArea": "Polish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/72lmpt1764122511.jpg",
+      "title": "জাপিয়াকাঙ্কি"
+    },
+    {
+      "idMeal": "53295",
+      "strMeal": "Polish chocolate & walnut cake",
+      "strCategory": "Dessert",
+      "strArea": "Polish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/e8ihjp1764123021.jpg",
+      "title": "পোলিশ চকোলেট এবং আখরোট কেক"
+    },
+    {
+      "idMeal": "53296",
+      "strMeal": "Sauerkraut pierogi",
+      "strCategory": "Vegetarian",
+      "strArea": "Polish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ckbx1h1764123606.jpg",
+      "title": "সাউয়েরকাট পিরোগি"
+    },
+    {
+      "idMeal": "53297",
+      "strMeal": "Pomegranate salad",
+      "strCategory": "Vegetarian",
+      "strArea": "Polish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/fqpqml1764359125.jpg",
+      "title": "ডালিম সালাদ"
+    },
+    {
+      "idMeal": "53298",
+      "strMeal": "Polish doughnuts (Pączki)",
+      "strCategory": "Dessert",
+      "strArea": "Polish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/x6jqog1764359857.jpg",
+      "title": "পোলিশ ডোনাট (পঁচকি)"
+    },
+    {
+      "idMeal": "53302",
+      "strMeal": "Slow-roasted ham with lemon, garlic & sage",
+      "strCategory": "Pork",
+      "strArea": "Polish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/w36ets1764362474.jpg",
+      "title": "লেবু, রসুন এবং ঋষি সঙ্গে ধীর-রোস্টেড হ্যাম"
+    },
+    {
+      "idMeal": "53303",
+      "strMeal": "Raspberry mousse",
+      "strCategory": "Dessert",
+      "strArea": "Polish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/v5jrnn1764362830.jpg",
+      "title": "রাস্পবেরি মাউস"
+    },
+    {
+      "idMeal": "53304",
+      "strMeal": "Mini bundt cakes",
+      "strCategory": "Dessert",
+      "strArea": "Polish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/tzt3it1764363293.jpg",
+      "title": "মিনি বান্ড্ট কেক"
+    },
+    {
+      "idMeal": "53305",
+      "strMeal": "Braised stuffed cabbage",
+      "strCategory": "Vegetarian",
+      "strArea": "Polish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/z267f71764364072.jpg",
+      "title": "ব্রেইড স্টাফ বাঁধাকপি"
+    },
+    {
+      "idMeal": "53306",
+      "strMeal": "Pork rib bortsch",
+      "strCategory": "Pork",
+      "strArea": "Polish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/om5hsl1764364721.jpg",
+      "title": "শূকরের পাঁজর দিয়ে বরশ্চ স্যুপ"
+    },
+    {
+      "idMeal": "53307",
+      "strMeal": "Beetroot & red cabbage sauerkraut",
+      "strCategory": "Vegetarian",
+      "strArea": "Polish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ra2k8a1764365055.jpg",
+      "title": "বিট ও লাল বাঁধাকপির সাওয়ারক্রাউট"
+    },
+    {
+      "idMeal": "53308",
+      "strMeal": "Rye bread",
+      "strCategory": "Side",
+      "strArea": "Polish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/lmc6r51764365554.jpg",
+      "title": "রাই রুটি"
+    },
+    {
+      "idMeal": "53309",
+      "strMeal": "Cucumber & fennel salad",
+      "strCategory": "Vegetarian",
+      "strArea": "Polish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ei21r61764365935.jpg",
+      "title": "শসা এবং ফেনেল সালাদ"
+    },
+    {
+      "idMeal": "53310",
+      "strMeal": "Challah",
+      "strCategory": "Side",
+      "strArea": "Polish",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/fm01ky1764366365.jpg",
+      "title": "চাল্লা"
+    },
+    {
+      "idMeal": "53312",
+      "strMeal": "Tangy cabbage slaw",
+      "strCategory": "Vegetarian",
+      "strArea": "Ukrainian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/e2g2r21764367568.jpg",
+      "title": "মুচমুচে টক বাঁধাকপির সালাদ"
+    },
+    {
+      "idMeal": "53313",
+      "strMeal": "Beetroot latkes",
+      "strCategory": "Vegetarian",
+      "strArea": "Ukrainian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/qwicc91764368097.jpg",
+      "title": "বিটরুট ল্যাটেকস"
+    },
+    {
+      "idMeal": "53314",
+      "strMeal": "Sauerkraut pierogii",
+      "strCategory": "Vegetarian",
+      "strArea": "Ukrainian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/gqlxgc1764368767.jpg",
+      "title": "সাওয়ারক্রাউট পিয়েরোগি"
+    },
+    {
+      "idMeal": "53315",
+      "strMeal": "Rosemary braised red cabbage with kabanos",
+      "strCategory": "Pork",
+      "strArea": "Ukrainian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/s1jxzl1764369317.jpg",
+      "title": "রোজমেরি কাবানোসের সাথে লাল বাঁধাকপি ব্রেইড"
+    },
+    {
+      "idMeal": "53316",
+      "strMeal": "Beetroot pancakes",
+      "strCategory": "Dessert",
+      "strArea": "Ukrainian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xlqqhw1764369924.jpg",
+      "title": "বিটরুট প্যানকেক"
+    },
+    {
+      "idMeal": "53318",
+      "strMeal": "Torta de fiambre",
+      "strCategory": "Pork",
+      "strArea": "Uruguayan",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/okl9cm1764371087.jpg",
+      "title": "টর্টা ডি ফিয়াম্বার"
+    },
+    {
+      "idMeal": "53320",
+      "strMeal": "Chocolate alfajores",
+      "strCategory": "Dessert",
+      "strArea": "Uruguayan",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/k9o0xr1764373018.jpg",
+      "title": "চকোলেট আলফাজোর"
+    },
+    {
+      "idMeal": "53321",
+      "strMeal": "Vanilla alfajores",
+      "strCategory": "Dessert",
+      "strArea": "Uruguayan",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/3wnyvh1764373818.jpg",
+      "title": "ভ্যানিলা আলফাজোর"
+    },
+    {
+      "idMeal": "53322",
+      "strMeal": "Flan",
+      "strCategory": "Dessert",
+      "strArea": "Uruguayan",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/0s80wo1764374393.jpg",
+      "title": "ফ্ল্যান"
+    },
+    {
+      "idMeal": "53323",
+      "strMeal": "Postre Chajá",
+      "strCategory": "Dessert",
+      "strArea": "Uruguayan",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wii0591764375062.jpg",
+      "title": "পোস্টরে চাজা"
+    },
+    {
+      "idMeal": "53324",
+      "strMeal": "Chocolate empanadas",
+      "strCategory": "Dessert",
+      "strArea": "Uruguayan",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/u9ezi21764375474.jpg",
+      "title": "চকোলেট এম্পানাডাস"
+    },
+    {
+      "idMeal": "53325",
+      "strMeal": "Venezuelan Arepas",
+      "strCategory": "Side",
+      "strArea": "Venezuela",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/3hcy191764376285.jpg",
+      "title": "ভেনেজুয়েলান আরেপাস"
+    },
+    {
+      "idMeal": "53327",
+      "strMeal": "Venezuelan Coconut Chicken",
+      "strCategory": "Chicken",
+      "strArea": "Venezuela",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/z2sw3o1764378271.jpg",
+      "title": "ভেনেজুয়েলান নারকেল চিকেন"
+    },
+    {
+      "idMeal": "53330",
+      "strMeal": "Cassava pizza",
+      "strCategory": "Pork",
+      "strArea": "Venezuela",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/lrfdwz1764438393.jpg",
+      "title": "কাসাভা পিৎজা"
+    },
+    {
+      "idMeal": "53331",
+      "strMeal": "Oatmeal pancakes",
+      "strCategory": "Breakfast",
+      "strArea": "Venezuela",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/c400ok1764439058.jpg",
+      "title": "ওটমিল প্যানকেকস"
+    },
+    {
+      "idMeal": "53333",
+      "strMeal": "Passion fruit mousse",
+      "strCategory": "Dessert",
+      "strArea": "Venezuela",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/gkcdpl1764441325.jpg",
+      "title": "আবেগ ফল মাউস"
+    },
+    {
+      "idMeal": "53336",
+      "strMeal": "Molasses Baked Beans",
+      "strCategory": "Vegetarian",
+      "strArea": "Canadian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/9tddhg1764443699.jpg",
+      "title": "গুড় বেকড মটরশুটি"
+    },
+    {
+      "idMeal": "53337",
+      "strMeal": "Saskatoon Pie",
+      "strCategory": "Dessert",
+      "strArea": "Canadian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/5xdrkw1764444472.jpg",
+      "title": "সাস্কাটুন পাই"
+    },
+    {
+      "idMeal": "53338",
+      "strMeal": "Date squares",
+      "strCategory": "Dessert",
+      "strArea": "Canadian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/u4scbo1764446514.jpg",
+      "title": "তারিখ স্কোয়ার"
+    },
+    {
+      "idMeal": "53339",
+      "strMeal": "Jam jam cookies",
+      "strCategory": "Dessert",
+      "strArea": "Canadian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/sktequ1764447186.jpg",
+      "title": "জ্যাম জ্যাম কুকিজ"
+    },
+    {
+      "idMeal": "53340",
+      "strMeal": "Hodge Podge",
+      "strCategory": "Vegetarian",
+      "strArea": "Canadian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xihv0c1764447887.jpg",
+      "title": "হজ পজ"
+    },
+    {
+      "idMeal": "53341",
+      "strMeal": "Flapper Pie",
+      "strCategory": "Dessert",
+      "strArea": "Canadian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/6ht8141764786479.jpg",
+      "title": "ফ্ল্যাপার পাই"
+    },
+    {
+      "idMeal": "53342",
+      "strMeal": "Figgy Duff",
+      "strCategory": "Dessert",
+      "strArea": "Canadian",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/kzi6p51764787198.jpg",
+      "title": "ফিগি ডাফ"
+    },
+    {
+      "idMeal": "53344",
+      "strMeal": "Jamaican Sweet Potato Pudding",
+      "strCategory": "Dessert",
+      "strArea": "Jamaican",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xj9sa81764788866.jpg",
+      "title": "জ্যামাইকান মিষ্টি আলু পুডিং"
+    },
+    {
+      "idMeal": "53345",
+      "strMeal": "Jamaican Curry Chicken Recipe",
+      "strCategory": "Chicken",
+      "strArea": "Jamaican",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/o5fuq51764789643.jpg",
+      "title": "জ্যামাইকান কারি চিকেন রেসিপি"
+    },
+    {
+      "idMeal": "53346",
+      "strMeal": "Grape Nut Ice Cream",
+      "strCategory": "Dessert",
+      "strArea": "Jamaican",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/1xscby1764790242.jpg",
+      "title": "আঙ্গুর বাদাম আইসক্রিম"
+    },
+    {
+      "idMeal": "53347",
+      "strMeal": "No-Churn Rum Raisin Ice Cream",
+      "strCategory": "Dessert",
+      "strArea": "Jamaican",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/s9qyzd1764790772.jpg",
+      "title": "নো-চার্ন রাম কিসিন আইসক্রিম"
+    },
+    {
+      "idMeal": "53348",
+      "strMeal": "Jamaican Spice Bun Recipe",
+      "strCategory": "Dessert",
+      "strArea": "Jamaican",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/08c5f41764791918.jpg",
+      "title": "জ্যামাইকান স্পাইস বান রেসিপি"
+    },
+    {
+      "idMeal": "53349",
+      "strMeal": "Jamaican Pepper Shrimp",
+      "strCategory": "Seafood",
+      "strArea": "Jamaican",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/bx07m71764792853.jpg",
+      "title": "জ্যামাইকান মরিচ চিংড়ি"
+    },
+    {
+      "idMeal": "53351",
+      "strMeal": "Jamaican Banana Fritters",
+      "strCategory": "Dessert",
+      "strArea": "Jamaican",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ul2uy31764794321.jpg",
+      "title": "জ্যামাইকান কলা ফ্রিটার্স"
+    },
+    {
+      "idMeal": "53352",
+      "strMeal": "Jamaican Instant Pot Rice and Beans",
+      "strCategory": "Vegetarian",
+      "strArea": "Jamaican",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/11bvtm1764795135.jpg",
+      "title": "ইনস্ট্যান্ট পটে জ্যামাইকান ভাত ও বিনস"
+    },
+    {
+      "idMeal": "53353",
+      "strMeal": "Jamaican Boiled Dumplings",
+      "strCategory": "Side",
+      "strArea": "Jamaican",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/tsdbcq1764795636.jpg",
+      "title": "জ্যামাইকান সেদ্ধ ডাম্পলিং"
+    },
+    {
+      "idMeal": "53354",
+      "strMeal": "Jamaican Curry Goat",
+      "strCategory": "Goat",
+      "strArea": "Jamaican",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/uc9qp11764796575.jpg",
+      "title": "জ্যামাইকান কারি ছাগল"
+    },
+    {
+      "idMeal": "53355",
+      "strMeal": "Jamaican Festival (Sweet Dumpling)",
+      "strCategory": "Side",
+      "strArea": "Jamaican",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/g6xb8m1764875029.jpg",
+      "title": "জ্যামাইকান ফেস্টিভ্যাল (মিষ্টি ভাজা ডাম্পলিং)"
+    },
+    {
+      "idMeal": "53356",
+      "strMeal": "Jamaican Fried Dumplings",
+      "strCategory": "Side",
+      "strArea": "Jamaican",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/dd7t4d1764877271.jpg",
+      "title": "জ্যামাইকান ভাজা ডাম্পলিংস"
+    },
+    {
+      "idMeal": "53357",
+      "strMeal": "Jamaican Rice and Peas",
+      "strCategory": "Vegetarian",
+      "strArea": "Jamaican",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/pkyvrn1764878267.jpg",
+      "title": "জ্যামাইকান রাইস অ্যান্ড মটরশুটি"
+    },
+    {
+      "idMeal": "53358",
+      "strMeal": "Chicken Mandi",
+      "strCategory": "Chicken",
+      "strArea": "India",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/er4d081765186828.jpg",
+      "title": "চিকেন মান্ডি"
+    },
+    {
+      "idMeal": "53360",
+      "strMeal": "Caribbean Tamarind balls",
+      "strCategory": "Dessert",
+      "strArea": "Jamaican",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/z1hz7z1765316430.jpg",
+      "title": "ক্যারিবিয়ান তামারিন্দ বল"
+    },
+    {
+      "idMeal": "53361",
+      "strMeal": "Callaloo and SaltFish",
+      "strCategory": "Side",
+      "strArea": "Jamaican",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/73o3vq1765317873.jpg",
+      "title": "ক্যালালু এবং সল্টফিশ"
+    },
+    {
+      "idMeal": "53362",
+      "strMeal": "Jamaican Curry Shrimp Recipe",
+      "strCategory": "Seafood",
+      "strArea": "Jamaican",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/n7h5zs1765318909.jpg",
+      "title": "জ্যামাইকান তরকারি চিংড়ি রেসিপি"
+    },
+    {
+      "idMeal": "53363",
+      "strMeal": "Jamaican Cornmeal Porridge",
+      "strCategory": "Breakfast",
+      "strArea": "Jamaican",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/sng9bm1765320170.jpg",
+      "title": "জ্যামাইকান কর্নমিল পোরিজ"
+    },
+    {
+      "idMeal": "53364",
+      "strMeal": "Jamaican Steamed Cabbage",
+      "strCategory": "Side",
+      "strArea": "Jamaican",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/paejva1765321314.jpg",
+      "title": "জ্যামাইকান স্টিমড বাঁধাকপি"
+    },
+    {
+      "idMeal": "53365",
+      "strMeal": "Chinese Orange Chicken",
+      "strCategory": "Chicken",
+      "strArea": "Chinese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/s73ytv1765567838.jpg",
+      "title": "চীনা কমলা চিকেন"
+    },
+    {
+      "idMeal": "53367",
+      "strMeal": "Chicken Fried Rice",
+      "strCategory": "Chicken",
+      "strArea": "Chinese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wuyd2h1765655837.jpg",
+      "title": "চিকেন ফ্রাইড রাইস"
+    },
+    {
+      "idMeal": "53368",
+      "strMeal": "Singapore Noodles with Shrimp",
+      "strCategory": "Seafood",
+      "strArea": "Chinese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/f3cxnc1765656994.jpg",
+      "title": "চিংড়ি সঙ্গে সিঙ্গাপুর নুডলস"
+    },
+    {
+      "idMeal": "53369",
+      "strMeal": "Silken Tofu with Sesame Soy Sauce",
+      "strCategory": "Vegetarian",
+      "strArea": "Chinese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/j9nray1765657692.jpg",
+      "title": "তিল ও সয়া সসে নরম টোফু"
+    },
+    {
+      "idMeal": "53371",
+      "strMeal": "Sichuan Style Stir-Fried Chinese Long Beans",
+      "strCategory": "Vegetarian",
+      "strArea": "Chinese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/i0610h1765659464.jpg",
+      "title": "সিচুয়ান স্টাইল নাড়ুন-ভাজা চীনা দীর্ঘ মটরশুটি"
+    },
+    {
+      "idMeal": "53372",
+      "strMeal": "Chinese Tomato Egg Stir Fry",
+      "strCategory": "Vegetarian",
+      "strArea": "Chinese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/rwvw8q1765660071.jpg",
+      "title": "চীনা টমেটো ডিম নাড়ি ফ্রাই"
+    },
+    {
+      "idMeal": "53373",
+      "strMeal": "Air Fryer Egg Rolls",
+      "strCategory": "Side",
+      "strArea": "Chinese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/grhn401765687086.jpg",
+      "title": "এয়ার ফ্রায়ার ডিম রোলস"
+    },
+    {
+      "idMeal": "53374",
+      "strMeal": "Sichuan Eggplant",
+      "strCategory": "Vegetarian",
+      "strArea": "Chinese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/1oz4nb1765687990.jpg",
+      "title": "সিচুয়ান বেগন"
+    },
+    {
+      "idMeal": "53375",
+      "strMeal": "Shrimp With Snow Peas",
+      "strCategory": "Seafood",
+      "strArea": "Chinese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/fpl3mv1766433431.jpg",
+      "title": "তুষার মটর সঙ্গে চিংড়ি"
+    },
+    {
+      "idMeal": "53376",
+      "strMeal": "Sweet and Sour Chicken",
+      "strCategory": "Chicken",
+      "strArea": "Chinese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/arzs741766434335.jpg",
+      "title": "মিষ্টি এবং টক চিকেন"
+    },
+    {
+      "idMeal": "53377",
+      "strMeal": "Napa Cabbage with Dried Shrimp",
+      "strCategory": "Seafood",
+      "strArea": "Chinese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/9nh4dl1766435484.jpg",
+      "title": "শুকনো চিংড়ি সঙ্গে নাপা বাঁধাকপি"
+    },
+    {
+      "idMeal": "53378",
+      "strMeal": "Sesame Cucumber Salad",
+      "strCategory": "Side",
+      "strArea": "Chinese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/93iok31766436070.jpg",
+      "title": "তিল শসা সালাদ"
+    },
+    {
+      "idMeal": "53379",
+      "strMeal": "Dutch poffertjes (mini pancakes)",
+      "strCategory": "Breakfast",
+      "strArea": "Netherlands",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/oaqz9f1766593912.jpg",
+      "title": "ডাচ পফার্টজেস (মিনি প্যানকেক)"
+    },
+    {
+      "idMeal": "53380",
+      "strMeal": "Apple cake",
+      "strCategory": "Dessert",
+      "strArea": "Netherlands",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/c0gmo31766594751.jpg",
+      "title": "অ্যাপল কেক"
+    },
+    {
+      "idMeal": "53381",
+      "strMeal": "Gevulde speculaas",
+      "strCategory": "Dessert",
+      "strArea": "Netherlands",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/rw64di1766595573.jpg",
+      "title": "গেবুলদে স্পেকুলাস"
+    },
+    {
+      "idMeal": "53382",
+      "strMeal": "Dutch stroopwafel",
+      "strCategory": "Dessert",
+      "strArea": "Netherlands",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/8cvkcz1766596315.jpg",
+      "title": "ডাচ স্ট্রোপওয়াফেল"
+    },
+    {
+      "idMeal": "53383",
+      "strMeal": "Ramen Noodles with Boiled Egg",
+      "strCategory": "Miscellaneous",
+      "strArea": "Chinese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ip5xtp1769779958.jpg",
+      "title": "সেদ্ধ ডিম দিয়ে রামেন নুডলস"
+    },
+    {
+      "idMeal": "53385",
+      "strMeal": "Boterkoek (Dutch Butter Cake)",
+      "strCategory": "Dessert",
+      "strArea": "Netherlands",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/tkwxmv1777540463.jpg",
+      "title": "বোটারকোক (ডাচ বাটার কেক)"
+    },
+    {
+      "idMeal": "53386",
+      "strMeal": "Dutch Apple Pie",
+      "strCategory": "Dessert",
+      "strArea": "Netherlands",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/zy4fs51777540384.jpg",
+      "title": "ডাচ অ্যাপল পাই"
+    },
+    {
+      "idMeal": "53387",
+      "strMeal": "Dutch Spiced Breakfast Cake (Ontbijtkoek)",
+      "strCategory": "Dessert",
+      "strArea": "Netherlands",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/uwq8001777540502.jpg",
+      "title": "ডাচ মসলাদার নাশতার কেক (অন্টবাইটকুক)"
+    },
+    {
+      "idMeal": "53388",
+      "strMeal": "Runner Bean Mash (Snijbonen Stamppot)",
+      "strCategory": "Side",
+      "strArea": "Netherlands",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/urq5w21777540535.jpg",
+      "title": "রানার বিন ম্যাশ (স্নাইজবোনেন স্ট্যাম্পপট)"
+    },
+    {
+      "idMeal": "53389",
+      "strMeal": "Apple Potato Mash (Hete bliksem) ",
+      "strCategory": "Side",
+      "strArea": "Netherlands",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/pa03n41777540582.jpg",
+      "title": "আপেল ও আলুর মাখা (হেতে ব্লিকসেম)"
+    },
+    {
+      "idMeal": "53391",
+      "strMeal": "Traditional Dutch rice tart (rijstevlaai)",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/x8opo81777582259.jpg",
+      "title": "ঐতিহ্যবাহী ডাচ ধানের টার্ট (রিজ্তেভলাই)"
+    },
+    {
+      "idMeal": "53392",
+      "strMeal": "Arnhemse meisjes",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/y4t9zg1777628842.jpg",
+      "title": "আর্নহেমেস মেইজেস"
+    },
+    {
+      "idMeal": "53393",
+      "strMeal": "Dutch doughnuts",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/cz1d6v1777627421.jpg",
+      "title": "ডাচ ডোনাট"
+    },
+    {
+      "idMeal": "53394",
+      "strMeal": "Zeeuwse bolussen",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/qawvoy1777627952.jpg",
+      "title": "জিউস বোলুসেন"
+    },
+    {
+      "idMeal": "53395",
+      "strMeal": "Slagroomtaart",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wxfmk41777628643.jpg",
+      "title": "স্ল্যাগরুমটার্ট"
+    },
+    {
+      "idMeal": "53396",
+      "strMeal": "Baghlaw-e-Khanagi",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/bjtjyl1779552068.jpg",
+      "title": "বাঘলা-ই-খানাগি"
+    },
+    {
+      "idMeal": "53397",
+      "strMeal": "Haft Mewa Recipe",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/io2u3z1779551885.jpg",
+      "title": "হাফ মেওয়া রেসিপি"
+    },
+    {
+      "idMeal": "53398",
+      "strMeal": "Kadu Borani",
+      "strCategory": "Vegetarian",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/walmi81779552709.jpg",
+      "title": "কাদু বোরানি"
+    },
+    {
+      "idMeal": "53399",
+      "strMeal": "Firni",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/dm8kee1779553541.jpg",
+      "title": "ফির্নি"
+    },
+    {
+      "idMeal": "53400",
+      "strMeal": "Mastawa Lamb and Rice",
+      "strCategory": "Lamb",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/4kzx4d1779554755.jpg",
+      "title": "মাস্তাওয়া ল্যাম্ব এবং রাইস"
+    },
+    {
+      "idMeal": "53401",
+      "strMeal": "Bolani with Potato Filling",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/de0sns1779555283.jpg",
+      "title": "আলু ভর্তি সঙ্গে বোলানি"
+    },
+    {
+      "idMeal": "53402",
+      "strMeal": "Mantu Afghan Dumpling",
+      "strCategory": "Starter",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/oemdp11779556068.jpg",
+      "title": "মান্টু আফগান ডাম্পলিং"
+    },
+    {
+      "idMeal": "53403",
+      "strMeal": "Muraba-E-Kadu (Pumpkin Jam)",
+      "strCategory": "Miscellaneous",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ug6bwk1779556566.jpg",
+      "title": "মুরাবা-ই-কাদু (পুম্পকিন জ্যাম)"
+    },
+    {
+      "idMeal": "53404",
+      "strMeal": "Tavë Kosi Baked Lamb and Yogurt",
+      "strCategory": "Lamb",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/a1mi7t1779643816.jpg",
+      "title": "তাভে কোসি (দইয়ে বেক করা ভেড়ার মাংস)"
+    },
+    {
+      "idMeal": "53405",
+      "strMeal": "Tavë me Presh ska Mish Meatless Leek Bake",
+      "strCategory": "Vegetarian",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/p5m3w21779644533.jpg",
+      "title": "মাংস ছাড়া লিক ও চালের বেক"
+    },
+    {
+      "idMeal": "53406",
+      "strMeal": "Arra të Mbushura me Fik Walnut Stuffed Figs (with Fig Syrup)",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/dokbyt1779645030.jpg",
+      "title": "আখরোট ভরা ডুমুর ও ডুমুরের সিরাপ"
+    },
+    {
+      "idMeal": "53407",
+      "strMeal": "Lakror me Kungull Summer Squash Pie",
+      "strCategory": "Vegetarian",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ae4rwb1779645576.jpg",
+      "title": "লাকরোর মে কুঙ্গুল (স্কোয়াশের পাই)"
+    },
+    {
+      "idMeal": "53408",
+      "strMeal": "Kulaç Soda Bread",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/9aia021779646058.jpg",
+      "title": "কুলা সোডা রুটি"
+    },
+    {
+      "idMeal": "53409",
+      "strMeal": "Shendetlie Honey and Nut Cake",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/fx0exq1779646651.jpg",
+      "title": "শেনদেতলি (মধু ও বাদামের কেক)"
+    },
+    {
+      "idMeal": "53410",
+      "strMeal": "Presh me Oriz Leek and Rice Bake",
+      "strCategory": "Lamb",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/sjfgbc1779647169.jpg",
+      "title": "আমাকে আপনারা ওরিজ লিক এবং রাইস বেককে প্রিশ করুন"
+    },
+    {
+      "idMeal": "53411",
+      "strMeal": "Dolma Japrak Stuffed Vine Leaves",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/lqshrh1779648160.jpg",
+      "title": "ডলমা জাপ্রাক স্টাফড ভাইন পাতা"
+    },
+    {
+      "idMeal": "53413",
+      "strMeal": "Flija Layered Pancake / Crepe",
+      "strCategory": "Breakfast",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/eqnf3p1779649407.jpg",
+      "title": "ফ্লিয়া (স্তরে স্তরে বেক করা প্যানকেক)"
+    },
+    {
+      "idMeal": "53414",
+      "strMeal": "Kurabie Butter Cookies",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/qidask1779650423.jpg",
+      "title": "কুরাবি মাখন কুকিজ"
+    },
+    {
+      "idMeal": "53415",
+      "strMeal": "Torrijas",
+      "strCategory": "Breakfast",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/927vvp1779732018.jpg",
+      "title": "টরিজাস"
+    },
+    {
+      "idMeal": "53416",
+      "strMeal": "Trinxat (Potato, Cabbage and Bacon Hash)",
+      "strCategory": "Pork",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/khpso71779732715.jpg",
+      "title": "ট্রিঙ্কস্যাট (আলু, বাঁধাকপি এবং বেকন হাশ)"
+    },
+    {
+      "idMeal": "53417",
+      "strMeal": "Pa Amb Tomaquet (Bread with Tomato)",
+      "strCategory": "Vegetarian",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/lz9rw91779733434.jpg",
+      "title": "পা অ্যাম্ব তোমাকেট (টমাটো দিয়ে রুটি)"
+    },
+    {
+      "idMeal": "53418",
+      "strMeal": "Cambodian Stir-fried Morning Glory with Pork, Fermented Soybeans, and Garlic",
+      "strCategory": "Pork",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wympxc1779734808.jpg",
+      "title": "শুয়োরের মাংস, গাঁজন সয়াবিন এবং রসুনের সাথে কম্বোডিয়ান নাড়ি-ভাজা মর্নিং গ্লোরি"
+    },
+    {
+      "idMeal": "53419",
+      "strMeal": "Crispy fried fish with ginger and fermented soybeans (trey chien chuon)",
+      "strCategory": "Seafood",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/9q1ci41779735714.jpg",
+      "title": "আদা এবং গাঁজনযুক্ত সয়াবিন সহ মুচমুচে ভাজা মাছ (ট্রে চিয়েন চুওন)"
+    },
+    {
+      "idMeal": "53420",
+      "strMeal": "Cambodian Waffles (Num Poum)",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/h7zrys1779736460.jpg",
+      "title": "কম্বোডিয়ান ওয়াফলস (নুম পুম)"
+    },
+    {
+      "idMeal": "53422",
+      "strMeal": "Num E (Sticky Rice Balls in Sugar Syrup and Coconut Cream)",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/5572yt1779739329.jpg",
+      "title": "নাম ই (সুগার সিরাপ এবং নারকেল ক্রিমে স্টিকি রাইস বল)"
+    },
+    {
+      "idMeal": "53423",
+      "strMeal": "Meang Nem",
+      "strCategory": "Seafood",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/5rk8vc1779740302.jpg",
+      "title": "মেয়াং নেম"
+    },
+    {
+      "idMeal": "53424",
+      "strMeal": "Laos Plantain Coconut Bake (Flourless Muffin)",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/x7cbsp1779811798.jpg",
+      "title": "লাওস প্ল্যান্টেন নারকেল বেক (ফ্লোরলেস মাফিন)"
+    },
+    {
+      "idMeal": "53425",
+      "strMeal": "Authentic Laos Tapioca Pudding with Bananas",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/5pmn0g1779813285.jpg",
+      "title": "কলা সঙ্গে খাঁটি লাওস তাপিওকা পুডিং"
+    },
+    {
+      "idMeal": "53426",
+      "strMeal": "Lao Som Pak Pickled Cabbage",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/44pjrn1779814409.jpg",
+      "title": "লাও সোম পাক আচার বাঁধাকপি"
+    },
+    {
+      "idMeal": "53427",
+      "strMeal": "Lao Naem Khao",
+      "strCategory": "Pork",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/0dypw51779817467.jpg",
+      "title": "লাও নায়েম খাও"
+    },
+    {
+      "idMeal": "53428",
+      "strMeal": "Camaro Grelhado Com Molho Cru (Grilled Prawns with Green Onion Sauce)",
+      "strCategory": "Seafood",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/jg4r991779916649.jpg",
+      "title": "ক্যামারো গ্রেলহাডো কম মোলহো ক্রু (সবুজ পেঁয়াজ সসের সাথে গ্রিলড প্রন)"
+    },
+    {
+      "idMeal": "53429",
+      "strMeal": "Paracuca (Roasted Peanuts)",
+      "strCategory": "Starter",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/vgsipt1779917593.jpg",
+      "title": "প্যারাকুকা (রোস্টেড চিনাবাদাম)"
+    },
+    {
+      "idMeal": "53430",
+      "strMeal": "Antiguan Breakfast (Chop Up and ‘Saltfish’)",
+      "strCategory": "Breakfast",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/jvjnoh1780086318.jpg",
+      "title": "অ্যান্টিগুয়ান ব্রেকফাস্ট (চপ আপ এবং 'সল্টফিশ')"
+    },
+    {
+      "idMeal": "53431",
+      "strMeal": "Corn on the cob with lime, green chilli and coconut butter",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/brhaoj1780086661.jpg",
+      "title": "চুন, সবুজ মরিচ এবং নারকেল মাখন সঙ্গে কোব উপর ভুট্টা"
+    },
+    {
+      "idMeal": "53432",
+      "strMeal": "Slow-cooked, Wadadli-spiced Cubano pork belly",
+      "strCategory": "Pork",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/t1hg8s1780087329.jpg",
+      "title": "ধীর রান্না করা, ওয়াদাদলি-মসকৃত কিউবানো শুয়োরের পেট"
+    },
+    {
+      "idMeal": "53433",
+      "strMeal": "Mango chow",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/8hx4fi1780087744.jpg",
+      "title": "আম চৌ"
+    },
+    {
+      "idMeal": "53434",
+      "strMeal": "Koulenje",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xajyjk1780091885.jpg",
+      "title": "কুলেনজে"
+    },
+    {
+      "idMeal": "53435",
+      "strMeal": "Stuffed Grape Leaves",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/oga0ax1780089591.jpg",
+      "title": "স্টাফড আঙ্গুর পাতা"
+    },
+    {
+      "idMeal": "53436",
+      "strMeal": "Jajek",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/8x0vgs1780090328.jpg",
+      "title": "জাজেক"
+    },
+    {
+      "idMeal": "53437",
+      "strMeal": "Leg of Lamb Armenian-Style",
+      "strCategory": "Lamb",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/vy6k391780090969.jpg",
+      "title": "ল্যাম্ব আর্মেনীয় স্টাইলের পা"
+    },
+    {
+      "idMeal": "53438",
+      "strMeal": "Bolita di Keshi",
+      "strCategory": "Miscellaneous",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/skzd0x1780091674.jpg",
+      "title": "বলিতা ডি কেশি"
+    },
+    {
+      "idMeal": "53439",
+      "strMeal": "Arepa",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ejht7k1780092390.jpg",
+      "title": "আরেপা (ভুট্টার রুটি)"
+    },
+    {
+      "idMeal": "53440",
+      "strMeal": "Balchi di Pisca",
+      "strCategory": "Seafood",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/qqwhw51780093126.jpg",
+      "title": "বালচি ডি পিসকা"
+    },
+    {
+      "idMeal": "53441",
+      "strMeal": "Banana den Forno",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/6v583k1780093743.jpg",
+      "title": "কলা ডেন ফরনো"
+    },
+    {
+      "idMeal": "53442",
+      "strMeal": "Cheese Sticks",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/7i6csk1780094394.jpg",
+      "title": "পনির লাঠি"
+    },
+    {
+      "idMeal": "53444",
+      "strMeal": "Tirolean Dumplings",
+      "strCategory": "Pork",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/jbw8m11780155348.jpg",
+      "title": "তিরোলিয়ান ডাম্পলিংস"
+    },
+    {
+      "idMeal": "53445",
+      "strMeal": "Kaspressknödel - Cheese Dumplings",
+      "strCategory": "Vegetarian",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/x26z3y1780155760.jpg",
+      "title": "কাসপ্রেসক্ন্যোডেল (চিজের ডাম্পলিং)"
+    },
+    {
+      "idMeal": "53448",
+      "strMeal": "Tendir Choreyi (Tandoori Bread)",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/5mfmh01780158856.jpg",
+      "title": "টেন্ডির কোরেই (তান্ডুরি রুটি)"
+    },
+    {
+      "idMeal": "53449",
+      "strMeal": "Kelem dolmasi",
+      "strCategory": "Lamb",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/7vdtqi1780160088.jpg",
+      "title": "কেলেম ডলমাসি"
+    },
+    {
+      "idMeal": "53450",
+      "strMeal": "Grits",
+      "strCategory": "Breakfast",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/bfok4w1780242078.jpg",
+      "title": "গ্রিটস"
+    },
+    {
+      "idMeal": "53451",
+      "strMeal": "Bangladeshi fish curry with daikon",
+      "strCategory": "Seafood",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/r7mcjm1780261264.jpg",
+      "title": "সাদা মুলা দিয়ে বাংলাদেশি মাছের ঝোল"
+    },
+    {
+      "idMeal": "53452",
+      "strMeal": "Handesh – Bangladeshi rice flour and date molasses cakes",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/vfybi01780261706.jpg",
+      "title": "সিলেটি হান্দেশ (খেজুর গুড়ের পিঠা)"
+    },
+    {
+      "idMeal": "53453",
+      "strMeal": "Bengali Chicken Curry with Potatoes",
+      "strCategory": "Chicken",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/9ya6o71780262651.jpg",
+      "title": "আলু দিয়ে বাংলা চিকেন কারি"
+    },
+    {
+      "idMeal": "53454",
+      "strMeal": "Breadfruit in Butter Sauce Recipe",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/z672jx1780263633.jpg",
+      "title": "মাখনের সসে ব্রেডফ্রুট"
+    },
+    {
+      "idMeal": "53455",
+      "strMeal": "Chicken Liver Pate Recipe",
+      "strCategory": "Chicken",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/hob03q1780264260.jpg",
+      "title": "চিকেন লিভার পেট রেসিপি"
+    },
+    {
+      "idMeal": "53456",
+      "strMeal": "Bajan Salt Bread Recipe",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/sr7chd1780264758.jpg",
+      "title": "বাজন লবণ রুটি রেসিপি"
+    },
+    {
+      "idMeal": "53458",
+      "strMeal": "Breadfruit in Butter Sauce",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/6utn1w1782237402.jpg",
+      "title": "মাখনের সসে ব্রেডফ্রুট"
+    },
+    {
+      "idMeal": "53459",
+      "strMeal": "Chicken and Potato Roti",
+      "strCategory": "Chicken",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/mp9z0i1782238092.jpg",
+      "title": "চিকেন এবং আলু রোটি"
+    },
+    {
+      "idMeal": "53460",
+      "strMeal": "Bajan Sweet Bread",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/5vhbzt1782239221.jpg",
+      "title": "বাজান মিষ্টি রুটি"
+    },
+    {
+      "idMeal": "53461",
+      "strMeal": "Macaroni Pie",
+      "strCategory": "Pasta",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/kpiu4t1782242131.jpg",
+      "title": "ম্যাকারোনি পাই"
+    },
+    {
+      "idMeal": "53462",
+      "strMeal": "Cinnamon Roll Cookies",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/txce0y1782494894.jpg",
+      "title": "দারুচিনি রোল কুকিজ"
+    },
+    {
+      "idMeal": "53464",
+      "strMeal": "Flemish Hutsepot",
+      "strCategory": "Pork",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/2lywl71782496853.jpg",
+      "title": "ফ্লেমিশ হাটসেপট"
+    },
+    {
+      "idMeal": "53465",
+      "strMeal": "Frog Legs Recipe in Garlic Butter",
+      "strCategory": "Miscellaneous",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/qcprt21782497529.jpg",
+      "title": "রসুন মাখন মধ্যে ব্যাঙ পা রেসিপি"
+    },
+    {
+      "idMeal": "53466",
+      "strMeal": "Belgian Waterzooi Chicken",
+      "strCategory": "Chicken",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/nmxec11782498644.jpg",
+      "title": "বেলজিয়ান চিকেন ওয়াটারজোই"
+    },
+    {
+      "idMeal": "53467",
+      "strMeal": "Liegeoise Salad",
+      "strCategory": "Vegetarian",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ji3mho1782499823.jpg",
+      "title": "লিগোয়াস সালাদ"
+    },
+    {
+      "idMeal": "53468",
+      "strMeal": "Belgian Stoemp",
+      "strCategory": "Pork",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/byolko1782500400.jpg",
+      "title": "বেলজিয়ান স্টোম্প"
+    },
+    {
+      "idMeal": "53471",
+      "strMeal": "Phaphatha Flatbreads",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/um1phx1782504510.jpg",
+      "title": "ফাফাথা ফ্ল্যাটব্রেডস"
+    },
+    {
+      "idMeal": "53472",
+      "strMeal": "Madombi: Dumplings from Botswana",
+      "strCategory": "Miscellaneous",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/bjeq6g1782505296.jpg",
+      "title": "মাদোবি: বতসোয়ানা থেকে ডাম্পলিংস"
+    },
+    {
+      "idMeal": "53473",
+      "strMeal": "Curried Spinach from Botswana",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/lyr07q1782505714.jpg",
+      "title": "বতসোয়ানার পালং শাকের তরকারি"
+    },
+    {
+      "idMeal": "53474",
+      "strMeal": "Magwinya: Doughnut Bites from Botswana",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/4ae5tp1782506270.jpg",
+      "title": "ম্যাগউইনিয়া: বতসোয়ানা থেকে ডোনাট কামড়"
+    },
+    {
+      "idMeal": "53475",
+      "strMeal": "Brazilian chocolate truffles - brigadeiro",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/dg7tad1782588053.jpg",
+      "title": "ব্রিগাদেইরো (ব্রাজিলের চকোলেট ট্রাফল)"
+    },
+    {
+      "idMeal": "53476",
+      "strMeal": "Brazilian cheese bread (pão de queijo)",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/sl7cr91782588539.jpg",
+      "title": "পাঁও দে কেইজো (ব্রাজিলের চিজ রুটি)"
+    },
+    {
+      "idMeal": "53477",
+      "strMeal": "Coconut quindim",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/46uazv1782588877.jpg",
+      "title": "নারকেল কুইন্ডিম"
+    },
+    {
+      "idMeal": "53478",
+      "strMeal": "Grilled corn with garlic mayo & grated cheese",
+      "strCategory": "Vegetarian",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/k1if4d1782589892.jpg",
+      "title": "রসুন-মেয়ো ও কোরানো চিজ দিয়ে গ্রিল করা ভুট্টা"
+    },
+    {
+      "idMeal": "53479",
+      "strMeal": "Smoky tomato pepper salsa",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/hkz4k71782590338.jpg",
+      "title": "স্মোকি টমেটো মরিচ সালসা"
+    },
+    {
+      "idMeal": "53480",
+      "strMeal": "Creamy Aji green sauce",
+      "strCategory": "Vegetarian",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/81j8iu1782590903.jpg",
+      "title": "ক্রিমি আজি সবুজ সস"
+    },
+    {
+      "idMeal": "53481",
+      "strMeal": "Bahia-style Moqueca prawn stew",
+      "strCategory": "Seafood",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/e2kcut1782591669.jpg",
+      "title": "বাহিয়া-স্টাইল মোকেকা প্রন স্ট্যু"
+    },
+    {
+      "idMeal": "53483",
+      "strMeal": "Acaraje black-eyed pea fritters with shrimp filling",
+      "strCategory": "Seafood",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/dxs5t71782678369.jpg",
+      "title": "চিংড়ি ভর্তি সঙ্গে আকারাজে কালো চোখের মটর ফ্রাইটার"
+    },
+    {
+      "idMeal": "53484",
+      "strMeal": "Simple heart of palm & tomato salad",
+      "strCategory": "Starter",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/7whfgi1782678933.jpg",
+      "title": "পাম এবং টমেটো সালাদের সহজ হৃদয়"
+    },
+    {
+      "idMeal": "53485",
+      "strMeal": "Brazilian carrot cake",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/h68o161782679437.jpg",
+      "title": "ব্রাজিলিয়ান গাজর কেক"
+    },
+    {
+      "idMeal": "53486",
+      "strMeal": "Easy White Bean Soup",
+      "strCategory": "Vegetarian",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/p5nzbk1782680889.jpg",
+      "title": "সহজ সাদা মটরশুটি স্যুপ"
+    },
+    {
+      "idMeal": "53487",
+      "strMeal": "Oyster Mushroom Soup",
+      "strCategory": "Starter",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/0r7y5n1782681336.jpg",
+      "title": "ঝিনুক মাশরুম স্যুপ"
+    },
+    {
+      "idMeal": "53490",
+      "strMeal": "Cottage Cheese And Feta Stuffed Peppers",
+      "strCategory": "Vegetarian",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/w0rsga1782683912.jpg",
+      "title": "কুটির পনির এবং ফেটা স্টাফ মরিচ"
+    },
+    {
+      "idMeal": "53491",
+      "strMeal": "Shopska Salad",
+      "strCategory": "Vegetarian",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/bqx8mc1782684286.jpg",
+      "title": "দোকানস্কা সালাদ"
+    },
+    {
+      "idMeal": "53492",
+      "strMeal": "Bulgarian Green Salad",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/6awyvm1782685205.jpg",
+      "title": "বুলগেরিয়ান সবুজ সালাদ"
+    },
+    {
+      "idMeal": "53493",
+      "strMeal": "Bulgarian Honey Cookies",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/y75q5j1782685779.jpg",
+      "title": "বুলগেরিয়ান মধু কুকিজ"
+    },
+    {
+      "idMeal": "53494",
+      "strMeal": "Keto Banitsa",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/8wynv41782686271.jpg",
+      "title": "কেটো বানিৎসা"
+    },
+    {
+      "idMeal": "53495",
+      "strMeal": "Amok Trey – Cambodian Fish Curry",
+      "strCategory": "Seafood",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/diuub11782687570.jpg",
+      "title": "আমোক ট্রে – কম্বোডিয়ান মাছ তরকারি"
+    },
+    {
+      "idMeal": "53496",
+      "strMeal": "Bai Sach Chrouk – Grilled Pork with Rice",
+      "strCategory": "Pork",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/f0cdwk1782688162.jpg",
+      "title": "বাই স্যাচ ক্রোউক – রাইসের সাথে গ্রিলড শুয়োরের মাংস"
+    },
+    {
+      "idMeal": "53497",
+      "strMeal": "Nom Banh Chok – Cambodian Noodle Soup",
+      "strCategory": "Chicken",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/6g9gif1782688663.jpg",
+      "title": "নম বন চোক – কম্বোডিয়ান নুডল স্যুপ"
+    },
+    {
+      "idMeal": "53498",
+      "strMeal": "Samlar Kari – Khmer Red Curry",
+      "strCategory": "Chicken",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/k5qzdl1782689660.jpg",
+      "title": "সামলার কারি – খেমার রেড কারি"
+    },
+    {
+      "idMeal": "53499",
+      "strMeal": "Prahok Ktis – Pork and Coconut Dip",
+      "strCategory": "Pork",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/g80f4t1782690273.jpg",
+      "title": "প্রহক কেটিস – শুয়োরের মাংস এবং নারকেল ডিপ"
+    },
+    {
+      "idMeal": "53500",
+      "strMeal": "Num Ansom – Sticky Rice Cake",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/fycrai1782690897.jpg",
+      "title": "সংখ্যা অ্যানসম – স্টিকি রাইস কেক"
+    },
+    {
+      "idMeal": "53501",
+      "strMeal": "Num Pang – Cambodian Baguette Sandwich",
+      "strCategory": "Chicken",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/o93jur1782769321.jpg",
+      "title": "নুম পাং – কম্বোডিয়ান বাগুয়েট স্যান্ডউইচ"
+    },
+    {
+      "idMeal": "53502",
+      "strMeal": "Khmer Banh Xeo – Cambodian Savory Pancake",
+      "strCategory": "Pork",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xrv78g1782769859.jpg",
+      "title": "খেমার বন জিও – কম্বোডিয়ান স্যাভরি প্যানকেক"
+    },
+    {
+      "idMeal": "53503",
+      "strMeal": "Samlar Machu Kreung – Cambodian Sour Stew",
+      "strCategory": "Chicken",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/bmbvjk1782770310.jpg",
+      "title": "সামলার মাচু ক্রেউং – কম্বোডিয়ান টক স্টু"
+    },
+    {
+      "idMeal": "53504",
+      "strMeal": "Macaroni Pudding",
+      "strCategory": "Pasta",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/hbte551782770868.jpg",
+      "title": "ম্যাকারোনি পুডিং"
+    },
+    {
+      "idMeal": "53505",
+      "strMeal": "Conch Fritters",
+      "strCategory": "Seafood",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/nmtq3n1782772031.jpg",
+      "title": "কনচ ফ্রিটার্স"
+    },
+    {
+      "idMeal": "53506",
+      "strMeal": "Rice and Beans",
+      "strCategory": "Vegetarian",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/j8c1d51782772399.jpg",
+      "title": "চাল ও মটরশুটি"
+    },
+    {
+      "idMeal": "53507",
+      "strMeal": "Cayman Style Potato Salad",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/q21suk1782772956.jpg",
+      "title": "কেম্যান স্টাইল আলু সালাদ"
+    },
+    {
+      "idMeal": "53508",
+      "strMeal": "Cassava Cake",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/2mrghf1782773422.jpg",
+      "title": "কাসাভা কেক"
+    },
+    {
+      "idMeal": "53509",
+      "strMeal": "Fried Crab",
+      "strCategory": "Seafood",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/rprcc51782774240.jpg",
+      "title": "ফ্রাইড ক্র্যাব"
+    },
+    {
+      "idMeal": "53510",
+      "strMeal": "Cayman-Style Lobster",
+      "strCategory": "Seafood",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wkhwqr1782774765.jpg",
+      "title": "কেম্যান-স্টাইল লবস্টার"
+    },
+    {
+      "idMeal": "53512",
+      "strMeal": "Conch Stew",
+      "strCategory": "Seafood",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/mlkjeu1782775816.jpg",
+      "title": "কনচ স্ট্যু"
+    },
+    {
+      "idMeal": "53513",
+      "strMeal": "Chilean-Style Sopaipillas",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/45noa31782850540.jpg",
+      "title": "চিলির স্টাইল সোপাইপিলাস"
+    },
+    {
+      "idMeal": "53514",
+      "strMeal": "Chilean Empanada",
+      "strCategory": "Pork",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/q4xgij1782851193.jpg",
+      "title": "চিলির এম্পানাডা"
+    },
+    {
+      "idMeal": "53515",
+      "strMeal": "Manjar (Dulce de Leche)",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/tmc6ai1782851531.jpg",
+      "title": "মাঞ্জার (ডালস ডি লেচে)"
+    },
+    {
+      "idMeal": "53516",
+      "strMeal": "Chilean Dobladitas",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/p6hgrj1782851874.jpg",
+      "title": "চিলির ডোব্লাডিটাস"
+    },
+    {
+      "idMeal": "53518",
+      "strMeal": "Empanadas Fritas de Queso",
+      "strCategory": "Vegetarian",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/9tllzd1782853513.jpg",
+      "title": "এম্পানাদাস ফ্রিটাস ডি কোয়েসো"
+    },
+    {
+      "idMeal": "53519",
+      "strMeal": "Leche Asada",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/fnh40v1782853788.jpg",
+      "title": "লেচে আসাদা"
+    },
+    {
+      "idMeal": "53521",
+      "strMeal": "Porotos Granados (Chilean Bean Stew)",
+      "strCategory": "Miscellaneous",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/nimml81782855200.jpg",
+      "title": "পোরোটোস গ্রানাডোস (চিলিয়ান বিন স্ট্যু)"
+    },
+    {
+      "idMeal": "53522",
+      "strMeal": "Arroz con Leche Recipe",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/jp09191782856005.jpg",
+      "title": "অ্যারোজ কন লেচে রেসিপি"
+    },
+    {
+      "idMeal": "53523",
+      "strMeal": "Colombian Buñuelos Recipe",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/bza0g51782856541.jpg",
+      "title": "কলম্বিয়ান বুনুয়েলোস রেসিপি"
+    },
+    {
+      "idMeal": "53524",
+      "strMeal": "Coconut Natilla Recipe",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/gp1sj51783799928.jpg",
+      "title": "নারকেল নাটিলা রেসিপি"
+    },
+    {
+      "idMeal": "53525",
+      "strMeal": "Ají de Aguacate Recipe (Colombian Spicy Avocado Sauce)",
+      "strCategory": "Miscellaneous",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/jyvy8u1783800448.jpg",
+      "title": "আজি দে আগুয়াকেট রেসিপি (কলম্বীয় মশলাদার অ্যাভোকাডো সস)"
+    },
+    {
+      "idMeal": "53527",
+      "strMeal": "Achiote Oil (Aceite Achiotado) Recipe",
+      "strCategory": "Miscellaneous",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/iuws3q1783801530.jpg",
+      "title": "অ্যাকিওট তেল (অ্যাসিইট অ্যাচিওটাডো) রেসিপি"
+    },
+    {
+      "idMeal": "53528",
+      "strMeal": "Chuletas de Cerdo a la Criolla (Pork Chops in Creole Sauce)",
+      "strCategory": "Pork",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/087fu71783802698.jpg",
+      "title": "চুলেতাস ডি সার্ডো এ লা ক্রিওলা (ক্রেওল সসে শুয়োরের মাংসের চপ)"
+    },
+    {
+      "idMeal": "53529",
+      "strMeal": "Almojábanas (Colombian Cheese Bread)",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ymk7gt1783803106.jpg",
+      "title": "আলমোজাবানাস (কলম্বিয়ান পনির রুটি)"
+    },
+    {
+      "idMeal": "53530",
+      "strMeal": "Creamy Mustard Chicken",
+      "strCategory": "Chicken",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/4htbtm1783803558.jpg",
+      "title": "ক্রিমি সরিষা চিকেন"
+    },
+    {
+      "idMeal": "53531",
+      "strMeal": "Chicken in Orange Sauce Recipe (Pollo a la Naranja)",
+      "strCategory": "Chicken",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/uuns781783804024.jpg",
+      "title": "অরেঞ্জ সস রেসিপিতে চিকেন (পোলো এ লা নারাঞ্জা)"
+    },
+    {
+      "idMeal": "53532",
+      "strMeal": "Creamy Corn Soup Recipe",
+      "strCategory": "Vegetarian",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/yf5eyw1783804464.jpg",
+      "title": "ক্রিমি কর্ন স্যুপ রেসিপি"
+    },
+    {
+      "idMeal": "53534",
+      "strMeal": "Papas Chorreadas Recipe (Potatoes with Cream and Cheese Sauce)",
+      "strCategory": "Miscellaneous",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/v1n3cj1783805938.jpg",
+      "title": "পাপাস কোরেডাস রেসিপি (ক্রিম এবং পনির সস সহ আলু)"
+    },
+    {
+      "idMeal": "53535",
+      "strMeal": "Tamal De Maicena",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/mjgl9z1784393681.jpg",
+      "title": "তামাল ডি মাইসেনা"
+    },
+    {
+      "idMeal": "53536",
+      "strMeal": "Black Beans Hotpot",
+      "strCategory": "Vegetarian",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/81ahfr1784394567.jpg",
+      "title": "কালো বিনের হটপট"
+    },
+    {
+      "idMeal": "53537",
+      "strMeal": "Pan De Yucca",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/sumomx1784395153.jpg",
+      "title": "প্যান ডি ইউকা"
+    },
+    {
+      "idMeal": "53538",
+      "strMeal": "Mango Tropical Salsa",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ukeksq1784395551.jpg",
+      "title": "আম ট্রপিক্যাল সালসা"
+    },
+    {
+      "idMeal": "53540",
+      "strMeal": "Pollo en Salsa",
+      "strCategory": "Chicken",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/4o13oe1784396585.jpg",
+      "title": "পোলো এন সালসা"
+    },
+    {
+      "idMeal": "53541",
+      "strMeal": "Gallo pinto",
+      "strCategory": "Vegetarian",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ytogg31784397116.jpg",
+      "title": "গ্যালো পিন্টো"
+    },
+    {
+      "idMeal": "53542",
+      "strMeal": "Chorreadas",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/f9u0lk1784397769.jpg",
+      "title": "কোরেডাস"
+    },
+    {
+      "idMeal": "53543",
+      "strMeal": "Dulce de Leche Cheesecake with a Maria Cookie Crust.",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/f9qog11784574376.jpg",
+      "title": "মারিয়া বিস্কুটের বেসে দুলসে দে লেচে চিজকেক"
+    },
+    {
+      "idMeal": "53544",
+      "strMeal": "CAFE LA LLAVE ESPRESSO ICE CREAM",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/9kecho1784575366.jpg",
+      "title": "ক্যাফে লা ইয়াভে এসপ্রেসো আইসক্রিম"
+    },
+    {
+      "idMeal": "53546",
+      "strMeal": "Black Bean soup",
+      "strCategory": "Starter",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/x0mreq1784577446.jpg",
+      "title": "কালো মটরশুটি স্যুপ"
+    },
+    {
+      "idMeal": "53547",
+      "strMeal": "Cuban Sandwich",
+      "strCategory": "Pork",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/djdg8l1784578885.jpg",
+      "title": "কিউবান স্যান্ডউইচ"
+    },
+    {
+      "idMeal": "53548",
+      "strMeal": "Baked Yuca Fries",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/j223gc1784579841.jpg",
+      "title": "বেকড ইউকা ফ্রাই"
+    },
+    {
+      "idMeal": "53549",
+      "strMeal": "Chicken Salad With Mushrooms and Bacon",
+      "strCategory": "Chicken",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/t5rgav1784659936.jpg",
+      "title": "মাশরুম এবং বেকন সঙ্গে চিকেন সালাদ"
+    },
+    {
+      "idMeal": "53550",
+      "strMeal": "Strawberry tart",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/9kmyly1784660555.jpg",
+      "title": "স্ট্রবেরি টার্ট"
+    },
+    {
+      "idMeal": "53551",
+      "strMeal": "Old-fashioned Danish Apple Trifle",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/6aj3wy1784661564.jpg",
+      "title": "পুরানো ফ্যাশনযুক্ত ড্যানিশ অ্যাপল ট্রিফেল"
+    },
+    {
+      "idMeal": "53552",
+      "strMeal": "Hveder - Danish Wheat Buns",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xceagx1784662211.jpg",
+      "title": "ভেদের (ড্যানিশ গমের বান)"
+    },
+    {
+      "idMeal": "53553",
+      "strMeal": "Frikadeller - Danish Meatballs",
+      "strCategory": "Pork",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/bnhfa71784662834.jpg",
+      "title": "ফ্রিকাডেলার - ড্যানিশ মিটবলস"
+    },
+    {
+      "idMeal": "53554",
+      "strMeal": "Open-faced Sandwich With Potato",
+      "strCategory": "Pork",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wooxjq1784663522.jpg",
+      "title": "আলুর সাথে খোলা মুখযুক্ত স্যান্ডউইচ"
+    },
+    {
+      "idMeal": "53555",
+      "strMeal": "Classic Potato Salad",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/5q88l31784664151.jpg",
+      "title": "ক্লাসিক আলু সালাদ"
+    },
+    {
+      "idMeal": "53556",
+      "strMeal": "Danish Rye Bread",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/hem6gk1784664868.jpg",
+      "title": "ড্যানিশ রাই রুটি"
+    },
+    {
+      "idMeal": "53557",
+      "strMeal": "Extra crispy chicken wings",
+      "strCategory": "Chicken",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/feh9k21784665694.jpg",
+      "title": "অতিরিক্ত খাস্তা মুরগির ডানা"
+    },
+    {
+      "idMeal": "53558",
+      "strMeal": "Stuffed plantain cups",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/s5d8ha1784666032.jpg",
+      "title": "স্টাফড প্ল্যান্টেন কাপ"
+    },
+    {
+      "idMeal": "53559",
+      "strMeal": "Baked brie with sorrel jam",
+      "strCategory": "Starter",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/fg7d641784666908.jpg",
+      "title": "দোরেল জ্যাম সঙ্গে বেকড ব্রি"
+    },
+    {
+      "idMeal": "53560",
+      "strMeal": "Mini butter buns",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/l6hj9a1784668199.jpg",
+      "title": "মিনি মাখন বান"
+    },
+    {
+      "idMeal": "53561",
+      "strMeal": "Codfish deviled eggs",
+      "strCategory": "Seafood",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/vayi021784668764.jpg",
+      "title": "কডফিশ শয়তানযুক্ত ডিম"
+    },
+    {
+      "idMeal": "53562",
+      "strMeal": "Breadfruit Tacos",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/dk70uv1784670127.jpg",
+      "title": "রুটি ফলক টাকো"
+    },
+    {
+      "idMeal": "53563",
+      "strMeal": "Dominica mastiff bread",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/u1996p1784670686.jpg",
+      "title": "ডোমিনিকার মাস্টিফ রুটি"
+    },
+    {
+      "idMeal": "53564",
+      "strMeal": "Cassava bread",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/fnfnhi1784671116.jpg",
+      "title": "কাসাভা রুটি"
+    },
+    {
+      "idMeal": "53565",
+      "strMeal": "Chicken Lollipop",
+      "strCategory": "Chicken",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/nz0lg71784671684.jpg",
+      "title": "চিকেন ললিপপ"
+    },
+    {
+      "idMeal": "53566",
+      "strMeal": "plantain rolls",
+      "strCategory": "Side",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/6ebldy1784672108.jpg",
+      "title": "উদ্ভিদ রোলস"
+    },
+    {
+      "idMeal": "53567",
+      "strMeal": "Dominican Bakes",
+      "strCategory": "Starter",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/cbfy1c1784672521.jpg",
+      "title": "ডোমিনিকান বেকস"
+    },
+    {
+      "idMeal": "53568",
+      "strMeal": "Apple pie pops",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/ax643t1784731109.jpg",
+      "title": "অ্যাপল পাই পপস"
+    },
+    {
+      "idMeal": "53569",
+      "strMeal": "Creamy mango smoothie",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/pjbaq11784731571.jpg",
+      "title": "ক্রিমি আম মসৃণ"
+    },
+    {
+      "idMeal": "53570",
+      "strMeal": "Layered mango custard",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/u1gisz1784732667.jpg",
+      "title": "স্তরযুক্ত আম কাস্টার্ড"
+    },
+    {
+      "idMeal": "53571",
+      "strMeal": "Dominica’s coconut rough cake",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/sgqy9d1784832045.jpg",
+      "title": "ডোমিনিকার নারকেল রুক্ষ কেক"
+    },
+    {
+      "idMeal": "53572",
+      "strMeal": "Fried cocoy banana",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/u6wbby1784832845.jpg",
+      "title": "ভাজা কোকয় কলা"
+    },
+    {
+      "idMeal": "53573",
+      "strMeal": "Papaya salad",
+      "strCategory": "Vegetarian",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/7ytdtz1784833420.jpg",
+      "title": "পেঁপে সালাদ"
+    },
+    {
+      "idMeal": "53574",
+      "strMeal": "Quark and Rhubarb Pie",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/s5o6521784834958.jpg",
+      "title": "কোয়ার্ক এবং রুবারব পাই"
+    },
+    {
+      "idMeal": "53575",
+      "strMeal": "Apple Pie",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/stnxzp1784835840.jpg",
+      "title": "অ্যাপল পাই"
+    },
+    {
+      "idMeal": "53576",
+      "strMeal": "Carrot and Bean Fritters",
+      "strCategory": "Vegetarian",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/xjii2g1784836867.jpg",
+      "title": "গাজর এবং বিন ফ্রিটার্স"
+    },
+    {
+      "idMeal": "53577",
+      "strMeal": "Sauerkraut and Fish Salad",
+      "strCategory": "Seafood",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/2i0plx1784837241.jpg",
+      "title": "সাউয়েরক্রাট এবং মাছ সালাদ"
+    },
+    {
+      "idMeal": "53578",
+      "strMeal": "Gingerbread Waffles",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/0wmns51784837949.jpg",
+      "title": "জিঞ্জারব্রেড ওয়াফলস"
+    },
+    {
+      "idMeal": "53579",
+      "strMeal": "Honey Cookies",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/yleo1y1784839077.jpg",
+      "title": "মধু কুকিজ"
+    },
+    {
+      "idMeal": "53580",
+      "strMeal": "Biss Jaggery Modak",
+      "strCategory": "Dessert",
+      "strArea": null,
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/gl92ih1789802951.jpg",
+      "title": "বিস গুড় মোদক"
+    }
+  ],
+  "categoryDescriptions": {
+    "Chicken": "মুরগির মাংসের ঝোল, ভুনা, রোস্ট, গ্রিল ও স্যুপের রেসিপি এখানে পাবেন। রেসিপি অনুযায়ী পুরো মুরগি, বুকের মাংস বা রান ব্যবহার করা হয়।",
+    "Dessert": "খাওয়ার শেষে পরিবেশিত মিষ্টি পদকে মিষ্টান্ন বলা হয়। কেক, পুডিং, পেস্ট্রি, আইসক্রিম ও ফলের মিষ্টি পদ এর পরিচিত উদাহরণ।",
+    "Lamb": "অল্পবয়সি ভেড়ার মাংসকে ল্যাম্ব বলা হয়। এই মাংস দিয়ে রোস্ট, কাবাব, স্ট্যু বা মসলাদার ঝোল রান্না করা যায়।",
+    "Miscellaneous": "অন্য কোনো নির্দিষ্ট বিভাগে পড়ে না, এমন নানা ধরনের রেসিপি এখানে আছে।",
+    "Pasta": "পাস্তা ইতালীয় রান্নার একটি প্রধান খাবার। সাধারণত ডুরাম গমের সুজি ও পানি দিয়ে এটি তৈরি হয়। কিছু পাস্তায় ডিমও থাকে। তাজা ও শুকনো পাস্তা নানা আকৃতিতে পাওয়া যায়।",
+    "Pork": "শূকরের মাংস তাজা অবস্থায় রান্না করা যায়। লবণ বা ধোঁয়া দিয়ে সংরক্ষণ করেও হ্যাম ও বেকনের মতো খাবার বানানো হয়।",
+    "Seafood": "সমুদ্রের মাছ, চিংড়ি, কাঁকড়া, ঝিনুক ও স্কুইড সামুদ্রিক খাবারের অন্তর্ভুক্ত। এগুলো ভাজা, গ্রিল, ঝোল বা স্যুপে ব্যবহার করা যায়।",
+    "Side": "মূল খাবারের সঙ্গে যে পদ পরিবেশন করা হয়, তাকে সহযোগী পদ বলা হয়। সালাদ, আলু, রুটি ও সবজির পদ এর পরিচিত উদাহরণ।",
+    "Starter": "মূল খাবারের আগে পরিবেশিত পদকে শুরুর পদ বলা হয়। স্যুপ, ছোট সালাদ বা হালকা নাশতা দিয়ে খাবার শুরু করা যায়।",
+    "Vegan": "সম্পূর্ণ উদ্ভিজ্জ রেসিপিতে মাংস, মাছ, ডিম, দুধ, মধু বা অন্য কোনো প্রাণিজ উপকরণ থাকে না। ডাল, শস্য, সবজি, বাদাম ও বীজ দিয়ে এসব পদ তৈরি হয়।",
+    "Vegetarian": "নিরামিষ পদে মাংস, মাছ বা সামুদ্রিক প্রাণী থাকে না। কিছু নিরামিষ রেসিপিতে দুধ, চিজ বা ডিম থাকতে পারে।",
+    "Breakfast": "দিনের প্রথম খাবার হলো সকালের নাশতা। রুটি, পোরিজ, ডিম বা প্যানকেকের মতো নাশতার পদ অঞ্চলভেদে বদলায়।",
+    "Goat": "ছাগলের মাংস দিয়ে ঝোল, ভুনা, বিরিয়ানি ও স্ট্যু রান্না করা যায়। ধীরে রান্না করলে শক্ত অংশও নরম হয়।"
+  }
+}

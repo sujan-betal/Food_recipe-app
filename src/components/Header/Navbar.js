@@ -1,46 +1,46 @@
-import React, {useState, useEffect} from 'react';
-import {Link} from "react-router-dom";
-import "./Header.scss";
-import { MdFoodBank} from "react-icons/md";
-import { IoMdMenu} from "react-icons/io";
+import { Link, useLocation } from 'react-router-dom';
+import { FiGlobe, FiMenu } from 'react-icons/fi';
+import { useLanguage } from '../../context/languageContext';
 import { useSidebarContext } from '../../context/sidebarContext';
 
-const Navbar = () => {
-  const {openSidebar} = useSidebarContext();
-  const [scrolled, setScrolled] = useState(false);
-
-  const handleScroll = () => {
-    const offset = window.scrollY;
-    if(offset > 60){
-      setScrolled(true);
-    } else {
-      setScrolled(false);
-    }
-  }
-
-  useEffect(() => {
-    window.addEventListener('scroll', handleScroll);
-  })
+export default function Navbar() {
+  const { openSidebar, isSidebarOpen } = useSidebarContext();
+  const { language, setLanguage, t } = useLanguage();
+  const { pathname, hash } = useLocation();
+  const onHome = pathname === '/';
 
   return (
-    <nav className={`navbar bg-orange flex align-center ${scrolled ? 'scrolled': ""}`}>
-      <div className='container w-100'>
-        <div className='navbar-content text-white'>
-          <div className='brand-and-toggler flex align-center justify-between'>
-            <Link to = "/" className='navbar-brand fw-3 fs-22 flex align-center'>
-              <MdFoodBank />
-              <span className='navbar-brand-text fw-7'>Flavor Burst</span>
-            </Link>
-            <div className='navbar-btns flex align-center'>
-              <button type = "button" className='navbar-show-btn text-white' onClick={() => openSidebar()}>
-                <IoMdMenu size = {27} />
-              </button>
-            </div>
-          </div>
-        </div>
+    <nav className="navbar container" aria-label={t('mainNavigation')}>
+      <Link to="/" className="navbar-brand">
+        <img className="brand-icon" src={`${process.env.PUBLIC_URL}/flavor-burst.png`} alt="" width="38" height="38" />
+        <span>{t('brandFirst')} <span className="brand-accent">{t('brandLast')}</span></span>
+      </Link>
+      <div className="navbar-links">
+        <Link to="/" aria-current={onHome && !hash ? 'page' : undefined}>{t('home')}</Link>
+        <Link to="/#categories" aria-current={onHome && hash === '#categories' ? 'location' : undefined}>{t('categories')}</Link>
+        <Link to="/#recipe-ideas" aria-current={onHome && hash === '#recipe-ideas' ? 'location' : undefined}>{t('recipeIdeas')}</Link>
+      </div>
+      <div className="navbar-actions">
+        <label className="language-switch">
+          <FiGlobe size={16} aria-hidden="true" />
+          <select aria-label={t('language')} value={language} onChange={(event) => setLanguage(event.target.value)}>
+            <option value="en" lang="en">English</option>
+            <option value="bn" lang="bn">বাংলা</option>
+          </select>
+        </label>
+        <button
+          type="button"
+          className="menu-button"
+          aria-label={t('browseRecipes')}
+          aria-haspopup="dialog"
+          aria-expanded={isSidebarOpen}
+          aria-controls="recipe-menu"
+          onClick={openSidebar}
+        >
+          <FiMenu size={18} aria-hidden="true" />
+          <span>{t('browse')}</span>
+        </button>
       </div>
     </nav>
-  )
+  );
 }
-
-export default Navbar

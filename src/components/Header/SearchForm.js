@@ -1,40 +1,37 @@
-import React, {useState} from 'react';
-import "./Header.scss";
-import { BsSearch } from "react-icons/bs";
-import { useMealContext } from '../../context/mealContext';
+import { useState } from 'react';
+import { FiSearch } from 'react-icons/fi';
 import { useNavigate } from 'react-router-dom';
-import { startFetchMealsBySearch } from '../../actions/mealsActions';
+import { useLanguage } from '../../context/languageContext';
+import './Header.scss';
 
-const SearchForm = () => {
+export default function SearchForm({ initialQuery = '' }) {
   const navigate = useNavigate();
-  const [searchTerm, setSearchTerm] = useState("");
-  const [setErrorMsg] = useState("");
-  const { dispatch} = useMealContext();
+  const [query, setQuery] = useState(initialQuery);
+  const { t } = useLanguage();
 
-  const handleSearchTerm = (e) => {
-    e.preventDefault();
-    if((e.target.value.replace(/[^\w\s]/gi, "")).length !== 0){
-      setSearchTerm(e.target.value);
-      setErrorMsg("");
-    } else {
-      setErrorMsg("Invalid search term ...");
+  function handleSubmit(event) {
+    event.preventDefault();
+    const term = query.trim();
+
+    if (term) {
+      const params = new URLSearchParams({ q: term });
+      navigate({ pathname: '/', search: params.toString(), hash: 'search-results' });
     }
   }
 
-  const handleSearchResult = (e) => {
-    e.preventDefault();
-    navigate("/");
-    startFetchMealsBySearch(dispatch, searchTerm);
-  }
-
   return (
-    <form className='search-form flex align-center' onSubmit={(e) => handleSearchResult(e)}>
-      <input type = "text" className='form-control-input text-dark-gray fs-15' placeholder='Search recipes here ...' onChange={(e) => handleSearchTerm(e)} />
-      <button type = "submit" className='form-submit-btn text-white text-uppercase fs-14'>
-        <BsSearch className='btn-icon' size = {20} />
-      </button>
+    <form className="search-form" role="search" onSubmit={handleSubmit}>
+      <FiSearch className="search-icon" size={20} aria-hidden="true" />
+      <input
+        type="search"
+        name="q"
+        aria-label={t('searchRecipes')}
+        placeholder={t('findRecipe')}
+        value={query}
+        onChange={(event) => setQuery(event.target.value)}
+        required
+      />
+      <button type="submit">{t('search')}</button>
     </form>
-  )
+  );
 }
-
-export default SearchForm

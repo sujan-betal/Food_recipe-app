@@ -7,12 +7,15 @@ const initialState = {
     categoryLoading: false,
     categoryError: false,
     categoryMeals: [],
+    categoryMealsName: null,
     categoryMealsLoading: false,
     categoryMealsError: false,
     meals: [],
+    mealsQuery: null,
     mealsLoading: false,
     mealsError: false,
     meal: [],
+    mealRequestId: null,
     mealLoading: false,
     mealError: false
 }

@@ -1,14 +1,13 @@
-import React from 'react';
-import "./NotFound.scss";
+import { FiSearch } from 'react-icons/fi';
+import './NotFound.scss';
 
-const NotFound = () => {
+export default function NotFound({ title, message, headingLevel: Heading = 'h3', children }) {
   return (
-    <div className='not-found my-5'>
-      <div className='container flex align-center justify-center'>
-        No any food found.
-      </div>
+    <div className="empty-state">
+      <span className="empty-state-icon"><FiSearch size={22} aria-hidden="true" /></span>
+      <Heading>{title}</Heading>
+      <p>{message}</p>
+      {children}
     </div>
-  )
+  );
 }
-
-export default NotFound

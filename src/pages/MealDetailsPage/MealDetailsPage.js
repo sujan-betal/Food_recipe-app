@@ -1,57 +1,38 @@
-import React, {useEffect} from 'react';
-import { useParams } from 'react-router-dom';
-import "./MealDetailsPage.scss";
-import CategoryList from '../../components/Category/CategoryList';
-import MealSingle from "../../components/Meal/MealSingle";
-import { useMealContext } from '../../context/mealContext';
+import { useEffect } from 'react';
+import { Link, useParams } from 'react-router-dom';
 import { startFetchSingleMeal } from '../../actions/mealsActions';
+import { useMealContext } from '../../context/mealContext';
+import { useLanguage } from '../../context/languageContext';
 import Loader from '../../components/Loader/Loader';
+import MealSingle from '../../components/Meal/MealSingle';
+import NotFound from '../../components/NotFound/NotFound';
 
-const MealDetailsPage = () => {
-  const {id} = useParams();
-  const { categories, dispatch, meal, categoryLoading, mealLoading} = useMealContext();
+export default function MealDetailsPage() {
+  const { id } = useParams();
+  const { dispatch, meal, mealRequestId, mealLoading, mealError } = useMealContext();
+  const { t } = useLanguage();
 
   useEffect(() => {
-    startFetchSingleMeal(dispatch, id);
-  }, [id]);
+    const controller = new AbortController();
+    startFetchSingleMeal(dispatch, id, controller.signal);
+    return () => controller.abort();
+  }, [dispatch, id]);
 
-  let ingredientsArr = [], measuresArr = [], singleMeal = {};
-  if(meal && meal?.length > 0){
-    for(let props in meal[0]){
-      if(props.includes('strIngredient')){
-        if(meal[0][props]) ingredientsArr.push(meal[0][props]);
-      }
-
-      if(props.includes('strMeasure')){
-        if(meal[0][props]){
-          if(meal[0][props].length > 1){
-            measuresArr.push(meal[0][props]);
-          }
-        }
-      }
-    }
-
-    singleMeal = {
-      id: meal[0]?.idMeal,
-      title: meal[0]?.strMeal,
-      category: meal[0]?.strCategory,
-      area: meal[0]?.strArea,
-      thumbnail: meal[0]?.strMealThumb,
-      instructions: meal[0]?.strInstructions,
-      source: meal[0]?.strSource,
-      tags: meal[0]?.strTags,
-      youtube: meal[0]?.strYoutube,
-      ingredients: ingredientsArr,
-      measures: measuresArr
-    }
-  }
+  const recipe = meal?.[0];
 
   return (
-    <main className='main-content bg-whitesmoke'>
-      { (mealLoading) ? <Loader /> : <MealSingle meal = {singleMeal} /> }
-      { (categoryLoading) ? <Loader /> : <CategoryList categories={categories} /> }
+    <main className="page-shell" id="main-content" tabIndex={-1}>
+      {mealLoading || mealRequestId !== id ? <Loader /> : recipe ? <MealSingle key={recipe.idMeal} meal={recipe} /> : (
+        <div className="container">
+          <NotFound
+            title={t(mealError ? 'recipeError' : 'recipeNotFound')}
+            message={t(mealError ? 'retryRecipe' : 'recipeMayHaveMoved')}
+            headingLevel="h1"
+          >
+            <Link to="/">{t('backHome')}</Link>
+          </NotFound>
+        </div>
+      )}
     </main>
-  )
+  );
 }
-
-export default MealDetailsPage

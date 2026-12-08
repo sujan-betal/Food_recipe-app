@@ -1,11 +1,15 @@
-import React from 'react'
+import { Link } from 'react-router-dom';
+import NotFound from '../../components/NotFound/NotFound';
+import { useLanguage } from '../../context/languageContext';
 
-const ErrorPage = () => {
+export default function ErrorPage() {
+  const { t } = useLanguage();
+
   return (
-    <div>
-      
-    </div>
-  )
+    <main className="page-shell container" id="main-content" tabIndex={-1}>
+      <NotFound title={t('pageNotFound')} message={t('goHomeToFindRecipe')} headingLevel="h1">
+        <Link to="/">{t('backHome')}</Link>
+      </NotFound>
+    </main>
+  );
 }
-
-export default ErrorPage
